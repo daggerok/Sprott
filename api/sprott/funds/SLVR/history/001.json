@@ -2,7 +2,7 @@
  "ticker": "SLVR",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 471,
+ "totalRows": 472,
  "headers": [
   "Date",
   "Close",
@@ -2835,6 +2835,12 @@
    "Close": "40.82",
    "Adj Close": "40.82",
    "Volume": "298800"
+  },
+  {
+   "Date": "Dec 01 2026",
+   "Close": "40.98",
+   "Adj Close": "40.98",
+   "Volume": "61031"
   }
  ]
 }
