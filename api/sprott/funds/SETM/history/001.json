@@ -2,7 +2,7 @@
  "ticker": "SETM",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 959,
+ "totalRows": 960,
  "headers": [
   "Date",
   "Close",
@@ -5763,6 +5763,12 @@
    "Close": "21.57",
    "Adj Close": "21.57",
    "Volume": "169800"
+  },
+  {
+   "Date": "Nov 30 2026",
+   "Close": "21.620001",
+   "Adj Close": "21.62",
+   "Volume": "121700"
   }
  ]
 }
