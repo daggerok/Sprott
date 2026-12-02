@@ -63,15 +63,15 @@
  },
  "returns": {
   "monthEnd": {
-   "asOfDate": "Oct 31 2026",
-   "ytd": -35.47,
+   "asOfDate": "Nov 30 2026",
+   "ytd": -42.33,
    "yr1": null,
    "yr3": null,
    "yr5": null,
    "yr10": null,
    "sinceInception": null,
-   "mo1": -16.54,
-   "qtd": -15.31
+   "mo1": -10.63,
+   "qtd": -35.01
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
@@ -111,8 +111,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 160,
-  "asOf": "Dec 01 2026",
+  "totalRows": 161,
+  "asOf": "Dec 02 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)"
  }
 }
