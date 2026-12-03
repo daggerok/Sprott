@@ -2,7 +2,7 @@
  "ticker": "SGDJ",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 2937,
+ "totalRows": 2938,
  "headers": [
   "Date",
   "Close",
