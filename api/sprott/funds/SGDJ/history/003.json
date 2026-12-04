@@ -2,7 +2,7 @@
  "ticker": "SGDJ",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2938,
+ "totalRows": 2939,
  "headers": [
   "Date",
   "Close",
@@ -5634,9 +5634,15 @@
   },
   {
    "Date": "Dec 03 2026",
-   "Close": "76.185097",
-   "Adj Close": "76.19",
-   "Volume": "26996"
+   "Close": "75.879997",
+   "Adj Close": "75.88",
+   "Volume": "48600"
+  },
+  {
+   "Date": "Dec 04 2026",
+   "Close": "76.760002",
+   "Adj Close": "76.76",
+   "Volume": "71563"
   }
  ]
 }

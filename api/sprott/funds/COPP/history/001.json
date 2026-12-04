@@ -2,7 +2,7 @@
  "ticker": "COPP",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 690,
+ "totalRows": 691,
  "headers": [
   "Date",
   "Close",
@@ -4146,9 +4146,15 @@
   },
   {
    "Date": "Dec 03 2026",
-   "Close": "32.297199",
-   "Adj Close": "32.3",
-   "Volume": "30167"
+   "Close": "32.205002",
+   "Adj Close": "32.21",
+   "Volume": "59400"
+  },
+  {
+   "Date": "Dec 04 2026",
+   "Close": "31.9",
+   "Adj Close": "31.9",
+   "Volume": "42871"
   }
  ]
 }
