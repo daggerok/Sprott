@@ -597,6 +597,11 @@ describe('pipeline', () => {
     }
     expect(process.exitCode ?? 0).toBe(0);
     expect(dividendRequests(box.urls)).toEqual([...FUNDS, 'QQQ', 'SPY'].sort());
+    // ranges.json (shared price-ranges block) from the same chart request (the list above, no extra one): the mock's 3 closes from
+    // 2026-09-28 to 2026-09-30 are shorter than every window (1W starts 2026-09-23), so low and high are null in all nine
+    const ranges = JSON.parse(box.read('ranges.json'));
+    expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 3 }, FUNDS]);
+    expect(ranges.ranges.URNM).toEqual({ asOf: '2026-09-30', close: 47.5, since: '2026-09-28', low: [null, null, null, null, null, null, null, null, null], high: [null, null, null, null, null, null, null, null, null] });
   });
 
   test('a one-ticker run keeps every row and every published file', async () => {
@@ -616,6 +621,7 @@ describe('pipeline', () => {
     const box = sandbox();
     await box.run();
     box.backdate();
+    expect(box.files()).toContain('ranges.json'); // its bytes and mtime are in the zero-diff check below
     const before = Object.fromEntries(box.files().map((path) => [path, box.read(path)]));
     await box.run();
     expect(box.touched()).toEqual([]);
@@ -654,6 +660,7 @@ describe('pipeline 2', () => {
     await box.run();
     const snapshot = () => Object.fromEntries(box.files().map((path) => [path, box.read(path)]));
     const before = snapshot();
+    expect(Object.keys(before)).toContain('ranges.json'); // the snapshot checks below cover its bytes
     // the page fails while Yahoo answers with a newer close: no fresh price, history or yield next to the old NAV
     const newer = { ...chartPayload.chart.result[0], timestamp: [...chartPayload.chart.result[0].timestamp, ts('2026-10-01')],
       indicators: { quote: [{ close: [47, 47.2, 47.5, 49], volume: [100, 200, 300, 400] }], adjclose: [{ adjclose: [47, 47.2, 47.5, 49] }] } };
@@ -847,10 +854,13 @@ describe('pipeline 4', () => {
     const snapshot = () => Object.fromEntries(box.files().map((path) => [path, box.read(path)]));
     const first = snapshot();
     const good = globalThis.fetch;
+    // only the fund's history request is windowed: the blocks' own chart request (period1=0, includePrePost=false) ignores
+    // HISTORY_RANGE and answers the full mocked series (a 2-bar cut of this 3-bar mock would start within the 31 days the
+    // price-ranges block accepts as the same listing; a real truncated answer of a listed fund starts years later and is kept)
     const windowed = (adjFactor: number, closeFactor: number): void => {
       globalThis.fetch = (async (input: unknown) => {
         const url = String(input);
-        if (!url.includes('/v8/finance/chart/')) return good(url);
+        if (!url.includes('/v8/finance/chart/') || url.includes('includePrePost=false')) return good(url);
         const result = JSON.parse(JSON.stringify(chartPayload.chart.result[0]));
         result.timestamp = result.timestamp.slice(-2);
         result.indicators.quote[0].close = result.indicators.quote[0].close.slice(-2).map((value: number) => value * closeFactor);
