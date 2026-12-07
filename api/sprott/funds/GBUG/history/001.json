@@ -2,7 +2,7 @@
  "ticker": "GBUG",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 451,
+ "totalRows": 452,
  "headers": [
   "Date",
   "Close",
@@ -2715,6 +2715,12 @@
    "Close": "42.838001",
    "Adj Close": "42.84",
    "Volume": "23800"
+  },
+  {
+   "Date": "Dec 07 2026",
+   "Close": "42.128399",
+   "Adj Close": "42.13",
+   "Volume": "10237"
   }
  ]
 }
