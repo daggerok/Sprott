@@ -602,6 +602,10 @@ describe('pipeline', () => {
     const ranges = JSON.parse(box.read('ranges.json'));
     expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 3 }, FUNDS]);
     expect(ranges.ranges.URNM).toEqual({ asOf: '2026-09-30', close: 47.5, since: '2026-09-28', low: [null, null, null, null, null, null, null, null, null], high: [null, null, null, null, null, null, null, null, null] });
+    const candles = JSON.parse(box.read('candles.json'));
+    expect([candles.timeframes, candles.counts, Object.keys(candles.candles)]).toEqual([['D', 'W', 'M', 'Q', 'Y'], { symbols: 3 }, FUNDS]);
+    // the mock gives 3 closes, 2026-09-28 (a Monday) to 2026-09-30: D holds all of them, each other timeframe only its current period, no bar is older than September so ath is null twice
+    expect(candles.candles.URNM).toEqual({ asOf: '2026-09-30', close: 47.5, since: '2026-09-28', D: [['2026-09-28', 47, 47, 47], ['2026-09-29', 47.2, 47.2, 47.2], ['2026-09-30', 47.5, 47.5, 47.5]], W: [null, null, ['2026-09-28', 47, 47.5, 47.5]], M: [null, null, ['2026-09-01', 47, 47.5, 47.5]], Q: [null, null, ['2026-07-01', 47, 47.5, 47.5]], Y: [null, null, ['2026-01-01', 47, 47.5, 47.5]], ath: [null, null] });
   });
 
   test('a one-ticker run keeps every row and every published file', async () => {
@@ -621,7 +625,7 @@ describe('pipeline', () => {
     const box = sandbox();
     await box.run();
     box.backdate();
-    expect(box.files()).toContain('ranges.json'); // its bytes and mtime are in the zero-diff check below
+    expect(box.files()).toContain('candles.json'); expect(box.files()).toContain('ranges.json'); // their bytes and mtime are in the zero-diff check below
     const before = Object.fromEntries(box.files().map((path) => [path, box.read(path)]));
     await box.run();
     expect(box.touched()).toEqual([]);
@@ -660,7 +664,7 @@ describe('pipeline 2', () => {
     await box.run();
     const snapshot = () => Object.fromEntries(box.files().map((path) => [path, box.read(path)]));
     const before = snapshot();
-    expect(Object.keys(before)).toContain('ranges.json'); // the snapshot checks below cover its bytes
+    expect(Object.keys(before)).toContain('candles.json'); expect(Object.keys(before)).toContain('ranges.json'); // the snapshot checks below cover its bytes
     // the page fails while Yahoo answers with a newer close: no fresh price, history or yield next to the old NAV
     const newer = { ...chartPayload.chart.result[0], timestamp: [...chartPayload.chart.result[0].timestamp, ts('2026-10-01')],
       indicators: { quote: [{ close: [47, 47.2, 47.5, 49], volume: [100, 200, 300, 400] }], adjclose: [{ adjclose: [47, 47.2, 47.5, 49] }] } };
