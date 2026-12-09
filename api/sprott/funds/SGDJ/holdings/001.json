@@ -18,7 +18,7 @@
    "Ticker": "WAF AU",
    "Identifier": "B4KBBN0",
    "Weight": "5.91",
-   "Market Value": "18606799.69",
+   "Market Value": "18692573.58",
    "Shares Held": "6945228",
    "SEDOL": "B4KBBN0"
   },
@@ -26,8 +26,8 @@
    "Name": "Emerald Resources NL",
    "Ticker": "EMR AU",
    "Identifier": "6107381",
-   "Weight": "5.2",
-   "Market Value": "16374973.08",
+   "Weight": "5.33",
+   "Market Value": "16832695.11",
    "Shares Held": "3348120",
    "SEDOL": "6107381"
   },
@@ -35,8 +35,8 @@
    "Name": "Allied Gold Corp.",
    "Ticker": "AAUC CN",
    "Identifier": "BS5YX69",
-   "Weight": "5.05",
-   "Market Value": "15904558.15",
+   "Weight": "5",
+   "Market Value": "15803640.04",
    "Shares Held": "711064",
    "SEDOL": "BS5YX69"
   },
@@ -44,8 +44,8 @@
    "Name": "Minerals 260 Ltd.",
    "Ticker": "MI6 AU",
    "Identifier": "BMT8S71",
-   "Weight": "4.97",
-   "Market Value": "15666144.58",
+   "Weight": "4.92",
+   "Market Value": "15555582.1",
    "Shares Held": "32161748",
    "SEDOL": "BMT8S71"
   },
@@ -53,35 +53,35 @@
    "Name": "Wesdome Gold Mines Ltd.",
    "Ticker": "WDO CN",
    "Identifier": "B0Y90N5",
-   "Weight": "4.94",
-   "Market Value": "15554742.35",
+   "Weight": "4.8",
+   "Market Value": "15156635.64",
    "Shares Held": "831951",
    "SEDOL": "B0Y90N5"
-  },
-  {
-   "Name": "Seabridge Gold Inc.",
-   "Ticker": "SA",
-   "Identifier": "BW5VLQ4",
-   "Weight": "4.64",
-   "Market Value": "14617483.56",
-   "Shares Held": "621756",
-   "SEDOL": "BW5VLQ4"
   },
   {
    "Name": "Kingsgate Consolidated Ltd.",
    "Ticker": "KCN AU",
    "Identifier": "6492731",
-   "Weight": "4.47",
-   "Market Value": "14092175.35",
+   "Weight": "4.57",
+   "Market Value": "14434591.94",
    "Shares Held": "4789385",
    "SEDOL": "6492731"
+  },
+  {
+   "Name": "Seabridge Gold Inc.",
+   "Ticker": "SA",
+   "Identifier": "BW5VLQ4",
+   "Weight": "4.5",
+   "Market Value": "14219559.72",
+   "Shares Held": "621756",
+   "SEDOL": "BW5VLQ4"
   },
   {
    "Name": "PDI Gold Ltd.",
    "Ticker": "PDI AU",
    "Identifier": "B3N05H9",
-   "Weight": "4.26",
-   "Market Value": "13427032.29",
+   "Weight": "4.36",
+   "Market Value": "13777639.8",
    "Shares Held": "4145951",
    "SEDOL": "B3N05H9"
   },
@@ -89,17 +89,35 @@
    "Name": "Ora Banda Mining Ltd.",
    "Ticker": "OBM AU",
    "Identifier": "BKDX544",
-   "Weight": "4.16",
-   "Market Value": "13088877.45",
+   "Weight": "4.24",
+   "Market Value": "13410874.15",
    "Shares Held": "14152570",
    "SEDOL": "BKDX544"
+  },
+  {
+   "Name": "Alkane Resources Ltd.",
+   "Ticker": "ALK AU",
+   "Identifier": "6014027",
+   "Weight": "4.21",
+   "Market Value": "13293185.98",
+   "Shares Held": "10576365",
+   "SEDOL": "6014027"
+  },
+  {
+   "Name": "DRDGOLD Ltd.",
+   "Ticker": "DRD SJ",
+   "Identifier": "6267780",
+   "Weight": "4.19",
+   "Market Value": "13244096.56",
+   "Shares Held": "5752574",
+   "SEDOL": "6267780"
   },
   {
    "Name": "TR Anadolu Metal Madencilik Isletmeleri AS",
    "Ticker": "TRMET TI",
    "Identifier": "B03MVQ5",
-   "Weight": "4.15",
-   "Market Value": "13084203.58",
+   "Weight": "4.17",
+   "Market Value": "13175003.49",
    "Shares Held": "6410757",
    "SEDOL": "B03MVQ5"
   },
@@ -107,35 +125,17 @@
    "Name": "Turk Altin Isletmeleri AS",
    "Ticker": "TRALT TI",
    "Identifier": "B3LP189",
-   "Weight": "4.14",
-   "Market Value": "13029795.01",
+   "Weight": "4.13",
+   "Market Value": "13057147.57",
    "Shares Held": "18880247",
    "SEDOL": "B3LP189"
-  },
-  {
-   "Name": "DRDGOLD Ltd.",
-   "Ticker": "DRD SJ",
-   "Identifier": "6267780",
-   "Weight": "4.13",
-   "Market Value": "13015958.42",
-   "Shares Held": "5752574",
-   "SEDOL": "6267780"
-  },
-  {
-   "Name": "Alkane Resources Ltd.",
-   "Ticker": "ALK AU",
-   "Identifier": "6014027",
-   "Weight": "4.11",
-   "Market Value": "12949116.56",
-   "Shares Held": "10576365",
-   "SEDOL": "6014027"
   },
   {
    "Name": "Fortuna Mining Corp.",
    "Ticker": "FVI CN",
    "Identifier": "BPLQGB4",
-   "Weight": "4.07",
-   "Market Value": "12822448.13",
+   "Weight": "4.01",
+   "Market Value": "12668180.48",
    "Shares Held": "1456943",
    "SEDOL": "BPLQGB4"
   },
@@ -143,35 +143,35 @@
    "Name": "Endeavour Silver Corp.",
    "Ticker": "EDR CN",
    "Identifier": "2980003",
-   "Weight": "3.96",
-   "Market Value": "12465387.74",
+   "Weight": "3.9",
+   "Market Value": "12331007.94",
    "Shares Held": "1729436",
    "SEDOL": "2980003"
-  },
-  {
-   "Name": "Hycroft Mining Holding Corp.",
-   "Ticker": "HYMC",
-   "Identifier": "BS70KX1",
-   "Weight": "3.85",
-   "Market Value": "12129822.11",
-   "Shares Held": "669047",
-   "SEDOL": "BS70KX1"
   },
   {
    "Name": "Catalyst Metals Ltd.",
    "Ticker": "CYL AU",
    "Identifier": "B17P5V0",
-   "Weight": "3.68",
-   "Market Value": "11603441",
+   "Weight": "3.82",
+   "Market Value": "12088346.65",
    "Shares Held": "3711098",
    "SEDOL": "B17P5V0"
+  },
+  {
+   "Name": "Hycroft Mining Holding Corp.",
+   "Ticker": "HYMC",
+   "Identifier": "BS70KX1",
+   "Weight": "3.78",
+   "Market Value": "11942488.95",
+   "Shares Held": "669047",
+   "SEDOL": "BS70KX1"
   },
   {
    "Name": "Tongguan Gold Group Ltd.",
    "Ticker": "340 HK",
    "Identifier": "BFMKZ63",
-   "Weight": "3.48",
-   "Market Value": "10961501.05",
+   "Weight": "3.67",
+   "Market Value": "11591205.09",
    "Shares Held": "36312000",
    "SEDOL": "BFMKZ63"
   },
@@ -180,7 +180,7 @@
    "Ticker": "PPTA CN",
    "Identifier": "BNNNK40",
    "Weight": "3.01",
-   "Market Value": "9479756.23",
+   "Market Value": "9516721.33",
    "Shares Held": "536214",
    "SEDOL": "BNNNK40"
   },
@@ -188,8 +188,8 @@
    "Name": "i-80 Gold Corp.",
    "Ticker": "IAU CN",
    "Identifier": "BN96CD6",
-   "Weight": "2.95",
-   "Market Value": "9284742.67",
+   "Weight": "2.94",
+   "Market Value": "9284091.09",
    "Shares Held": "7516685",
    "SEDOL": "BN96CD6"
   },
@@ -197,8 +197,8 @@
    "Name": "Omai Gold Mines Corp.",
    "Ticker": "OMG CN",
    "Identifier": "BN6KMB9",
-   "Weight": "2.33",
-   "Market Value": "7343648.49",
+   "Weight": "2.12",
+   "Market Value": "6712434.58",
    "Shares Held": "6419385",
    "SEDOL": "BN6KMB9"
   },
@@ -206,8 +206,8 @@
    "Name": "Bellevue Gold Ltd.",
    "Ticker": "BGL AU",
    "Identifier": "BFZ31P0",
-   "Weight": "1.71",
-   "Market Value": "5386012.45",
+   "Weight": "1.74",
+   "Market Value": "5496556.72",
    "Shares Held": "4870430",
    "SEDOL": "BFZ31P0"
   },
@@ -215,8 +215,8 @@
    "Name": "Orezone Gold Corp.",
    "Ticker": "ORE CN",
    "Identifier": "B5BVW11",
-   "Weight": "1.65",
-   "Market Value": "5187617.22",
+   "Weight": "1.62",
+   "Market Value": "5127400.25",
    "Shares Held": "2842914",
    "SEDOL": "B5BVW11"
   },
@@ -224,8 +224,8 @@
    "Name": "Mineros SA",
    "Ticker": "MSA CN",
    "Identifier": "BP0QM95",
-   "Weight": "1.61",
-   "Market Value": "5069140.25",
+   "Weight": "1.57",
+   "Market Value": "4967678.43",
    "Shares Held": "960474",
    "SEDOL": "BP0QM95"
   },
@@ -234,7 +234,7 @@
    "Ticker": "RSG AU",
    "Identifier": "6410636",
    "Weight": "1.51",
-   "Market Value": "4744485.71",
+   "Market Value": "4761292.04",
    "Shares Held": "5544406",
    "SEDOL": "6410636"
   },
@@ -242,7 +242,7 @@
    "Name": "Philex Mining Corp.",
    "Ticker": "PX PM",
    "Identifier": "B1FHVG5",
-   "Weight": "1.39",
+   "Weight": "1.38",
    "Market Value": "4369376.26",
    "Shares Held": "31377400",
    "SEDOL": "B1FHVG5"
@@ -251,8 +251,8 @@
    "Name": "Rio2 Ltd.",
    "Ticker": "RIO CN",
    "Identifier": "BGC0ML4",
-   "Weight": "1.24",
-   "Market Value": "3902308.28",
+   "Weight": "1.2",
+   "Market Value": "3806474.4",
    "Shares Held": "2269471",
    "SEDOL": "BGC0ML4"
   },
@@ -260,8 +260,8 @@
    "Name": "Southern Cross Gold Consolidated Ltd.",
    "Ticker": "SXGC CN",
    "Identifier": "BTFK8C5",
-   "Weight": "1.19",
-   "Market Value": "3750017.39",
+   "Weight": "1.18",
+   "Market Value": "3722516.3",
    "Shares Held": "646878",
    "SEDOL": "BTFK8C5"
   },
@@ -270,7 +270,7 @@
    "Ticker": "CNL CN",
    "Identifier": "BN79Z49",
    "Weight": "1.16",
-   "Market Value": "3648225.04",
+   "Market Value": "3657768.8",
    "Shares Held": "349105",
    "SEDOL": "BN79Z49"
   },
@@ -278,8 +278,8 @@
    "Name": "McEwen Inc.",
    "Ticker": "MUX",
    "Identifier": "BQGD8H7",
-   "Weight": "0.9",
-   "Market Value": "2842227.36",
+   "Weight": "0.89",
+   "Market Value": "2816850.33",
    "Shares Held": "281967",
    "SEDOL": "BQGD8H7"
   },
@@ -287,9 +287,9 @@
    "Name": "Cash Equivalent",
    "Ticker": "",
    "Identifier": "",
-   "Weight": "0.18",
-   "Market Value": "540655.96",
-   "Shares Held": "540655.96",
+   "Weight": "0.17",
+   "Market Value": "536549.55",
+   "Shares Held": "536549.55",
    "SEDOL": ""
   }
  ]
