@@ -116,8 +116,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 477,
-  "asOf": "Dec 08 2026",
+  "totalRows": 478,
+  "asOf": "Dec 09 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)"
  }
 }

@@ -2,7 +2,7 @@
  "ticker": "METL",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 314,
+ "totalRows": 315,
  "headers": [
   "Date",
   "Close",
@@ -1893,6 +1893,12 @@
    "Close": "19.989",
    "Adj Close": "19.99",
    "Volume": "18200"
+  },
+  {
+   "Date": "Dec 09 2026",
+   "Close": "20.091",
+   "Adj Close": "20.09",
+   "Volume": "2189"
   }
  ]
 }
