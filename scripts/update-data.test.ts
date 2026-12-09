@@ -199,7 +199,7 @@ describe('controls 2', () => {
 
   test('--help lists every control independent of the cwd and redacts the SEC contact', async () => {
     const child = Bun.spawn([process.execPath, join(scriptsDir, 'update-data.ts'), '--help'], {
-      cwd: tmpdir(), stdout: 'pipe', stderr: 'pipe', env: { PATH: process.env.PATH ?? '', HOME: process.env.HOME ?? '' },
+      cwd: tmpdir(), stdout: 'pipe', stderr: 'pipe', env: { NODE_ENV: 'test', PATH: process.env.PATH ?? '', HOME: process.env.HOME ?? '' },
     });
     const help = await new Response(child.stdout).text();
     await child.exited;
@@ -208,7 +208,7 @@ describe('controls 2', () => {
       expect(USAGE).toContain(tenor ? `${tenor[1]}_YTD|1Y|3Y|5Y|10Y` : name);
       expect(help).toContain(name);
     }
-    expect(file.SEC_UA).toBe('daggerok ETF feed daggerok@gmail.com');
+    expect(file.SEC_UA).toBe('');
     expect(readConfig({}).secUa).toBe(file.SEC_UA);
     expect(resolveControls(file, { SEC_UA: 'adv' }, { SEC_UA: 'in' }, { SEC_UA: 'protected' }).SEC_UA).toBe('protected');
     expect(help).toContain('SEC_UA=<redacted>');
