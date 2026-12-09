@@ -876,11 +876,11 @@ describe('pipeline 4', () => {
     windowed(1, 1);
     await box.run({ TICKERS: 'URNM', HISTORY_RANGE: '1y' });
     expect(snapshot()).toEqual(first);
-    // the closes did not join (doubled): the fund is kept exactly as published and reported failed
+    // the closes did not join (doubled): the history stays as published and the fund is no longer failed (joinWindowedChart)
     windowed(1, 2);
     await box.run({ TICKERS: 'URNM', HISTORY_RANGE: '1y' });
     expect(snapshot()).toEqual(first);
-    expect(process.exitCode).toBe(1);
+    expect(process.exitCode ?? 0).toBe(0);
     process.exitCode = 0;
     // Yahoo re-adjusted the whole series after a distribution: the older published row follows the window, none is lost
     windowed(0.98, 1);
@@ -897,7 +897,7 @@ describe('pipeline 4', () => {
     windowed(1, 2);
     await box.run({ TICKERS: 'URNM' });
     expect(snapshot()).toEqual(joined);
-    expect(process.exitCode).toBe(1);
+    expect(process.exitCode ?? 0).toBe(0);
     process.exitCode = 0;
   });
 
@@ -966,6 +966,38 @@ describe('pipeline 5', () => {
     box.setDown();
     await box.run();
     expect(newFunds()).toEqual(['NEW FUNDS: SETM']);
+  });
+
+  test('a chart that does not join is asked once more from the last published day minus 10 days: not joined twice keeps the history and updates the fund', async () => {
+    const box = sandbox();
+    await box.run({ TICKERS: 'URNM' });
+    const history = (): string => box.read('funds/URNM/history/001.json');
+    const published = history();
+    const meta = box.read('funds/URNM/meta.json');
+    const good = globalThis.fetch;
+    // Yahoo answers ONE bar 13 days after the last published day, the retry too: no overlap twice; the issuer NAV changes
+    globalThis.fetch = (async (input: unknown) => {
+      const url = String(input);
+      box.urls.push(url);
+      if (/sprottetfs\.com\/urnm-sprott-etf\/$/.test(url)) return new Response(pageHtml({ ticker: 'URNM' }).replace('$47.63', '$48.10'));
+      if (!url.includes('/v8/finance/chart/') || url.includes('includePrePost=false')) return good(url);
+      const result = JSON.parse(JSON.stringify(chartPayload.chart.result[0]));
+      result.timestamp = [ts('2026-10-13')];
+      result.indicators.quote[0].close = [48];
+      result.indicators.quote[0].volume = [100];
+      result.indicators.adjclose[0].adjclose = [48];
+      return new Response(JSON.stringify({ chart: { result: [result] } }));
+    }) as unknown as typeof fetch;
+    box.urls.length = 0;
+    box.logs.length = 0;
+    await box.run({ TICKERS: 'URNM' });
+    expect(process.exitCode ?? 0).toBe(0);
+    expect(history()).toBe(published);
+    expect(box.read('funds/URNM/meta.json')).not.toBe(meta);
+    expect(box.urls.some((url) => url.includes('/v8/finance/chart/URNM?') && url.includes(`period1=${ts('2026-09-20')}&`))).toBe(true); // Sep 30 minus 10 days
+    const lines = box.logs.filter((line) => line.startsWith('[ chart    ] URNM:'));
+    expect(lines).toHaveLength(1);
+    expect(lines[0]).toContain('kept the published history');
   });
 });
 
