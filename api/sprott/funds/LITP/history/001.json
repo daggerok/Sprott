@@ -2,7 +2,7 @@
  "ticker": "LITP",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 967,
+ "totalRows": 968,
  "headers": [
   "Date",
   "Close",
@@ -5811,6 +5811,12 @@
    "Close": "5.741",
    "Adj Close": "5.74",
    "Volume": "21800"
+  },
+  {
+   "Date": "Dec 10 2026",
+   "Close": "5.5951",
+   "Adj Close": "5.6",
+   "Volume": "17752"
   }
  ]
 }
