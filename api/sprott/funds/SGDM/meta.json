@@ -33,28 +33,28 @@
   "net": 0.46
  },
  "nav": {
-  "display": "$71.47",
-  "value": 71.47,
-  "asOfDate": "Dec 09 2026"
+  "display": "$67.20",
+  "value": 67.2,
+  "asOfDate": "Dec 10 2026"
  },
  "marketPrice": {
-  "display": "$71.52",
-  "value": 71.52,
-  "asOfDate": "Dec 09 2026"
+  "display": "$67.11",
+  "value": 67.11,
+  "asOfDate": "Dec 10 2026"
  },
  "premiumDiscount": {
-  "display": "0.07%",
-  "value": 0.07
+  "display": "-0.13%",
+  "value": -0.13
  },
  "aum": {
-  "display": "$617.54 Million",
-  "value": 617540000,
-  "asOfDate": "Dec 09 2026",
+  "display": "$580.57 Million",
+  "value": 580570000,
+  "asOfDate": "Dec 10 2026",
   "source": "sprottetfs.com fund page (Total Net Asset Value)"
  },
  "yields": {
-  "dividendYield": 1.02,
-  "dividendYieldText": "1.02%",
+  "dividendYield": 1.09,
+  "dividendYieldText": "1.09%",
   "dividendYieldKind": "indicated (latest distribution x payments per year / market price)",
   "secYield": null,
   "secYieldText": "—",
@@ -150,8 +150,8 @@
   ],
   "pageSize": 250,
   "totalRows": 48,
-  "asOfDate": "2026-12-09",
-  "asOf": "Dec 09 2026",
+  "asOfDate": "2026-12-10",
+  "asOf": "Dec 10 2026",
   "source": "sprottetfs.com \"Download All Holdings\" CSV",
   "status": "available"
  },
