@@ -2,7 +2,7 @@
  "ticker": "SGDM",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3122,
+ "totalRows": 3123,
  "headers": [
   "Date",
   "Close",
@@ -741,6 +741,12 @@
    "Close": "67.010002",
    "Adj Close": "67.01",
    "Volume": "96700"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "Close": "66.75",
+   "Adj Close": "66.75",
+   "Volume": "5142"
   }
  ]
 }

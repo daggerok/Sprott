@@ -2,7 +2,7 @@
  "ticker": "URNM",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1764,
+ "totalRows": 1765,
  "headers": [
   "Date",
   "Close",
@@ -4593,6 +4593,12 @@
    "Close": "36.009998",
    "Adj Close": "36.01",
    "Volume": "684900"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "Close": "36.215801",
+   "Adj Close": "36.22",
+   "Volume": "139189"
   }
  ]
 }
