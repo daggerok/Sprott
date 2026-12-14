@@ -995,7 +995,7 @@ describe('pipeline 5', () => {
     expect(history()).toBe(published);
     expect(box.read('funds/URNM/meta.json')).not.toBe(meta);
     expect(box.urls.some((url) => url.includes('/v8/finance/chart/URNM?') && url.includes(`period1=${ts('2026-09-20')}&`))).toBe(true); // Sep 30 minus 10 days
-    const lines = box.logs.filter((line) => line.startsWith('[ chart    ] URNM:'));
+    const lines = box.logs.filter((line) => line.startsWith('[ chart     ] URNM:'));
     expect(lines).toHaveLength(1);
     expect(lines[0]).toContain('kept the published history');
   });
