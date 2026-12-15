@@ -11,6 +11,7 @@ import {
   parseDistributionsSection, parseReturnTable, parseSecCompanyNames, parseSecFundTickers, parseSitemapFundPages, parseSprottPerformance, performanceAsOfDate,
   priceReturns, readConfig, resolveControls, retainReturns, runPool, runtimeControls, samePublishedContent, storedDateIso,
   tickerFromSlug, toIsoDate, totalToAnnualized, withoutStamps, FETCH_TIMEOUT_MS,
+  cliFlags, CLI_FLAGS_HELP,
 } from './update-data';
 import type { CatalogFund } from './update-data';
 
@@ -107,7 +108,9 @@ describe('controls', () => {
     expect(resolveControls({}, {}, {}, { SPROTT_LIMIT: '3' }).MAX_FETCHES).toBe('3');
     expect(resolveControls({}, {}, {}, { HISTORICAL_PAGE_SIZE: '500' }).HISTORY_PAGE_SIZE).toBe('500');
   });
+});
 
+describe('controls 3', () => {
   test('strict validation rejects bad values, unknown keys and CR/LF/NUL, never falls back silently', () => {
     for (const value of [
       { UNKNOWN: 1 }, { SEC_UA: 'x\nEVIL=yes' }, { SEC_UA: 'x\rfoo' }, { SEC_UA: 'x\0bad' },
@@ -141,6 +144,7 @@ describe('controls', () => {
     expect((await runtimeControls({ CONCURRENCY: '7' })).CONCURRENCY).toBe('7');
     expect((await runtimeControls({ SPROTT_TICKERS: 'URNM' })).TICKERS).toBe('URNM');
   });
+  test('cli flags set their env vars', () => { expect(cliFlags(['-l', '3', '-p', '2']).env).toEqual({ MAX_FETCHES: '3', CONCURRENCY: '2' }); expect(CLI_FLAGS_HELP).toContain('--limit'); expect(CLI_FLAGS_HELP).toContain('for tests'); });
 });
 
 describe('controls 2', () => {
