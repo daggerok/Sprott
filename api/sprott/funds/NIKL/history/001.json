@@ -2,7 +2,7 @@
  "ticker": "NIKL",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 937,
+ "totalRows": 938,
  "headers": [
   "Date",
   "Close",
@@ -5631,6 +5631,12 @@
    "Close": "9.599",
    "Adj Close": "9.6",
    "Volume": "23400"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "9.63",
+   "Adj Close": "9.63",
+   "Volume": "18869"
   }
  ]
 }
