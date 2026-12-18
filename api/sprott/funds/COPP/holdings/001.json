@@ -17,8 +17,8 @@
    "Name": "Freeport-McMoRan Inc.",
    "Ticker": "FCX",
    "Identifier": "2352118",
-   "Weight": "23.45",
-   "Market Value": "39988760.4",
+   "Weight": "24.16",
+   "Market Value": "42248012.4",
    "Shares Held": "836760",
    "SEDOL": "2352118"
   },
@@ -26,8 +26,8 @@
    "Name": "Teck Resources Ltd.",
    "Ticker": "TECK",
    "Identifier": "2124533",
-   "Weight": "11.51",
-   "Market Value": "19630851.32",
+   "Weight": "11.7",
+   "Market Value": "20452355.56",
    "Shares Held": "387502",
    "SEDOL": "2124533"
   },
@@ -35,8 +35,8 @@
    "Name": "Antofagasta PLC",
    "Ticker": "ANTO LN",
    "Identifier": "0045614",
-   "Weight": "8.59",
-   "Market Value": "14656136.79",
+   "Weight": "8.61",
+   "Market Value": "15061655.47",
    "Shares Held": "407337",
    "SEDOL": "0045614"
   },
@@ -44,8 +44,8 @@
    "Name": "Sprott Physical Copper Trust",
    "Ticker": "COP/U",
    "Identifier": "BRF1V03",
-   "Weight": "5.75",
-   "Market Value": "9799344.9",
+   "Weight": "5.78",
+   "Market Value": "10104915.87",
    "Shares Held": "1053693",
    "SEDOL": "BRF1V03"
   },
@@ -53,35 +53,35 @@
    "Name": "Hudbay Minerals Inc.",
    "Ticker": "HBM",
    "Identifier": "B05BQ98",
-   "Weight": "4.93",
-   "Market Value": "8400174.24",
+   "Weight": "5.16",
+   "Market Value": "9028269.46",
    "Shares Held": "479462",
    "SEDOL": "B05BQ98"
-  },
-  {
-   "Name": "Lundin Mining Corp.",
-   "Ticker": "LUN CN",
-   "Identifier": "2866857",
-   "Weight": "4.72",
-   "Market Value": "8048471.33",
-   "Shares Held": "466834",
-   "SEDOL": "2866857"
   },
   {
    "Name": "Southern Copper Corp.",
    "Ticker": "SCCO",
    "Identifier": "2823777",
-   "Weight": "4.72",
-   "Market Value": "8048761",
+   "Weight": "4.82",
+   "Market Value": "8433043.95",
    "Shares Held": "60517",
    "SEDOL": "2823777"
+  },
+  {
+   "Name": "Lundin Mining Corp.",
+   "Ticker": "LUN CN",
+   "Identifier": "2866857",
+   "Weight": "4.78",
+   "Market Value": "8360626.92",
+   "Shares Held": "466834",
+   "SEDOL": "2866857"
   },
   {
    "Name": "KGHM Polska Miedz SA",
    "Ticker": "KGH PW",
    "Identifier": "5263251",
-   "Weight": "4.19",
-   "Market Value": "7140255.78",
+   "Weight": "4.22",
+   "Market Value": "7377551.05",
    "Shares Held": "130901",
    "SEDOL": "5263251"
   },
@@ -89,8 +89,8 @@
    "Name": "First Quantum Minerals Ltd.",
    "Ticker": "FM CN",
    "Identifier": "2347608",
-   "Weight": "3.99",
-   "Market Value": "6804317.24",
+   "Weight": "4.13",
+   "Market Value": "7216483.08",
    "Shares Held": "375775",
    "SEDOL": "2347608"
   },
@@ -99,7 +99,7 @@
    "Ticker": "SFR AU",
    "Identifier": "6739739",
    "Weight": "2.99",
-   "Market Value": "5101347.22",
+   "Market Value": "5225195.76",
    "Shares Held": "445046",
    "SEDOL": "6739739"
   },
@@ -107,8 +107,8 @@
    "Name": "Capstone Copper Corp.",
    "Ticker": "CS CN",
    "Identifier": "BMY5XY9",
-   "Weight": "2.6",
-   "Market Value": "4428921.77",
+   "Weight": "2.74",
+   "Market Value": "4787332.21",
    "Shares Held": "774095",
    "SEDOL": "BMY5XY9"
   },
@@ -116,8 +116,8 @@
    "Name": "Amman Mineral Internasional PT",
    "Ticker": "AMMN IJ",
    "Identifier": "BRK2Z98",
-   "Weight": "2.5",
-   "Market Value": "4267925.93",
+   "Weight": "2.47",
+   "Market Value": "4324364.5",
    "Shares Held": "21651200",
    "SEDOL": "BRK2Z98"
   },
@@ -126,7 +126,7 @@
    "Ticker": "1208 HK",
    "Identifier": "6728793",
    "Weight": "2.35",
-   "Market Value": "4008515.14",
+   "Market Value": "4105184.46",
    "Shares Held": "5405700",
    "SEDOL": "6728793"
   },
@@ -134,62 +134,62 @@
    "Name": "Ivanhoe Mines Ltd.",
    "Ticker": "IVN CN",
    "Identifier": "BD73C40",
-   "Weight": "1.84",
-   "Market Value": "3133643.93",
+   "Weight": "1.88",
+   "Market Value": "3292660.34",
    "Shares Held": "737122",
    "SEDOL": "BD73C40"
-  },
-  {
-   "Name": "iShares MSCI India ETF",
-   "Ticker": "INDA",
-   "Identifier": "B6XGR72",
-   "Weight": "1.32",
-   "Market Value": "2256206.78",
-   "Shares Held": "42386",
-   "SEDOL": "B6XGR72"
-  },
-  {
-   "Name": "Trekor Metals Ltd.",
-   "Ticker": "TGB",
-   "Identifier": "BRSCTS7",
-   "Weight": "1.27",
-   "Market Value": "2163778.38",
-   "Shares Held": "382293",
-   "SEDOL": "BRSCTS7"
   },
   {
    "Name": "ERO Copper Corp.",
    "Ticker": "ERO",
    "Identifier": "BD6D4V2",
-   "Weight": "1.22",
-   "Market Value": "2087484.05",
+   "Weight": "1.33",
+   "Market Value": "2317488.82",
    "Shares Held": "109007",
    "SEDOL": "BD6D4V2"
   },
   {
-   "Name": "Minsur SA",
-   "Ticker": "MINSURI1",
-   "Identifier": "2595797",
-   "Weight": "1.14",
-   "Market Value": "1951901.82",
-   "Shares Held": "1159371",
-   "SEDOL": "2595797"
+   "Name": "Trekor Metals Ltd.",
+   "Ticker": "TGB",
+   "Identifier": "BRSCTS7",
+   "Weight": "1.33",
+   "Market Value": "2320518.51",
+   "Shares Held": "382293",
+   "SEDOL": "BRSCTS7"
+  },
+  {
+   "Name": "iShares MSCI India ETF",
+   "Ticker": "INDA",
+   "Identifier": "B6XGR72",
+   "Weight": "1.29",
+   "Market Value": "2246881.86",
+   "Shares Held": "42386",
+   "SEDOL": "B6XGR72"
   },
   {
    "Name": "NGEx Minerals Ltd.",
    "Ticker": "NGEX CN",
    "Identifier": "BXQ75J9",
-   "Weight": "1.14",
-   "Market Value": "1936043.46",
+   "Weight": "1.18",
+   "Market Value": "2058535.39",
    "Shares Held": "164313",
    "SEDOL": "BXQ75J9"
+  },
+  {
+   "Name": "Minsur SA",
+   "Ticker": "MINSURI1",
+   "Identifier": "2595797",
+   "Weight": "1.15",
+   "Market Value": "2003232.83",
+   "Shares Held": "1159371",
+   "SEDOL": "2595797"
   },
   {
    "Name": "ATALAYA MINING COPPER SA",
    "Ticker": "ATYM LN",
    "Identifier": "BYZTVM8",
-   "Weight": "0.9",
-   "Market Value": "1538738.31",
+   "Weight": "0.88",
+   "Market Value": "1532615.57",
    "Shares Held": "162424",
    "SEDOL": "BYZTVM8"
   },
@@ -198,88 +198,79 @@
    "Ticker": "CVERDEC1",
    "Identifier": "2677929",
    "Weight": "0.62",
-   "Market Value": "1049514",
+   "Market Value": "1076733",
    "Shares Held": "21100",
    "SEDOL": "2677929"
-  },
-  {
-   "Name": "Cash Equivalent",
-   "Ticker": "",
-   "Identifier": "",
-   "Weight": "0.58",
-   "Market Value": "954334.72",
-   "Shares Held": "954334.72",
-   "SEDOL": ""
   },
   {
    "Name": "FireFly Metals Ltd.",
    "Ticker": "FFM AU",
    "Identifier": "BPDXXB2",
    "Weight": "0.43",
-   "Market Value": "739713.15",
+   "Market Value": "752142.46",
    "Shares Held": "829846",
    "SEDOL": "BPDXXB2"
-  },
-  {
-   "Name": "Sociedad Punta del Cobre SA",
-   "Ticker": "PUCOBREC",
-   "Identifier": "BGPFS63",
-   "Weight": "0.43",
-   "Market Value": "736151.61",
-   "Shares Held": "41308",
-   "SEDOL": "BGPFS63"
   },
   {
    "Name": "Amerigo Resources Ltd.",
    "Ticker": "ARG CN",
    "Identifier": "2855822",
-   "Weight": "0.41",
-   "Market Value": "697491.48",
+   "Weight": "0.42",
+   "Market Value": "742745.44",
    "Shares Held": "155208",
    "SEDOL": "2855822"
+  },
+  {
+   "Name": "Sociedad Punta del Cobre SA",
+   "Ticker": "PUCOBREC",
+   "Identifier": "BGPFS63",
+   "Weight": "0.42",
+   "Market Value": "733936.77",
+   "Shares Held": "41308",
+   "SEDOL": "BGPFS63"
   },
   {
    "Name": "Ivanhoe Electric Inc. / US",
    "Ticker": "IE",
    "Identifier": "BPF0KH6",
    "Weight": "0.41",
-   "Market Value": "701991.75",
+   "Market Value": "715905.1",
    "Shares Held": "126485",
    "SEDOL": "BPF0KH6"
   },
   {
-   "Name": "Osisko Metals Inc.",
-   "Ticker": "OM CN",
-   "Identifier": "BYW9WY0",
+   "Name": "Faraday Copper Corp.",
+   "Ticker": "FDY CN",
+   "Identifier": "BLNNJN8",
    "Weight": "0.35",
-   "Market Value": "591856.67",
-   "Shares Held": "797596",
-   "SEDOL": "BYW9WY0"
+   "Market Value": "609994.54",
+   "Shares Held": "272694",
+   "SEDOL": "BLNNJN8"
   },
   {
    "Name": "Solaris Resources Inc.",
    "Ticker": "SLS CN",
    "Identifier": "BMQ5701",
    "Weight": "0.35",
-   "Market Value": "591167",
+   "Market Value": "608211.75",
    "Shares Held": "122829",
    "SEDOL": "BMQ5701"
   },
   {
-   "Name": "Faraday Copper Corp.",
-   "Ticker": "FDY CN",
-   "Identifier": "BLNNJN8",
+   "Name": "Osisko Metals Inc.",
+   "Ticker": "OM CN",
+   "Identifier": "BYW9WY0",
    "Weight": "0.34",
-   "Market Value": "576799.96",
-   "Shares Held": "272694",
-   "SEDOL": "BLNNJN8"
+   "Market Value": "591036.89",
+   "Shares Held": "797596",
+   "SEDOL": "BYW9WY0"
   },
   {
    "Name": "Gruvaktiebolaget Viscaria",
    "Ticker": "VISC SS",
    "Identifier": "BNDXB92",
-   "Weight": "0.26",
-   "Market Value": "438105.67",
+   "Weight": "0.25",
+   "Market Value": "433760.19",
    "Shares Held": "295880",
    "SEDOL": "BNDXB92"
   },
@@ -287,8 +278,8 @@
    "Name": "Marimaca Copper Corp.",
    "Ticker": "MARI CN",
    "Identifier": "BKSCZX5",
-   "Weight": "0.23",
-   "Market Value": "384883.86",
+   "Weight": "0.22",
+   "Market Value": "388864.95",
    "Shares Held": "93118",
    "SEDOL": "BKSCZX5"
   },
@@ -297,34 +288,34 @@
    "Ticker": "ATX CN",
    "Identifier": "BJLHNG9",
    "Weight": "0.21",
-   "Market Value": "360921.25",
+   "Market Value": "362924.27",
    "Shares Held": "361410",
    "SEDOL": "BJLHNG9"
-  },
-  {
-   "Name": "Philex Mining Corp.",
-   "Ticker": "PX PM",
-   "Identifier": "B1FHVG5",
-   "Weight": "0.21",
-   "Market Value": "351164.09",
-   "Shares Held": "2459300",
-   "SEDOL": "B1FHVG5"
   },
   {
    "Name": "Regulus Resources Inc.",
    "Ticker": "REG CN",
    "Identifier": "BRGW934",
    "Weight": "0.21",
-   "Market Value": "360723.56",
+   "Market Value": "368620.76",
    "Shares Held": "121246",
    "SEDOL": "BRGW934"
+  },
+  {
+   "Name": "Philex Mining Corp.",
+   "Ticker": "PX PM",
+   "Identifier": "B1FHVG5",
+   "Weight": "0.2",
+   "Market Value": "344828.82",
+   "Shares Held": "2459300",
+   "SEDOL": "B1FHVG5"
   },
   {
    "Name": "Aldebaran Resources Inc.",
    "Ticker": "ALDE CN",
    "Identifier": "BVPW762",
-   "Weight": "0.2",
-   "Market Value": "332990.12",
+   "Weight": "0.19",
+   "Market Value": "337909.62",
    "Shares Held": "155390",
    "SEDOL": "BVPW762"
   },
@@ -332,35 +323,35 @@
    "Name": "Aeris Resources Ltd.",
    "Ticker": "AIS AU",
    "Identifier": "BZ8W0K2",
-   "Weight": "0.19",
-   "Market Value": "321315.67",
+   "Weight": "0.18",
+   "Market Value": "322063.95",
    "Shares Held": "1512871",
    "SEDOL": "BZ8W0K2"
-  },
-  {
-   "Name": "Anglo Asian Mining PLC",
-   "Ticker": "AAZ LN",
-   "Identifier": "B0C1817",
-   "Weight": "0.19",
-   "Market Value": "324808.86",
-   "Shares Held": "82904",
-   "SEDOL": "B0C1817"
   },
   {
    "Name": "AIC Mines Ltd.",
    "Ticker": "A1M AU",
    "Identifier": "BK9PVF7",
    "Weight": "0.18",
-   "Market Value": "302399.79",
+   "Market Value": "307594.45",
    "Shares Held": "696084",
    "SEDOL": "BK9PVF7"
+  },
+  {
+   "Name": "Anglo Asian Mining PLC",
+   "Ticker": "AAZ LN",
+   "Identifier": "B0C1817",
+   "Weight": "0.18",
+   "Market Value": "318212.87",
+   "Shares Held": "82904",
+   "SEDOL": "B0C1817"
   },
   {
    "Name": "PECOY COPPER Corp.",
    "Ticker": "PCU CN",
    "Identifier": "BTWQNW1",
    "Weight": "0.18",
-   "Market Value": "309479.27",
+   "Market Value": "314881.76",
    "Shares Held": "240568",
    "SEDOL": "BTWQNW1"
   },
@@ -369,7 +360,7 @@
    "Ticker": "AT PM",
    "Identifier": "BD0R0N4",
    "Weight": "0.17",
-   "Market Value": "297441.01",
+   "Market Value": "288930.12",
    "Shares Held": "1512700",
    "SEDOL": "BD0R0N4"
   },
@@ -378,34 +369,34 @@
    "Ticker": "KRY CN",
    "Identifier": "BV4K983",
    "Weight": "0.17",
-   "Market Value": "295316.65",
+   "Market Value": "303609.81",
    "Shares Held": "139617",
    "SEDOL": "BV4K983"
+  },
+  {
+   "Name": "Hercules Metals Corp.",
+   "Ticker": "BIG CN",
+   "Identifier": "BR2NNV7",
+   "Weight": "0.16",
+   "Market Value": "276823.99",
+   "Shares Held": "333100",
+   "SEDOL": "BR2NNV7"
   },
   {
    "Name": "Central Asia Metals PLC",
    "Ticker": "CAML LN",
    "Identifier": "B67KBV2",
    "Weight": "0.15",
-   "Market Value": "261733.45",
+   "Market Value": "260201.05",
    "Shares Held": "191859",
    "SEDOL": "B67KBV2"
-  },
-  {
-   "Name": "Hercules Metals Corp.",
-   "Ticker": "BIG CN",
-   "Identifier": "BR2NNV7",
-   "Weight": "0.15",
-   "Market Value": "263347.55",
-   "Shares Held": "333100",
-   "SEDOL": "BR2NNV7"
   },
   {
    "Name": "Imperial Metals Corp.",
    "Ticker": "III CN",
    "Identifier": "2878937",
    "Weight": "0.15",
-   "Market Value": "254850.39",
+   "Market Value": "265725.23",
    "Shares Held": "90069",
    "SEDOL": "2878937"
   },
@@ -414,7 +405,7 @@
    "Ticker": "ECU CN",
    "Identifier": "BN93CY8",
    "Weight": "0.14",
-   "Market Value": "232504.85",
+   "Market Value": "247962.22",
    "Shares Held": "216997",
    "SEDOL": "BN93CY8"
   },
@@ -423,61 +414,61 @@
    "Ticker": "MOON CN",
    "Identifier": "BPCQCN7",
    "Weight": "0.13",
-   "Market Value": "218921.32",
+   "Market Value": "230232.18",
    "Shares Held": "98648",
    "SEDOL": "BPCQCN7"
-  },
-  {
-   "Name": "Entree Resources Ltd.",
-   "Ticker": "ETG CN",
-   "Identifier": "BDT74S8",
-   "Weight": "0.12",
-   "Market Value": "199902.91",
-   "Shares Held": "144125",
-   "SEDOL": "BDT74S8"
   },
   {
    "Name": "Trilogy Metals Inc.",
    "Ticker": "TMQ",
    "Identifier": "BD89HT7",
    "Weight": "0.12",
-   "Market Value": "208369.12",
+   "Market Value": "213666.64",
    "Shares Held": "176584",
    "SEDOL": "BD89HT7"
+  },
+  {
+   "Name": "Entree Resources Ltd.",
+   "Ticker": "ETG CN",
+   "Identifier": "BDT74S8",
+   "Weight": "0.11",
+   "Market Value": "194635.38",
+   "Shares Held": "144125",
+   "SEDOL": "BDT74S8"
   },
   {
    "Name": "Panoro Minerals Ltd.",
    "Ticker": "PML CN",
    "Identifier": "2001551",
    "Weight": "0.11",
-   "Market Value": "183821.44",
+   "Market Value": "187990.13",
    "Shares Held": "319351",
    "SEDOL": "2001551"
+  },
+  {
+   "Name": "29Metals Ltd.",
+   "Ticker": "29M AU",
+   "Identifier": "BNNVRL0",
+   "Weight": "0.1",
+   "Market Value": "168340.77",
+   "Shares Held": "984730",
+   "SEDOL": "BNNVRL0"
   },
   {
    "Name": "Andina Copper Corp.",
    "Ticker": "ANDC CN",
    "Identifier": "BTPN222",
    "Weight": "0.1",
-   "Market Value": "166616.54",
+   "Market Value": "176237.55",
    "Shares Held": "316122",
    "SEDOL": "BTPN222"
-  },
-  {
-   "Name": "29Metals Ltd.",
-   "Ticker": "29M AU",
-   "Identifier": "BNNVRL0",
-   "Weight": "0.09",
-   "Market Value": "161611.93",
-   "Shares Held": "984730",
-   "SEDOL": "BNNVRL0"
   },
   {
    "Name": "Cobre Ltd.",
    "Ticker": "CBE AU",
    "Identifier": "BKX8Q80",
    "Weight": "0.09",
-   "Market Value": "155236.68",
+   "Market Value": "155598.2",
    "Shares Held": "1121863",
    "SEDOL": "BKX8Q80"
   },
@@ -485,26 +476,17 @@
    "Name": "Hot Chili Ltd.",
    "Ticker": "HCH AU",
    "Identifier": "BNRNW06",
-   "Weight": "0.09",
-   "Market Value": "154803.19",
+   "Weight": "0.08",
+   "Market Value": "148174.34",
    "Shares Held": "216691",
    "SEDOL": "BNRNW06"
-  },
-  {
-   "Name": "King Copper Discovery Corp.",
-   "Ticker": "KCP CN",
-   "Identifier": "BTJTLW9",
-   "Weight": "0.08",
-   "Market Value": "132459.63",
-   "Shares Held": "367308",
-   "SEDOL": "BTJTLW9"
   },
   {
    "Name": "Gunnison Copper Corp.",
    "Ticker": "GCU CN",
    "Identifier": "BT6MDV4",
    "Weight": "0.07",
-   "Market Value": "120806.82",
+   "Market Value": "120639.5",
    "Shares Held": "580658",
    "SEDOL": "BT6MDV4"
   },
@@ -513,43 +495,43 @@
    "Ticker": "KAN AU",
    "Identifier": "BQZCG48",
    "Weight": "0.07",
-   "Market Value": "118078.85",
+   "Market Value": "119062.54",
    "Shares Held": "219720",
    "SEDOL": "BQZCG48"
   },
   {
-   "Name": "Kingfisher Metals Corp.",
-   "Ticker": "KFR CN",
-   "Identifier": "BQXNYZ0",
+   "Name": "King Copper Discovery Corp.",
+   "Ticker": "KCP CN",
+   "Identifier": "BTJTLW9",
    "Weight": "0.07",
-   "Market Value": "111349.54",
-   "Shares Held": "150761",
-   "SEDOL": "BQXNYZ0"
+   "Market Value": "119557.3",
+   "Shares Held": "367308",
+   "SEDOL": "BTJTLW9"
   },
   {
    "Name": "Amarc Resources Ltd.",
    "Ticker": "AHR CN",
    "Identifier": "2023094",
    "Weight": "0.06",
-   "Market Value": "104070.04",
+   "Market Value": "101006.63",
    "Shares Held": "168611",
    "SEDOL": "2023094"
   },
   {
-   "Name": "KGL Resources Ltd.",
-   "Ticker": "KGL AU",
-   "Identifier": "B066SP2",
+   "Name": "Kingfisher Metals Corp.",
+   "Ticker": "KFR CN",
+   "Identifier": "BQXNYZ0",
    "Weight": "0.06",
-   "Market Value": "94499.05",
-   "Shares Held": "1398370",
-   "SEDOL": "B066SP2"
+   "Market Value": "108585.09",
+   "Shares Held": "150761",
+   "SEDOL": "BQXNYZ0"
   },
   {
    "Name": "Los Andes Copper Ltd.",
    "Ticker": "LA CN",
    "Identifier": "BN4GHY7",
    "Weight": "0.06",
-   "Market Value": "108143.56",
+   "Market Value": "106065.31",
    "Shares Held": "13923",
    "SEDOL": "BN4GHY7"
   },
@@ -558,7 +540,7 @@
    "Ticker": "PSC AU",
    "Identifier": "B7740P8",
    "Weight": "0.06",
-   "Market Value": "101555.59",
+   "Market Value": "104105.56",
    "Shares Held": "717241",
    "SEDOL": "B7740P8"
   },
@@ -567,7 +549,7 @@
    "Ticker": "CPR SJ",
    "Identifier": "BQBBB22",
    "Weight": "0.05",
-   "Market Value": "86452.3",
+   "Market Value": "86305.47",
    "Shares Held": "2540797",
    "SEDOL": "BQBBB22"
   },
@@ -576,7 +558,7 @@
    "Ticker": "CUU CN",
    "Identifier": "B02SP06",
    "Weight": "0.05",
-   "Market Value": "88228.65",
+   "Market Value": "92022.29",
    "Shares Held": "282714",
    "SEDOL": "B02SP06"
   },
@@ -585,7 +567,7 @@
    "Ticker": "FTZ CN",
    "Identifier": "BPDZ1S1",
    "Weight": "0.05",
-   "Market Value": "82358.95",
+   "Market Value": "82244.88",
    "Shares Held": "308461",
    "SEDOL": "BPDZ1S1"
   },
@@ -594,16 +576,34 @@
    "Ticker": "GLAD CN",
    "Identifier": "BP6JW10",
    "Weight": "0.05",
-   "Market Value": "89782.07",
+   "Market Value": "93555.87",
    "Shares Held": "112575",
    "SEDOL": "BP6JW10"
+  },
+  {
+   "Name": "KGL Resources Ltd.",
+   "Ticker": "KGL AU",
+   "Identifier": "B066SP2",
+   "Weight": "0.05",
+   "Market Value": "90208.69",
+   "Shares Held": "1398370",
+   "SEDOL": "B066SP2"
+  },
+  {
+   "Name": "Caravel Minerals Ltd.",
+   "Ticker": "CVV AU",
+   "Identifier": "B90KY77",
+   "Weight": "0.04",
+   "Market Value": "61843.41",
+   "Shares Held": "532592",
+   "SEDOL": "B90KY77"
   },
   {
    "Name": "China Daye Non-Ferrous Metals Mining Ltd.",
    "Ticker": "661 HK",
    "Identifier": "6571180",
    "Weight": "0.04",
-   "Market Value": "62938.52",
+   "Market Value": "62939.73",
    "Shares Held": "6755200",
    "SEDOL": "6571180"
   },
@@ -612,16 +612,34 @@
    "Ticker": "CGNT CN",
    "Identifier": "BPJJX70",
    "Weight": "0.04",
-   "Market Value": "69916.18",
+   "Market Value": "70377.89",
    "Shares Held": "161305",
    "SEDOL": "BPJJX70"
+  },
+  {
+   "Name": "Cyprium Metals Ltd.",
+   "Ticker": "CYM AU",
+   "Identifier": "BJDX9R8",
+   "Weight": "0.04",
+   "Market Value": "67446.38",
+   "Shares Held": "418208",
+   "SEDOL": "BJDX9R8"
+  },
+  {
+   "Name": "Midnight Sun Mining Corp.",
+   "Ticker": "MMA CN",
+   "Identifier": "B2NWY60",
+   "Weight": "0.04",
+   "Market Value": "61428.93",
+   "Shares Held": "249860",
+   "SEDOL": "B2NWY60"
   },
   {
    "Name": "Oroco Resource Corp.",
    "Ticker": "OCO CN",
    "Identifier": "B2QFFL8",
    "Weight": "0.04",
-   "Market Value": "64111.7",
+   "Market Value": "62791.69",
    "Shares Held": "355561",
    "SEDOL": "B2QFFL8"
   },
@@ -630,7 +648,7 @@
    "Ticker": "VALX CN",
    "Identifier": "BXM4CG0",
    "Weight": "0.04",
-   "Market Value": "75598.24",
+   "Market Value": "74129.19",
    "Shares Held": "32834",
    "SEDOL": "BXM4CG0"
   },
@@ -639,43 +657,16 @@
    "Ticker": "AR1 AU",
    "Identifier": "BK80SR4",
    "Weight": "0.03",
-   "Market Value": "55312.94",
+   "Market Value": "56673.79",
    "Shares Held": "1909845",
    "SEDOL": "BK80SR4"
-  },
-  {
-   "Name": "Caravel Minerals Ltd.",
-   "Ticker": "CVV AU",
-   "Identifier": "B90KY77",
-   "Weight": "0.03",
-   "Market Value": "56558.08",
-   "Shares Held": "532592",
-   "SEDOL": "B90KY77"
-  },
-  {
-   "Name": "Cyprium Metals Ltd.",
-   "Ticker": "CYM AU",
-   "Identifier": "BJDX9R8",
-   "Weight": "0.03",
-   "Market Value": "59214.91",
-   "Shares Held": "418208",
-   "SEDOL": "BJDX9R8"
-  },
-  {
-   "Name": "Midnight Sun Mining Corp.",
-   "Ticker": "MMA CN",
-   "Identifier": "B2NWY60",
-   "Weight": "0.03",
-   "Market Value": "58914.94",
-   "Shares Held": "249860",
-   "SEDOL": "B2NWY60"
   },
   {
    "Name": "Selkirk Copper Mines Inc.",
    "Ticker": "SCMI CN",
    "Identifier": "BQ3RBY0",
    "Weight": "0.03",
-   "Market Value": "49418.87",
+   "Market Value": "54584.56",
    "Shares Held": "107969",
    "SEDOL": "BQ3RBY0"
   },
@@ -684,7 +675,7 @@
    "Ticker": "INTR CN",
    "Identifier": "BQB5NK6",
    "Weight": "0.02",
-   "Market Value": "40229.74",
+   "Market Value": "41608.81",
    "Shares Held": "103588",
    "SEDOL": "BQB5NK6"
   },
@@ -693,7 +684,7 @@
    "Ticker": "KDK CN",
    "Identifier": "BLTZKP7",
    "Weight": "0.02",
-   "Market Value": "41055.31",
+   "Market Value": "40107.17",
    "Shares Held": "128695",
    "SEDOL": "BLTZKP7"
   },
@@ -702,7 +693,7 @@
    "Ticker": "VCU CN",
    "Identifier": "BVLJ6W6",
    "Weight": "0.02",
-   "Market Value": "33874.5",
+   "Market Value": "37018.86",
    "Shares Held": "92161",
    "SEDOL": "BVLJ6W6"
   },
@@ -711,8 +702,8 @@
    "Ticker": "AZSC CN",
    "Identifier": "C0JWBG8",
    "Weight": "0.01",
-   "Market Value": "22787.57",
-   "Shares Held": "18776.3",
+   "Market Value": "21195.25",
+   "Shares Held": "18776",
    "SEDOL": "C0JWBG8"
   },
   {
@@ -720,7 +711,7 @@
    "Ticker": "SAG CN",
    "Identifier": "BTLN356",
    "Weight": "0.01",
-   "Market Value": "18422.19",
+   "Market Value": "19147.56",
    "Shares Held": "54212",
    "SEDOL": "BTLN356"
   },
@@ -729,9 +720,18 @@
    "Ticker": "CENT CN",
    "Identifier": "BV8CYM4",
    "Weight": "0",
-   "Market Value": "5973.16",
+   "Market Value": "5766.06",
    "Shares Held": "9570",
    "SEDOL": "BV8CYM4"
+  },
+  {
+   "Name": "Cash Equivalent",
+   "Ticker": "",
+   "Identifier": "",
+   "Weight": "-1.19",
+   "Market Value": "-2059370.72",
+   "Shares Held": "-2059370.72",
+   "SEDOL": ""
   }
  ]
 }
