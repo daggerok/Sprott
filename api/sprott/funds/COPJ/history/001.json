@@ -2,7 +2,7 @@
  "ticker": "COPJ",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 973,
+ "totalRows": 974,
  "headers": [
   "Date",
   "Close",
@@ -5846,7 +5846,13 @@
    "Date": "Dec 17 2026",
    "Close": "27.41",
    "Adj Close": "27.41",
-   "Volume": "138602"
+   "Volume": "138600"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "27.379999",
+   "Adj Close": "27.38",
+   "Volume": "66400"
   }
  ]
 }

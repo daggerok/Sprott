@@ -2,7 +2,7 @@
  "ticker": "SGDM",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 3127,
+ "totalRows": 3128,
  "headers": [
   "Date",
   "Close",
