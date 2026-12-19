@@ -2,7 +2,7 @@
  "ticker": "SLVR",
  "page": 1,
  "pageSize": 250,
- "totalRows": 77,
+ "totalRows": 73,
  "headers": [
   "Name",
   "Ticker",
@@ -17,693 +17,657 @@
    "Name": "Sprott Physical Silver Trust",
    "Ticker": "PSLV",
    "Identifier": "B5SW4F5",
-   "Weight": "20.15",
-   "Market Value": "90011498.24",
-   "Shares Held": "6374752",
+   "Weight": "17.89",
+   "Market Value": "89086525.46",
+   "Shares Held": "6446203",
    "SEDOL": "B5SW4F5"
+  },
+  {
+   "Name": "Hecla Mining Co.",
+   "Ticker": "HL",
+   "Identifier": "2418601",
+   "Weight": "12.73",
+   "Market Value": "63364029.3",
+   "Shares Held": "5415729",
+   "SEDOL": "2418601"
   },
   {
    "Name": "First Majestic Silver Corp.",
    "Ticker": "AG",
    "Identifier": "B01DH95",
-   "Weight": "19.87",
-   "Market Value": "88752155.94",
-   "Shares Held": "7974138",
+   "Weight": "10.09",
+   "Market Value": "50263252.28",
+   "Shares Held": "4416806",
    "SEDOL": "B01DH95"
   },
   {
-   "Name": "Aya Gold & Silver Inc.",
-   "Ticker": "AYA CN",
-   "Identifier": "BK94091",
-   "Weight": "11.76",
-   "Market Value": "52516862.74",
-   "Shares Held": "2331132",
-   "SEDOL": "BK94091"
-  },
-  {
-   "Name": "Wheaton Precious Metals Corp.",
-   "Ticker": "WPM",
-   "Identifier": "BDG1S92",
-   "Weight": "7.56",
-   "Market Value": "33748644.51",
-   "Shares Held": "250677",
-   "SEDOL": "BDG1S92"
+   "Name": "Fresnillo PLC",
+   "Ticker": "FRES LN",
+   "Identifier": "B2QPKJ1",
+   "Weight": "5.5",
+   "Market Value": "27364921.05",
+   "Shares Held": "954859",
+   "SEDOL": "B2QPKJ1"
   },
   {
    "Name": "Endeavour Silver Corp.",
    "Ticker": "EXK",
    "Identifier": "B018TM7",
-   "Weight": "6.54",
-   "Market Value": "29196027.28",
-   "Shares Held": "3534628",
+   "Weight": "5.34",
+   "Market Value": "26607894.37",
+   "Shares Held": "3097543",
    "SEDOL": "B018TM7"
+  },
+  {
+   "Name": "Wheaton Precious Metals Corp.",
+   "Ticker": "WPM",
+   "Identifier": "BDG1S92",
+   "Weight": "5.06",
+   "Market Value": "25208241.38",
+   "Shares Held": "188939",
+   "SEDOL": "BDG1S92"
+  },
+  {
+   "Name": "Aya Gold & Silver Inc.",
+   "Ticker": "AYA CN",
+   "Identifier": "BK94091",
+   "Weight": "4.85",
+   "Market Value": "24158182.62",
+   "Shares Held": "1104653",
+   "SEDOL": "BK94091"
+  },
+  {
+   "Name": "Sinda Ltd",
+   "Ticker": "SIND",
+   "Identifier": "BXD1L30",
+   "Weight": "4.17",
+   "Market Value": "20755000",
+   "Shares Held": "1660400",
+   "SEDOL": "BXD1L30"
+  },
+  {
+   "Name": "Sunshine Silver Mining & Refining Co.",
+   "Ticker": "SSMR",
+   "Identifier": "BV3PYS4",
+   "Weight": "4.06",
+   "Market Value": "20214836",
+   "Shares Held": "1505200",
+   "SEDOL": "BV3PYS4"
   },
   {
    "Name": "Silvercorp Metals Inc.",
    "Ticker": "SVM",
    "Identifier": "B01DQT8",
-   "Weight": "4.77",
-   "Market Value": "21286678",
-   "Shares Held": "3040954",
+   "Weight": "3.22",
+   "Market Value": "16053767.62",
+   "Shares Held": "2313223",
    "SEDOL": "B01DQT8"
   },
   {
    "Name": "Vizsla Silver Corp.",
    "Ticker": "VZLA",
    "Identifier": "BSB7Q07",
-   "Weight": "4.18",
-   "Market Value": "18658464.5",
-   "Shares Held": "5741066",
+   "Weight": "2.27",
+   "Market Value": "11316316.48",
+   "Shares Held": "3514384",
    "SEDOL": "BSB7Q07"
-  },
-  {
-   "Name": "AbraSilver Resource Corp.",
-   "Ticker": "ABRA CN",
-   "Identifier": "BR4XSQ5",
-   "Weight": "3.8",
-   "Market Value": "16952440.29",
-   "Shares Held": "2657815",
-   "SEDOL": "BR4XSQ5"
-  },
-  {
-   "Name": "GoGold Resources Inc.",
-   "Ticker": "GGD CN",
-   "Identifier": "B60BNP0",
-   "Weight": "3.37",
-   "Market Value": "15064205.55",
-   "Shares Held": "7579080",
-   "SEDOL": "B60BNP0"
-  },
-  {
-   "Name": "Americas Gold & Silver Corp.",
-   "Ticker": "USAS",
-   "Identifier": "BVMDRM4",
-   "Weight": "2.33",
-   "Market Value": "10421214.09",
-   "Shares Held": "5133603",
-   "SEDOL": "BVMDRM4"
   },
   {
    "Name": "Coeur Mining Inc.",
    "Ticker": "CDE",
    "Identifier": "2208136",
-   "Weight": "2.29",
-   "Market Value": "10214121.06",
-   "Shares Held": "822393",
+   "Weight": "2.03",
+   "Market Value": "10124301.6",
+   "Shares Held": "803516",
    "SEDOL": "2208136"
+  },
+  {
+   "Name": "AbraSilver Resource Corp.",
+   "Ticker": "ABRA CN",
+   "Identifier": "BR4XSQ5",
+   "Weight": "2",
+   "Market Value": "9966216.85",
+   "Shares Held": "1593987",
+   "SEDOL": "BR4XSQ5"
+  },
+  {
+   "Name": "Pan American Silver Corp.",
+   "Ticker": "PAAS",
+   "Identifier": "2703396",
+   "Weight": "1.96",
+   "Market Value": "9776376",
+   "Shares Held": "288900",
+   "SEDOL": "2703396"
+  },
+  {
+   "Name": "GoGold Resources Inc.",
+   "Ticker": "GGD CN",
+   "Identifier": "B60BNP0",
+   "Weight": "1.8",
+   "Market Value": "8956181.06",
+   "Shares Held": "4533556",
+   "SEDOL": "B60BNP0"
+  },
+  {
+   "Name": "Santacruz Silver Mining Ltd.",
+   "Ticker": "SCZ CN",
+   "Identifier": "BVV5T70",
+   "Weight": "1.67",
+   "Market Value": "8290736.28",
+   "Shares Held": "972409",
+   "SEDOL": "BVV5T70"
+  },
+  {
+   "Name": "Avino Silver & Gold Mines Ltd.",
+   "Ticker": "ASM",
+   "Identifier": "B05P311",
+   "Weight": "1.42",
+   "Market Value": "7083596",
+   "Shares Held": "1770899",
+   "SEDOL": "B05P311"
+  },
+  {
+   "Name": "Americas Gold & Silver Corp.",
+   "Ticker": "USAS",
+   "Identifier": "BVMDRM4",
+   "Weight": "1.27",
+   "Market Value": "6313574.05",
+   "Shares Held": "3110135",
+   "SEDOL": "BVMDRM4"
   },
   {
    "Name": "Highlander Silver Corp.",
    "Ticker": "HSLV CN",
    "Identifier": "BRBR2F7",
-   "Weight": "2.17",
-   "Market Value": "9711536.53",
-   "Shares Held": "2490759",
+   "Weight": "1.18",
+   "Market Value": "5891642.62",
+   "Shares Held": "1520497",
    "SEDOL": "BRBR2F7"
-  },
-  {
-   "Name": "Hecla Mining Co.",
-   "Ticker": "HL",
-   "Identifier": "2418601",
-   "Weight": "1.97",
-   "Market Value": "8793377.56",
-   "Shares Held": "762652",
-   "SEDOL": "2418601"
-  },
-  {
-   "Name": "New Pacific Metals Corp.",
-   "Ticker": "NEWP",
-   "Identifier": "BMX73Y6",
-   "Weight": "1.62",
-   "Market Value": "7242060.32",
-   "Shares Held": "1779376",
-   "SEDOL": "BMX73Y6"
-  },
-  {
-   "Name": "Fresnillo PLC",
-   "Ticker": "FRES LN",
-   "Identifier": "B2QPKJ1",
-   "Weight": "1.44",
-   "Market Value": "6452068.09",
-   "Shares Held": "221470",
-   "SEDOL": "B2QPKJ1"
   },
   {
    "Name": "Triple Flag Precious Metals Corp.",
    "Ticker": "TFPM",
    "Identifier": "BMDVH13",
-   "Weight": "1.29",
-   "Market Value": "5746027.3",
-   "Shares Held": "191854",
+   "Weight": "1.11",
+   "Market Value": "5548375.08",
+   "Shares Held": "184209",
    "SEDOL": "BMDVH13"
   },
   {
    "Name": "Industrias Penoles SAB de CV",
    "Ticker": "PEOLES*",
    "Identifier": "2448200",
-   "Weight": "1.12",
-   "Market Value": "5022134.34",
-   "Shares Held": "152235",
+   "Weight": "1.05",
+   "Market Value": "5231128.86",
+   "Shares Held": "158700",
    "SEDOL": "2448200"
   },
   {
    "Name": "OR Royalties Inc.",
    "Ticker": "OR",
    "Identifier": "BPJJWN9",
-   "Weight": "0.99",
-   "Market Value": "4438989.68",
-   "Shares Held": "128741",
+   "Weight": "1.01",
+   "Market Value": "5026633.95",
+   "Shares Held": "145911",
    "SEDOL": "BPJJWN9"
   },
   {
-   "Name": "Silver Tiger Metals Inc.",
-   "Ticker": "SLVR CN",
-   "Identifier": "BLFLCL9",
-   "Weight": "0.97",
-   "Market Value": "4328328.49",
-   "Shares Held": "9765453",
-   "SEDOL": "BLFLCL9"
-  },
-  {
-   "Name": "Silverco Mining Ltd.",
-   "Ticker": "SICO CN",
-   "Identifier": "BTJXR56",
-   "Weight": "0.93",
-   "Market Value": "4133661.89",
-   "Shares Held": "843051",
-   "SEDOL": "BTJXR56"
+   "Name": "New Pacific Metals Corp.",
+   "Ticker": "NEWP",
+   "Identifier": "BMX73Y6",
+   "Weight": "0.88",
+   "Market Value": "4403942.16",
+   "Shares Held": "1068918",
+   "SEDOL": "BMX73Y6"
   },
   {
    "Name": "Cia de Minas Buenaventura SAA",
    "Ticker": "BVN",
    "Identifier": "2210476",
-   "Weight": "0.76",
-   "Market Value": "3399564.52",
-   "Shares Held": "164389",
+   "Weight": "0.83",
+   "Market Value": "4108532.64",
+   "Shares Held": "198384",
    "SEDOL": "2210476"
+  },
+  {
+   "Name": "Silver Tiger Metals Inc.",
+   "Ticker": "SLVR CN",
+   "Identifier": "BLFLCL9",
+   "Weight": "0.62",
+   "Market Value": "3109272.62",
+   "Shares Held": "6900911",
+   "SEDOL": "BLFLCL9"
+  },
+  {
+   "Name": "SSR Mining Inc.",
+   "Ticker": "SSRM",
+   "Identifier": "BF7MQ72",
+   "Weight": "0.59",
+   "Market Value": "2930076",
+   "Shares Held": "119400",
+   "SEDOL": "BF7MQ72"
   },
   {
    "Name": "Discovery Mining Ltd.",
    "Ticker": "DSV CN",
    "Identifier": "BSBFLD9",
-   "Weight": "0.75",
-   "Market Value": "3353670.2",
-   "Shares Held": "480887",
+   "Weight": "0.52",
+   "Market Value": "2609390.39",
+   "Shares Held": "378716",
    "SEDOL": "BSBFLD9"
   },
   {
-   "Name": "Cerro de Pasco Resources Inc.",
-   "Ticker": "CDPR CN",
-   "Identifier": "BDFVTN4",
-   "Weight": "0.71",
-   "Market Value": "3165619.53",
-   "Shares Held": "9522909",
-   "SEDOL": "BDFVTN4"
+   "Name": "Silverco Mining Ltd.",
+   "Ticker": "SICO CN",
+   "Identifier": "BTJXR56",
+   "Weight": "0.48",
+   "Market Value": "2398187.34",
+   "Shares Held": "514843",
+   "SEDOL": "BTJXR56"
+  },
+  {
+   "Name": "Capitan Silver Corp.",
+   "Ticker": "CAPT CN",
+   "Identifier": "BMDB9P1",
+   "Weight": "0.47",
+   "Market Value": "2336230.2",
+   "Shares Held": "1348145",
+   "SEDOL": "BMDB9P1"
   },
   {
    "Name": "Unico Silver Ltd.",
    "Ticker": "USL AU",
    "Identifier": "BQXR4J6",
-   "Weight": "0.69",
-   "Market Value": "3098302.71",
-   "Shares Held": "10555679",
+   "Weight": "0.41",
+   "Market Value": "2039939.03",
+   "Shares Held": "7175161",
    "SEDOL": "BQXR4J6"
   },
   {
-   "Name": "Andean Precious Metals Corp.",
-   "Ticker": "APM CN",
-   "Identifier": "BNDS6V4",
-   "Weight": "0.68",
-   "Market Value": "3035480.59",
-   "Shares Held": "1043591",
-   "SEDOL": "BNDS6V4"
+   "Name": "iShares MSCI India ETF",
+   "Ticker": "INDA",
+   "Identifier": "B6XGR72",
+   "Weight": "0.36",
+   "Market Value": "1799280",
+   "Shares Held": "34000",
+   "SEDOL": "B6XGR72"
   },
   {
-   "Name": "Andean Silver Ltd.",
-   "Ticker": "ASL AU",
-   "Identifier": "BSFS736",
-   "Weight": "0.59",
-   "Market Value": "2638795.44",
-   "Shares Held": "3272423",
-   "SEDOL": "BSFS736"
+   "Name": "Sierra Madre Gold And Silver Ltd.",
+   "Ticker": "SM CN",
+   "Identifier": "BP2F728",
+   "Weight": "0.36",
+   "Market Value": "1799237.51",
+   "Shares Held": "2076536",
+   "SEDOL": "BP2F728"
   },
   {
    "Name": "Silver Storm Mining Ltd.",
    "Ticker": "SVRS CN",
    "Identifier": "BSBJWM7",
-   "Weight": "0.57",
-   "Market Value": "2560536.62",
-   "Shares Held": "10129553",
+   "Weight": "0.33",
+   "Market Value": "1662440.65",
+   "Shares Held": "6662000",
    "SEDOL": "BSBJWM7"
   },
   {
-   "Name": "Boab Metals Ltd.",
-   "Ticker": "BML AU",
-   "Identifier": "BLR9N63",
-   "Weight": "0.56",
-   "Market Value": "2479767.02",
-   "Shares Held": "10115818",
-   "SEDOL": "BLR9N63"
-  },
-  {
-   "Name": "Blackrock Silver Corp.",
-   "Ticker": "BRC CN",
-   "Identifier": "BNGHFP5",
-   "Weight": "0.46",
-   "Market Value": "2074332.84",
-   "Shares Held": "5445878",
-   "SEDOL": "BNGHFP5"
-  },
-  {
-   "Name": "Skeena Resources Ltd.",
-   "Ticker": "SKE CN",
-   "Identifier": "BMDM761",
-   "Weight": "0.45",
-   "Market Value": "2012468.94",
-   "Shares Held": "69486",
-   "SEDOL": "BMDM761"
-  },
-  {
-   "Name": "Guanajuato Silver Co. Ltd.",
-   "Ticker": "GSVR CN",
-   "Identifier": "BMDM727",
-   "Weight": "0.43",
-   "Market Value": "1920182.46",
-   "Shares Held": "12602943",
-   "SEDOL": "BMDM727"
-  },
-  {
-   "Name": "Societe Metallurgique D'imiter",
-   "Ticker": "SMI MC",
-   "Identifier": "6007759",
-   "Weight": "0.43",
-   "Market Value": "1939035.33",
-   "Shares Held": "5765",
-   "SEDOL": "6007759"
-  },
-  {
-   "Name": "Minaurum Silver Inc.",
-   "Ticker": "MGG CN",
-   "Identifier": "BTBKSJ6",
-   "Weight": "0.37",
-   "Market Value": "1631264.59",
-   "Shares Held": "9421858",
-   "SEDOL": "BTBKSJ6"
-  },
-  {
-   "Name": "Maronan Metals Ltd.",
-   "Ticker": "MMA AU",
-   "Identifier": "BPR9XQ1",
-   "Weight": "0.36",
-   "Market Value": "1630080.65",
-   "Shares Held": "4010904",
-   "SEDOL": "BPR9XQ1"
-  },
-  {
-   "Name": "Sotkamo Silver AB",
-   "Ticker": "SOSI1 FH",
-   "Identifier": "B89P443",
-   "Weight": "0.36",
-   "Market Value": "1606157.44",
-   "Shares Held": "5952362",
-   "SEDOL": "B89P443"
-  },
-  {
-   "Name": "Southern Silver Exploration Corp.",
-   "Ticker": "SSV CN",
-   "Identifier": "BQVP7B5",
-   "Weight": "0.34",
-   "Market Value": "1502078.83",
-   "Shares Held": "5942265",
-   "SEDOL": "BQVP7B5"
+   "Name": "Andean Precious Metals Corp.",
+   "Ticker": "APM CN",
+   "Identifier": "BNDS6V4",
+   "Weight": "0.3",
+   "Market Value": "1505949.12",
+   "Shares Held": "511190",
+   "SEDOL": "BNDS6V4"
   },
   {
    "Name": "Hochschild Mining PLC",
    "Ticker": "HOC LN",
    "Identifier": "B1FW502",
-   "Weight": "0.31",
-   "Market Value": "1397038.46",
-   "Shares Held": "263365",
+   "Weight": "0.27",
+   "Market Value": "1357687.45",
+   "Shares Held": "259531",
    "SEDOL": "B1FW502"
   },
   {
-   "Name": "Investigator Silver Ltd.",
-   "Ticker": "IVR AU",
-   "Identifier": "B1V35Y3",
-   "Weight": "0.3",
-   "Market Value": "1331152.72",
-   "Shares Held": "45855253",
-   "SEDOL": "B1V35Y3"
+   "Name": "Blackrock Silver Corp.",
+   "Ticker": "BRC CN",
+   "Identifier": "BNGHFP5",
+   "Weight": "0.26",
+   "Market Value": "1302141.97",
+   "Shares Held": "3354527",
+   "SEDOL": "BNGHFP5"
+  },
+  {
+   "Name": "Societe Metallurgique D'imiter",
+   "Ticker": "SMI MC",
+   "Identifier": "6007759",
+   "Weight": "0.26",
+   "Market Value": "1300132.88",
+   "Shares Held": "4305",
+   "SEDOL": "6007759"
+  },
+  {
+   "Name": "Guanajuato Silver Co. Ltd.",
+   "Ticker": "GSVR CN",
+   "Identifier": "BMDM727",
+   "Weight": "0.23",
+   "Market Value": "1133979.32",
+   "Shares Held": "7980172",
+   "SEDOL": "BMDM727"
+  },
+  {
+   "Name": "Sotkamo Silver AB",
+   "Ticker": "SOSI1 FH",
+   "Identifier": "B89P443",
+   "Weight": "0.18",
+   "Market Value": "912999.26",
+   "Shares Held": "3566974",
+   "SEDOL": "B89P443"
+  },
+  {
+   "Name": "Minaurum Silver Inc.",
+   "Ticker": "MGG CN",
+   "Identifier": "BTBKSJ6",
+   "Weight": "0.16",
+   "Market Value": "790391.15",
+   "Shares Held": "5429799",
+   "SEDOL": "BTBKSJ6"
   },
   {
    "Name": "Silver Mountain Resources Inc.",
    "Ticker": "AGMR CN",
    "Identifier": "BM9YFC3",
-   "Weight": "0.3",
-   "Market Value": "1331954.92",
-   "Shares Held": "1028490",
+   "Weight": "0.16",
+   "Market Value": "783626.64",
+   "Shares Held": "617759",
    "SEDOL": "BM9YFC3"
   },
   {
    "Name": "Silver X Mining Corp.",
    "Ticker": "AGX CN",
    "Identifier": "BMBYK71",
-   "Weight": "0.3",
-   "Market Value": "1321674.64",
-   "Shares Held": "4712178",
+   "Weight": "0.16",
+   "Market Value": "782120.81",
+   "Shares Held": "2856523",
    "SEDOL": "BMBYK71"
+  },
+  {
+   "Name": "Investigator Silver Ltd.",
+   "Ticker": "IVR AU",
+   "Identifier": "B1V35Y3",
+   "Weight": "0.15",
+   "Market Value": "726588.84",
+   "Shares Held": "27426602",
+   "SEDOL": "B1V35Y3"
+  },
+  {
+   "Name": "Sun Silver Ltd.",
+   "Ticker": "SS1 AU",
+   "Identifier": "BNQQTG1",
+   "Weight": "0.15",
+   "Market Value": "727598.91",
+   "Shares Held": "1668228",
+   "SEDOL": "BNQQTG1"
   },
   {
    "Name": "GR Silver Mining Ltd.",
    "Ticker": "GRSL CN",
    "Identifier": "BKQPZ70",
-   "Weight": "0.29",
-   "Market Value": "1295253.88",
-   "Shares Held": "8906104",
+   "Weight": "0.14",
+   "Market Value": "696210.79",
+   "Shares Held": "5429127",
    "SEDOL": "BKQPZ70"
   },
   {
    "Name": "Silver One Resources Inc.",
    "Ticker": "SVE CN",
    "Identifier": "BD9BNP0",
-   "Weight": "0.29",
-   "Market Value": "1309101.65",
-   "Shares Held": "5178842",
+   "Weight": "0.14",
+   "Market Value": "688396.71",
+   "Shares Held": "3103486",
    "SEDOL": "BD9BNP0"
-  },
-  {
-   "Name": "Sun Silver Ltd.",
-   "Ticker": "SS1 AU",
-   "Identifier": "BNQQTG1",
-   "Weight": "0.29",
-   "Market Value": "1293979.67",
-   "Shares Held": "2766707",
-   "SEDOL": "BNQQTG1"
-  },
-  {
-   "Name": "Aftermath Silver Ltd.",
-   "Ticker": "AAG CN",
-   "Identifier": "BDFS6H8",
-   "Weight": "0.28",
-   "Market Value": "1258270.59",
-   "Shares Held": "4486123",
-   "SEDOL": "BDFS6H8"
-  },
-  {
-   "Name": "Apollo Silver Corp.",
-   "Ticker": "APGO CN",
-   "Identifier": "BPCR7L3",
-   "Weight": "0.21",
-   "Market Value": "925557.37",
-   "Shares Held": "941168",
-   "SEDOL": "BPCR7L3"
-  },
-  {
-   "Name": "Honey Badger Silver Inc.",
-   "Ticker": "TUF CN",
-   "Identifier": "BL6BVL1",
-   "Weight": "0.21",
-   "Market Value": "916779.58",
-   "Shares Held": "1946741",
-   "SEDOL": "BL6BVL1"
   },
   {
    "Name": "Hycroft Mining Holding Corp.",
    "Ticker": "HYMC",
    "Identifier": "BS70KX1",
-   "Weight": "0.21",
-   "Market Value": "916973.66",
-   "Shares Held": "52279",
+   "Weight": "0.12",
+   "Market Value": "593496.4",
+   "Shares Held": "35560",
    "SEDOL": "BS70KX1"
-  },
-  {
-   "Name": "Outcrop Silver & Gold Corp.",
-   "Ticker": "OCG CN",
-   "Identifier": "BP4X0B0",
-   "Weight": "0.21",
-   "Market Value": "919522.23",
-   "Shares Held": "6988127",
-   "SEDOL": "BP4X0B0"
-  },
-  {
-   "Name": "Kuya Silver Corp.",
-   "Ticker": "KUYA CN",
-   "Identifier": "BMHCWG2",
-   "Weight": "0.2",
-   "Market Value": "877182.31",
-   "Shares Held": "3206601",
-   "SEDOL": "BMHCWG2"
-  },
-  {
-   "Name": "Argenta Silver Corp.",
-   "Ticker": "AGAG CN",
-   "Identifier": "BT9NBY3",
-   "Weight": "0.19",
-   "Market Value": "839991.33",
-   "Shares Held": "4111544",
-   "SEDOL": "BT9NBY3"
-  },
-  {
-   "Name": "IMPACT Silver Corp.",
-   "Ticker": "IPT CN",
-   "Identifier": "2480592",
-   "Weight": "0.19",
-   "Market Value": "846408.95",
-   "Shares Held": "6110861",
-   "SEDOL": "2480592"
-  },
-  {
-   "Name": "Kootenay Silver Inc.",
-   "Ticker": "KTN CN",
-   "Identifier": "BR1YVC8",
-   "Weight": "0.19",
-   "Market Value": "834023.44",
-   "Shares Held": "1797445",
-   "SEDOL": "BR1YVC8"
   },
   {
    "Name": "Silver Mines Ltd.",
    "Ticker": "SVL AU",
    "Identifier": "B1HMJH5",
-   "Weight": "0.18",
-   "Market Value": "826009.21",
-   "Shares Held": "38801157",
+   "Weight": "0.11",
+   "Market Value": "534588.64",
+   "Shares Held": "26688562",
    "SEDOL": "B1HMJH5"
   },
   {
-   "Name": "Avino Silver & Gold Mines Ltd.",
-   "Ticker": "ASM",
-   "Identifier": "B05P311",
-   "Weight": "0.17",
-   "Market Value": "771926.76",
-   "Shares Held": "194931",
-   "SEDOL": "B05P311"
+   "Name": "Apollo Silver Corp.",
+   "Ticker": "APGO CN",
+   "Identifier": "BPCR7L3",
+   "Weight": "0.1",
+   "Market Value": "510794.16",
+   "Shares Held": "566844",
+   "SEDOL": "BPCR7L3"
   },
   {
-   "Name": "Santacruz Silver Mining Ltd.",
-   "Ticker": "SCZ CN",
-   "Identifier": "BVV5T70",
-   "Weight": "0.16",
-   "Market Value": "731934.49",
-   "Shares Held": "94364",
-   "SEDOL": "BVV5T70"
+   "Name": "IMPACT Silver Corp.",
+   "Ticker": "IPT CN",
+   "Identifier": "2480592",
+   "Weight": "0.1",
+   "Market Value": "481371.48",
+   "Shares Held": "3655003",
+   "SEDOL": "2480592"
   },
   {
-   "Name": "Viscount Mining Corp.",
-   "Ticker": "VML CN",
-   "Identifier": "BCJDWK7",
+   "Name": "Kuya Silver Corp.",
+   "Ticker": "KUYA CN",
+   "Identifier": "BMHCWG2",
+   "Weight": "0.1",
+   "Market Value": "485238.11",
+   "Shares Held": "1917887",
+   "SEDOL": "BMHCWG2"
+  },
+  {
+   "Name": "Outcrop Silver & Gold Corp.",
+   "Ticker": "OCG CN",
+   "Identifier": "BP4X0B0",
+   "Weight": "0.1",
+   "Market Value": "478064.01",
+   "Shares Held": "4179873",
+   "SEDOL": "BP4X0B0"
+  },
+  {
+   "Name": "Argenta Silver Corp.",
+   "Ticker": "AGAG CN",
+   "Identifier": "BT9NBY3",
    "Weight": "0.09",
-   "Market Value": "380435.96",
-   "Shares Held": "2197322",
-   "SEDOL": "BCJDWK7"
+   "Market Value": "443275.26",
+   "Shares Held": "2459581",
+   "SEDOL": "BT9NBY3"
   },
   {
-   "Name": "Kingsmen Resources Ltd.",
-   "Ticker": "KNG CN",
-   "Identifier": "BMW5J87",
+   "Name": "BP Silver Corp",
+   "Ticker": "BPAG CN",
+   "Identifier": "BVMS5Q9",
+   "Weight": "0.09",
+   "Market Value": "425089.94",
+   "Shares Held": "652400",
+   "SEDOL": "BVMS5Q9"
+  },
+  {
+   "Name": "Kootenay Silver Inc.",
+   "Ticker": "KTN CN",
+   "Identifier": "BR1YVC8",
+   "Weight": "0.09",
+   "Market Value": "456968.29",
+   "Shares Held": "1080730",
+   "SEDOL": "BR1YVC8"
+  },
+  {
+   "Name": "Polymetals Resources Ltd",
+   "Ticker": "POL AU",
+   "Identifier": "BL6HQ81",
    "Weight": "0.08",
-   "Market Value": "357666.4",
-   "Shares Held": "629820",
-   "SEDOL": "BMW5J87"
+   "Market Value": "384761.42",
+   "Shares Held": "1280577",
+   "SEDOL": "BL6HQ81"
+  },
+  {
+   "Name": "Minera Frisco SAB de CV",
+   "Ticker": "MFRISCOA",
+   "Identifier": "B3QHKH2",
+   "Weight": "0.06",
+   "Market Value": "280468.1",
+   "Shares Held": "321955",
+   "SEDOL": "B3QHKH2"
   },
   {
    "Name": "Thesis Gold & Silver Inc.",
    "Ticker": "TAU CN",
    "Identifier": "BTJYMG5",
-   "Weight": "0.07",
-   "Market Value": "314179.37",
-   "Shares Held": "233845",
+   "Weight": "0.05",
+   "Market Value": "247831.73",
+   "Shares Held": "183351",
    "SEDOL": "BTJYMG5"
   },
   {
-   "Name": "Capitan Silver Corp.",
-   "Ticker": "CAPT CN",
-   "Identifier": "BMDB9P1",
-   "Weight": "0.05",
-   "Market Value": "217884.04",
-   "Shares Held": "149106",
-   "SEDOL": "BMDB9P1"
-  },
-  {
-   "Name": "Integra Resources Corp.",
-   "Ticker": "ITR CN",
-   "Identifier": "BRK42Y8",
-   "Weight": "0.05",
-   "Market Value": "241762",
-   "Shares Held": "160872",
-   "SEDOL": "BRK42Y8"
-  },
-  {
-   "Name": "Argent Minerals Ltd.",
-   "Ticker": "ARD AU",
-   "Identifier": "B2PGV47",
+   "Name": "Andean Silver Ltd.",
+   "Ticker": "ASL AU",
+   "Identifier": "BSFS736",
    "Weight": "0.04",
-   "Market Value": "192600.74",
-   "Shares Held": "22966156",
-   "SEDOL": "B2PGV47"
+   "Market Value": "181604.67",
+   "Shares Held": "235194",
+   "SEDOL": "BSFS736"
   },
   {
-   "Name": "Sierra Madre Gold And Silver Ltd.",
-   "Ticker": "SM CN",
-   "Identifier": "BP2F728",
+   "Name": "Cerro de Pasco Resources Inc.",
+   "Ticker": "CDPR CN",
+   "Identifier": "BDFVTN4",
    "Weight": "0.04",
-   "Market Value": "170502.09",
-   "Shares Held": "217873",
-   "SEDOL": "BP2F728"
+   "Market Value": "195853.01",
+   "Shares Held": "627883",
+   "SEDOL": "BDFVTN4"
   },
   {
-   "Name": "West Coast Silver Ltd.",
-   "Ticker": "WCE AU",
-   "Identifier": "BVJ4KP4",
+   "Name": "Viscount Mining Corp.",
+   "Ticker": "VML CN",
+   "Identifier": "BCJDWK7",
    "Weight": "0.04",
-   "Market Value": "189857.96",
-   "Shares Held": "6006292",
-   "SEDOL": "BVJ4KP4"
+   "Market Value": "205329.39",
+   "Shares Held": "1410564",
+   "SEDOL": "BCJDWK7"
   },
   {
-   "Name": "Chesapeake Gold Corp.",
-   "Ticker": "CKG CN",
-   "Identifier": "2969886",
+   "Name": "Silver Bow Mining Corp",
+   "Ticker": "SBMT",
+   "Identifier": "BPBPC24",
+   "Weight": "0.03",
+   "Market Value": "135010",
+   "Shares Held": "23000",
+   "SEDOL": "BPBPC24"
+  },
+  {
+   "Name": "Boab Metals Ltd.",
+   "Ticker": "BML AU",
+   "Identifier": "BLR9N63",
    "Weight": "0.02",
-   "Market Value": "80157.14",
-   "Shares Held": "47242",
-   "SEDOL": "2969886"
+   "Market Value": "115575.45",
+   "Shares Held": "567835",
+   "SEDOL": "BLR9N63"
   },
   {
    "Name": "Eloro Resources Ltd.",
    "Ticker": "ELO CN",
    "Identifier": "BRCYY73",
    "Weight": "0.02",
-   "Market Value": "89538.56",
-   "Shares Held": "107741",
+   "Market Value": "112487.1",
+   "Shares Held": "133016",
    "SEDOL": "BRCYY73"
   },
   {
-   "Name": "Black Bear Minerals Ltd.",
-   "Ticker": "BKB AU",
-   "Identifier": "BV4G798",
+   "Name": "Southern Silver Exploration Corp.",
+   "Ticker": "SSV CN",
+   "Identifier": "BQVP7B5",
+   "Weight": "0.02",
+   "Market Value": "114885.08",
+   "Shares Held": "460386",
+   "SEDOL": "BQVP7B5"
+  },
+  {
+   "Name": "Aftermath Silver Ltd.",
+   "Ticker": "AAG CN",
+   "Identifier": "BDFS6H8",
    "Weight": "0.01",
-   "Market Value": "29320.32",
-   "Shares Held": "151503",
-   "SEDOL": "BV4G798"
+   "Market Value": "61600.8",
+   "Shares Held": "230827",
+   "SEDOL": "BDFS6H8"
+  },
+  {
+   "Name": "Alaska Silver Corp.",
+   "Ticker": "WAM CN",
+   "Identifier": "BV3N4C2",
+   "Weight": "0.01",
+   "Market Value": "28816.07",
+   "Shares Held": "88450",
+   "SEDOL": "BV3N4C2"
   },
   {
    "Name": "BMC Minerals Ltd.",
    "Ticker": "BMC AU",
    "Identifier": "BVMR2Q5",
    "Weight": "0.01",
-   "Market Value": "62859.4",
-   "Shares Held": "39450",
+   "Market Value": "27969.48",
+   "Shares Held": "18036",
    "SEDOL": "BVMR2Q5"
-  },
-  {
-   "Name": "Bunker Hill Silver Corp.",
-   "Ticker": "BNKR CN",
-   "Identifier": "BVCHTH5",
-   "Weight": "0.01",
-   "Market Value": "41963.25",
-   "Shares Held": "58828",
-   "SEDOL": "BVCHTH5"
   },
   {
    "Name": "Excellon Resources Inc.",
    "Ticker": "EXN CN",
    "Identifier": "BMXP889",
    "Weight": "0.01",
-   "Market Value": "37742.26",
-   "Shares Held": "259514",
+   "Market Value": "33805.6",
+   "Shares Held": "216754",
    "SEDOL": "BMXP889"
   },
   {
-   "Name": "Alaska Silver Corp.",
-   "Ticker": "WAM CN",
-   "Identifier": "BV3N4C2",
+   "Name": "Black Bear Minerals Ltd.",
+   "Ticker": "BKB AU",
+   "Identifier": "BV4G798",
    "Weight": "0",
-   "Market Value": "21792.1",
-   "Shares Held": "69926",
-   "SEDOL": "BV3N4C2"
+   "Market Value": "24799.45",
+   "Shares Held": "134668",
+   "SEDOL": "BV4G798"
   },
   {
-   "Name": "American Pacific Mining Corp.",
-   "Ticker": "USGD CN",
-   "Identifier": "BTG0N52",
+   "Name": "Broken Hill Mines Ltd",
+   "Ticker": "BHM AU",
+   "Identifier": "BTLM3L9",
    "Weight": "0",
-   "Market Value": "13831.18",
-   "Shares Held": "190205",
-   "SEDOL": "BTG0N52"
-  },
-  {
-   "Name": "Astra Exploration Inc.",
-   "Ticker": "ASTR CN",
-   "Identifier": "BP4ZVR9",
-   "Weight": "0",
-   "Market Value": "18224.7",
-   "Shares Held": "116958",
-   "SEDOL": "BP4ZVR9"
+   "Market Value": "24180.2",
+   "Shares Held": "113400",
+   "SEDOL": "BTLM3L9"
   },
   {
    "Name": "Emerita Resources Corp.",
    "Ticker": "EMO CN",
    "Identifier": "BK59250",
    "Weight": "0",
-   "Market Value": "17186.19",
-   "Shares Held": "198528",
+   "Market Value": "14214.41",
+   "Shares Held": "186422",
    "SEDOL": "BK59250"
-  },
-  {
-   "Name": "Mithril Silver And Gold Ltd.",
-   "Ticker": "MTH AU",
-   "Identifier": "6547783",
-   "Weight": "0",
-   "Market Value": "8141.72",
-   "Shares Held": "93488",
-   "SEDOL": "6547783"
-  },
-  {
-   "Name": "Silver Viper Minerals Corp.",
-   "Ticker": "VIPR CN",
-   "Identifier": "BSZBF31",
-   "Weight": "0",
-   "Market Value": "14968.57",
-   "Shares Held": "120077",
-   "SEDOL": "BSZBF31"
-  },
-  {
-   "Name": "Tinka Resources Ltd.",
-   "Ticker": "TK CN",
-   "Identifier": "BR53T16",
-   "Weight": "0",
-   "Market Value": "12781",
-   "Shares Held": "72373",
-   "SEDOL": "BR53T16"
   },
   {
    "Name": "Cash Equivalent",
    "Ticker": "",
    "Identifier": "",
-   "Weight": "-12.65",
-   "Market Value": "-56589443.93",
-   "Shares Held": "-56589443.93",
+   "Weight": "-1.43",
+   "Market Value": "-7200867.76",
+   "Shares Held": "-7200867.76",
    "SEDOL": ""
   }
  ]

@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-19T00:52:16Z",
- "catalogReadAt": "2026-12-19T00:52:16Z",
+ "generatedAt": "2026-12-19T05:23:16Z",
+ "catalogReadAt": "2026-12-19T05:23:16Z",
  "source": {
   "provider": "Sprott ETFs",
   "site": "https://sprottetfs.com",
@@ -8,7 +8,7 @@
  },
  "counts": {
   "funds": 13,
-  "holdings": 729,
+  "holdings": 704,
   "history": 14826
  },
  "funds": [
@@ -111,11 +111,11 @@
     "maxDrawdown3y": -47.18,
     "maxDrawdown5y": null,
     "maxDrawdown10y": null,
-    "vsSpy1y": -32.72,
-    "vsSpy3y": 7.92,
+    "vsSpy1y": -33.08,
+    "vsSpy3y": 7.79,
     "vsSpy5y": null,
     "vsSpy10y": null,
-    "beta1ySpy": 1.9,
+    "beta1ySpy": 1.89,
     "corr1ySpy": 0.6,
     "upCapture3ySpy": 196.5,
     "downCapture3ySpy": 239.14,
@@ -137,7 +137,7 @@
     "returnsBasis": "official sprottetfs.com month-end/quarter-end average annual total returns (NAV); missing metrics derived from Yahoo adjusted closes at the same reporting date",
     "performanceAsOf": "2026-11-30"
    },
-   "holdings": 68,
+   "holdings": 69,
    "history": 974
   },
   {
@@ -239,11 +239,11 @@
     "maxDrawdown3y": null,
     "maxDrawdown5y": null,
     "maxDrawdown10y": null,
-    "vsSpy1y": -17.38,
+    "vsSpy1y": -17.73,
     "vsSpy3y": null,
     "vsSpy5y": null,
     "vsSpy10y": null,
-    "beta1ySpy": 2.14,
+    "beta1ySpy": 2.13,
     "corr1ySpy": 0.67,
     "upCapture3ySpy": null,
     "downCapture3ySpy": null,
@@ -367,12 +367,12 @@
     "maxDrawdown3y": null,
     "maxDrawdown5y": null,
     "maxDrawdown10y": null,
-    "vsSpy1y": -17.83,
+    "vsSpy1y": -18.19,
     "vsSpy3y": null,
     "vsSpy5y": null,
     "vsSpy10y": null,
     "beta1ySpy": 1.83,
-    "corr1ySpy": 0.52,
+    "corr1ySpy": 0.51,
     "upCapture3ySpy": null,
     "downCapture3ySpy": null,
     "relStrength3mSpy": -14.67,
@@ -393,7 +393,7 @@
     "returnsBasis": "official sprottetfs.com month-end/quarter-end average annual total returns (NAV); missing metrics derived from Yahoo adjusted closes at the same reporting date",
     "performanceAsOf": "2026-11-30"
    },
-   "holdings": 44,
+   "holdings": 45,
    "history": 461
   },
   {
@@ -462,10 +462,10 @@
     "dividendYield": 10.76,
     "dividendYieldText": "10.76%",
     "dividendYieldBasis": "indicated",
-    "week52Low": 5.2953,
+    "week52Low": 5.295,
     "week52High": 18.17,
     "range52w": 0,
-    "range52wClose": 5.2953,
+    "range52wClose": 5.295,
     "range52wAsOf": "2026-12-18",
     "range52wSince": null,
     "range52wBasis": "Close",
@@ -477,7 +477,7 @@
     "volatility1y": 52.1,
     "sigmaFromMean60d": -1.49,
     "high60d": 9.56,
-    "low60d": 5.2953,
+    "low60d": 5.295,
     "dividendRate": 0.893,
     "dividendGrowth": 103.88,
     "dividendGrowth3y": null,
@@ -486,7 +486,7 @@
     "dividendCut10y": false,
     "paymentsPerYear": 1,
     "payFrequency": "annual",
-    "perf1y": -53.77,
+    "perf1y": -53.78,
     "perf3y": -56.45,
     "perf5y": null,
     "perf10y": null,
@@ -495,8 +495,8 @@
     "maxDrawdown3y": -70.86,
     "maxDrawdown5y": null,
     "maxDrawdown10y": null,
-    "vsSpy1y": -62.46,
-    "vsSpy3y": -37.5,
+    "vsSpy1y": -62.82,
+    "vsSpy3y": -37.63,
     "vsSpy5y": null,
     "vsSpy10y": null,
     "beta1ySpy": 1.53,
@@ -521,7 +521,7 @@
     "returnsBasis": "official sprottetfs.com month-end/quarter-end average annual total returns (NAV); missing metrics derived from Yahoo adjusted closes at the same reporting date",
     "performanceAsOf": "2026-11-30"
    },
-   "holdings": 38,
+   "holdings": 30,
    "history": 974
   },
   {
@@ -593,7 +593,7 @@
     "week52Low": 17.513,
     "week52High": 33.33,
     "range52w": 12.16,
-    "range52wClose": 19.4357,
+    "range52wClose": 19.436,
     "range52wAsOf": "2026-12-18",
     "range52wSince": null,
     "range52wBasis": "Close",
@@ -623,7 +623,7 @@
     "maxDrawdown3y": null,
     "maxDrawdown5y": null,
     "maxDrawdown10y": null,
-    "vsSpy1y": -28.09,
+    "vsSpy1y": -28.44,
     "vsSpy3y": null,
     "vsSpy5y": null,
     "vsSpy10y": null,
@@ -649,7 +649,7 @@
     "returnsBasis": "official sprottetfs.com month-end/quarter-end average annual total returns (NAV); missing metrics derived from Yahoo adjusted closes at the same reporting date",
     "performanceAsOf": "2026-11-30"
    },
-   "holdings": 47,
+   "holdings": 48,
    "history": 322
   },
   {
@@ -721,7 +721,7 @@
     "week52Low": 9.099,
     "week52High": 20.59,
     "range52w": 5.23,
-    "range52wClose": 9.7001,
+    "range52wClose": 9.7,
     "range52wAsOf": "2026-12-18",
     "range52wSince": null,
     "range52wBasis": "Close",
@@ -742,7 +742,7 @@
     "dividendCut10y": false,
     "paymentsPerYear": 1,
     "payFrequency": "annual",
-    "perf1y": -30.11,
+    "perf1y": -30.12,
     "perf3y": -27.53,
     "perf5y": null,
     "perf10y": null,
@@ -751,11 +751,11 @@
     "maxDrawdown3y": -55.81,
     "maxDrawdown5y": null,
     "maxDrawdown10y": null,
-    "vsSpy1y": -38.8,
-    "vsSpy3y": -25.1,
+    "vsSpy1y": -39.16,
+    "vsSpy3y": -25.22,
     "vsSpy5y": null,
     "vsSpy10y": null,
-    "beta1ySpy": 1.57,
+    "beta1ySpy": 1.56,
     "corr1ySpy": 0.55,
     "upCapture3ySpy": 71.58,
     "downCapture3ySpy": 312.36,
@@ -777,7 +777,7 @@
     "returnsBasis": "official sprottetfs.com month-end/quarter-end average annual total returns (NAV); missing metrics derived from Yahoo adjusted closes at the same reporting date",
     "performanceAsOf": "2026-11-30"
    },
-   "holdings": 27,
+   "holdings": 24,
    "history": 941
   },
   {
@@ -905,7 +905,7 @@
     "returnsBasis": "official sprottetfs.com month-end/quarter-end average annual total returns (NAV); missing metrics derived from Yahoo adjusted closes at the same reporting date",
     "performanceAsOf": "2026-11-30"
    },
-   "holdings": 43,
+   "holdings": 41,
    "history": 173
   },
   {
@@ -1007,14 +1007,14 @@
     "maxDrawdown3y": -50.84,
     "maxDrawdown5y": null,
     "maxDrawdown10y": null,
-    "vsSpy1y": -31.24,
-    "vsSpy3y": -8.12,
+    "vsSpy1y": -31.6,
+    "vsSpy3y": -8.24,
     "vsSpy5y": null,
     "vsSpy10y": null,
-    "beta1ySpy": 1.99,
+    "beta1ySpy": 1.98,
     "corr1ySpy": 0.65,
     "upCapture3ySpy": 153.31,
-    "downCapture3ySpy": 315.84,
+    "downCapture3ySpy": 315.85,
     "relStrength3mSpy": -26.33,
     "stressReturnSpy": -30.34,
     "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
@@ -1033,7 +1033,7 @@
     "returnsBasis": "official sprottetfs.com month-end/quarter-end average annual total returns (NAV); missing metrics derived from Yahoo adjusted closes at the same reporting date",
     "performanceAsOf": "2026-11-30"
    },
-   "holdings": 158,
+   "holdings": 150,
    "history": 974
   },
   {
@@ -1135,11 +1135,11 @@
     "maxDrawdown3y": -45.47,
     "maxDrawdown5y": -52.66,
     "maxDrawdown10y": -57.81,
-    "vsSpy1y": -20.37,
-    "vsSpy3y": 25.54,
-    "vsSpy5y": 7.05,
-    "vsSpy10y": -1.57,
-    "beta1ySpy": 1.93,
+    "vsSpy1y": -20.72,
+    "vsSpy3y": 25.41,
+    "vsSpy5y": 6.98,
+    "vsSpy10y": -1.61,
+    "beta1ySpy": 1.92,
     "corr1ySpy": 0.52,
     "upCapture3ySpy": 181.85,
     "downCapture3ySpy": 130.81,
@@ -1263,10 +1263,10 @@
     "maxDrawdown3y": -39.01,
     "maxDrawdown5y": -45.06,
     "maxDrawdown10y": -49.69,
-    "vsSpy1y": -15.25,
-    "vsSpy3y": 21.9,
-    "vsSpy5y": 10.2,
-    "vsSpy10y": 0.91,
+    "vsSpy1y": -15.6,
+    "vsSpy3y": 21.77,
+    "vsSpy5y": 10.13,
+    "vsSpy10y": 0.88,
     "beta1ySpy": 1.57,
     "corr1ySpy": 0.47,
     "upCapture3ySpy": 142.93,
@@ -1289,7 +1289,7 @@
     "returnsBasis": "official sprottetfs.com month-end/quarter-end average annual total returns (NAV); missing metrics derived from Yahoo adjusted closes at the same reporting date",
     "performanceAsOf": "2026-11-30"
    },
-   "holdings": 48,
+   "holdings": 52,
    "history": 3128
   },
   {
@@ -1391,7 +1391,7 @@
     "maxDrawdown3y": null,
     "maxDrawdown5y": null,
     "maxDrawdown10y": null,
-    "vsSpy1y": -42.68,
+    "vsSpy1y": -43.03,
     "vsSpy3y": null,
     "vsSpy5y": null,
     "vsSpy10y": null,
@@ -1417,7 +1417,7 @@
     "returnsBasis": "official sprottetfs.com month-end/quarter-end average annual total returns (NAV); missing metrics derived from Yahoo adjusted closes at the same reporting date",
     "performanceAsOf": "2026-11-30"
    },
-   "holdings": 77,
+   "holdings": 73,
    "history": 485
   },
   {
@@ -1519,12 +1519,12 @@
     "maxDrawdown3y": -68.04,
     "maxDrawdown5y": null,
     "maxDrawdown10y": null,
-    "vsSpy1y": -43.27,
-    "vsSpy3y": -26.68,
+    "vsSpy1y": -43.62,
+    "vsSpy3y": -26.8,
     "vsSpy5y": null,
     "vsSpy10y": null,
     "beta1ySpy": 2.12,
-    "corr1ySpy": 0.56,
+    "corr1ySpy": 0.55,
     "upCapture3ySpy": 121.77,
     "downCapture3ySpy": 466.12,
     "relStrength3mSpy": -26.31,
@@ -1545,7 +1545,7 @@
     "returnsBasis": "official sprottetfs.com month-end/quarter-end average annual total returns (NAV); missing metrics derived from Yahoo adjusted closes at the same reporting date",
     "performanceAsOf": "2026-11-30"
    },
-   "holdings": 42,
+   "holdings": 34,
    "history": 974
   },
   {
@@ -1647,12 +1647,12 @@
     "maxDrawdown3y": -59.98,
     "maxDrawdown5y": -59.98,
     "maxDrawdown10y": null,
-    "vsSpy1y": -36.43,
-    "vsSpy3y": -22.42,
-    "vsSpy5y": -7.22,
+    "vsSpy1y": -36.79,
+    "vsSpy3y": -22.55,
+    "vsSpy5y": -7.29,
     "vsSpy10y": null,
-    "beta1ySpy": 1.96,
-    "corr1ySpy": 0.59,
+    "beta1ySpy": 1.95,
+    "corr1ySpy": 0.58,
     "upCapture3ySpy": 105.67,
     "downCapture3ySpy": 361.29,
     "relStrength3mSpy": -20.21,
@@ -1673,7 +1673,7 @@
     "returnsBasis": "official sprottetfs.com month-end/quarter-end average annual total returns (NAV); missing metrics derived from Yahoo adjusted closes at the same reporting date",
     "performanceAsOf": "2026-11-30"
    },
-   "holdings": 26,
+   "holdings": 27,
    "history": 1770
   }
  ]
