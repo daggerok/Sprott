@@ -38,23 +38,23 @@
   "asOfDate": "Dec 17 2026"
  },
  "marketPrice": {
-  "display": "$74.02",
-  "value": 74.02,
-  "asOfDate": "Dec 17 2026"
+  "display": "$72.45",
+  "value": 72.45,
+  "asOfDate": "Dec 18 2026"
  },
  "premiumDiscount": {
   "display": "1.08%",
   "value": 1.08
  },
  "aum": {
-  "display": "$303.17 Million",
+  "display": "$303.17 M",
   "value": 303170000,
   "asOfDate": "Dec 17 2026",
   "source": "sprottetfs.com fund page (Total Net Asset Value)"
  },
  "yields": {
-  "dividendYield": 2.07,
-  "dividendYieldText": "2.07%",
+  "dividendYield": 2.11,
+  "dividendYieldText": "2.11%",
   "dividendYieldKind": "indicated (latest distribution x payments per year / market price)",
   "secYield": null,
   "secYieldText": "—",

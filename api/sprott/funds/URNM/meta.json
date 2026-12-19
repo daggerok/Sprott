@@ -38,16 +38,16 @@
   "asOfDate": "Dec 17 2026"
  },
  "marketPrice": {
-  "display": "$38.37",
-  "value": 38.37,
-  "asOfDate": "Dec 17 2026"
+  "display": "$38.39",
+  "value": 38.39,
+  "asOfDate": "Dec 18 2026"
  },
  "premiumDiscount": {
   "display": "1.05%",
   "value": 1.05
  },
  "aum": {
-  "display": "$1.53 Billion",
+  "display": "$1,530.00 M",
   "value": 1530000000,
   "asOfDate": "Dec 17 2026",
   "source": "sprottetfs.com fund page (Total Net Asset Value)"
