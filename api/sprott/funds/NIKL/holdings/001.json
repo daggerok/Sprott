@@ -2,7 +2,7 @@
  "ticker": "NIKL",
  "page": 1,
  "pageSize": 250,
- "totalRows": 27,
+ "totalRows": 24,
  "headers": [
   "Name",
   "Ticker",
@@ -17,244 +17,217 @@
    "Name": "ANTAM Persero Tbk PT",
    "Ticker": "ANTM IJ",
    "Identifier": "6053859",
-   "Weight": "16.87",
-   "Market Value": "5316932.23",
-   "Shares Held": "37658195",
+   "Weight": "15",
+   "Market Value": "4763410.4",
+   "Shares Held": "34352595",
    "SEDOL": "6053859"
-  },
-  {
-   "Name": "Merdeka Battery Materials Tbk PT",
-   "Ticker": "MBMA IJ",
-   "Identifier": "BMBR1M2",
-   "Weight": "12.02",
-   "Market Value": "3789077.14",
-   "Shares Held": "178912450",
-   "SEDOL": "BMBR1M2"
   },
   {
    "Name": "Nickel Industries Ltd.",
    "Ticker": "NIC AU",
    "Identifier": "BZ7NDP2",
-   "Weight": "11.47",
-   "Market Value": "3614062.47",
-   "Shares Held": "10303460",
+   "Weight": "10.95",
+   "Market Value": "3477253.42",
+   "Shares Held": "9399016",
    "SEDOL": "BZ7NDP2"
   },
   {
-   "Name": "IGO Ltd.",
-   "Ticker": "IGO AU",
-   "Identifier": "6439567",
-   "Weight": "7.67",
-   "Market Value": "2418304.22",
-   "Shares Held": "802877",
-   "SEDOL": "6439567"
-  },
-  {
-   "Name": "Talon Metals Corp.",
-   "Ticker": "TLO CN",
-   "Identifier": "BTZRRJ6",
-   "Weight": "5.64",
-   "Market Value": "1777103.11",
-   "Shares Held": "448773",
-   "SEDOL": "BTZRRJ6"
+   "Name": "Merdeka Battery Materials Tbk PT",
+   "Ticker": "MBMA IJ",
+   "Identifier": "BMBR1M2",
+   "Weight": "10.62",
+   "Market Value": "3372351.22",
+   "Shares Held": "163204050",
+   "SEDOL": "BMBR1M2"
   },
   {
    "Name": "Sunrise Energy Metals Ltd.",
    "Ticker": "SRL AU",
    "Identifier": "BN4MX14",
-   "Weight": "5.23",
-   "Market Value": "1647066.42",
-   "Shares Held": "144912",
+   "Weight": "6.9",
+   "Market Value": "2192252.47",
+   "Shares Held": "208110",
    "SEDOL": "BN4MX14"
   },
   {
-   "Name": "Trimegah Bangun Persada Tbk PT",
-   "Ticker": "NCKL IJ",
-   "Identifier": "BP69061",
-   "Weight": "5.1",
-   "Market Value": "1605668.9",
-   "Shares Held": "42544450",
-   "SEDOL": "BP69061"
+   "Name": "Talon Metals Corp.",
+   "Ticker": "TLO CN",
+   "Identifier": "BTZRRJ6",
+   "Weight": "6.29",
+   "Market Value": "1998493.15",
+   "Shares Held": "486921",
+   "SEDOL": "BTZRRJ6"
   },
   {
    "Name": "Vale Indonesia Tbk PT",
    "Ticker": "INCO IJ",
    "Identifier": "B0217K9",
-   "Weight": "4.97",
-   "Market Value": "1566627.75",
-   "Shares Held": "8242700",
+   "Weight": "5.48",
+   "Market Value": "1740163.13",
+   "Shares Held": "9040000",
    "SEDOL": "B0217K9"
-  },
-  {
-   "Name": "Nickel Asia Corp.",
-   "Ticker": "NIKL PM",
-   "Identifier": "B5BNBK9",
-   "Weight": "4.31",
-   "Market Value": "1358043.32",
-   "Shares Held": "26054915",
-   "SEDOL": "B5BNBK9"
-  },
-  {
-   "Name": "Xinjiang Xinxin Mining Industry Co. Ltd.",
-   "Ticker": "3833 HK",
-   "Identifier": "B24FHB4",
-   "Weight": "3.54",
-   "Market Value": "1116549.18",
-   "Shares Held": "5625900",
-   "SEDOL": "B24FHB4"
-  },
-  {
-   "Name": "Magna Mining Inc.",
-   "Ticker": "NICU CN",
-   "Identifier": "BLDC8H2",
-   "Weight": "2.74",
-   "Market Value": "863952.73",
-   "Shares Held": "973263",
-   "SEDOL": "BLDC8H2"
   },
   {
    "Name": "Lifezone Metals Ltd.",
    "Ticker": "LZM",
    "Identifier": "BLCY1J2",
-   "Weight": "2.73",
-   "Market Value": "861688.89",
-   "Shares Held": "330149",
+   "Weight": "4.82",
+   "Market Value": "1529465.3",
+   "Shares Held": "413369",
    "SEDOL": "BLCY1J2"
+  },
+  {
+   "Name": "Nickel Asia Corp.",
+   "Ticker": "NIKL PM",
+   "Identifier": "B5BNBK9",
+   "Weight": "4.79",
+   "Market Value": "1521421.4",
+   "Shares Held": "28745915",
+   "SEDOL": "B5BNBK9"
+  },
+  {
+   "Name": "Trimegah Bangun Persada Tbk PT",
+   "Ticker": "NCKL IJ",
+   "Identifier": "BP69061",
+   "Weight": "4.6",
+   "Market Value": "1460622.42",
+   "Shares Held": "40392250",
+   "SEDOL": "BP69061"
+  },
+  {
+   "Name": "Xinjiang Xinxin Mining Industry Co. Ltd.",
+   "Ticker": "3833 HK",
+   "Identifier": "B24FHB4",
+   "Weight": "4.53",
+   "Market Value": "1438620.03",
+   "Shares Held": "7559900",
+   "SEDOL": "B24FHB4"
   },
   {
    "Name": "Canada Nickel Co. Inc.",
    "Ticker": "CNC CN",
    "Identifier": "BLHTRV6",
-   "Weight": "2.62",
-   "Market Value": "824668.16",
-   "Shares Held": "1544325",
+   "Weight": "3.81",
+   "Market Value": "1211365.39",
+   "Shares Held": "2204225",
    "SEDOL": "BLHTRV6"
   },
   {
    "Name": "Power Metallic Mines Inc.",
    "Ticker": "PNPN CN",
    "Identifier": "BTJWZX7",
-   "Weight": "2.26",
-   "Market Value": "713032.66",
-   "Shares Held": "1803785",
+   "Weight": "2.82",
+   "Market Value": "896400.52",
+   "Shares Held": "2342865",
    "SEDOL": "BTJWZX7"
+  },
+  {
+   "Name": "Centaurus Metals Ltd.",
+   "Ticker": "CTM AU",
+   "Identifier": "6087320",
+   "Weight": "2.64",
+   "Market Value": "839412.45",
+   "Shares Held": "4618897",
+   "SEDOL": "6087320"
+  },
+  {
+   "Name": "Magna Mining Inc.",
+   "Ticker": "NICU CN",
+   "Identifier": "BLDC8H2",
+   "Weight": "2.64",
+   "Market Value": "838458.49",
+   "Shares Held": "842856",
+   "SEDOL": "BLDC8H2"
   },
   {
    "Name": "Sherritt International Corp.",
    "Ticker": "S CN",
    "Identifier": "2804158",
-   "Weight": "1.97",
-   "Market Value": "620204.81",
-   "Shares Held": "4159555",
+   "Weight": "2.48",
+   "Market Value": "788095.57",
+   "Shares Held": "5035055",
    "SEDOL": "2804158"
   },
   {
    "Name": "Central Omega Resources Tbk PT",
    "Ticker": "DKFT IJ",
    "Identifier": "B87HXG6",
-   "Weight": "1.72",
-   "Market Value": "542268.04",
-   "Shares Held": "14064600",
+   "Weight": "2.24",
+   "Market Value": "712013.97",
+   "Shares Held": "17936900",
    "SEDOL": "B87HXG6"
-  },
-  {
-   "Name": "Centaurus Metals Ltd.",
-   "Ticker": "CTM AU",
-   "Identifier": "6087320",
-   "Weight": "1.65",
-   "Market Value": "518806.43",
-   "Shares Held": "2878931",
-   "SEDOL": "6087320"
   },
   {
    "Name": "Global Ferronickel Holdings Inc.",
    "Ticker": "FNI PM",
    "Identifier": "BD59J94",
-   "Weight": "1.48",
-   "Market Value": "467661",
-   "Shares Held": "21253700",
+   "Weight": "2.1",
+   "Market Value": "665483.08",
+   "Shares Held": "28691700",
    "SEDOL": "BD59J94"
-  },
-  {
-   "Name": "Homeland Nickel Inc.",
-   "Ticker": "SHL CN",
-   "Identifier": "BPJK425",
-   "Weight": "0.99",
-   "Market Value": "311257.28",
-   "Shares Held": "1574798",
-   "SEDOL": "BPJK425"
-  },
-  {
-   "Name": "FPX Nickel Corp.",
-   "Ticker": "FPX CN",
-   "Identifier": "BF497H3",
-   "Weight": "0.9",
-   "Market Value": "282342.66",
-   "Shares Held": "1696350",
-   "SEDOL": "BF497H3"
   },
   {
    "Name": "Chalice Mining Ltd.",
    "Ticker": "CHN AU",
    "Identifier": "B0ZGW28",
-   "Weight": "0.89",
-   "Market Value": "279204.51",
-   "Shares Held": "471540",
+   "Weight": "1.71",
+   "Market Value": "542168.12",
+   "Shares Held": "803196",
    "SEDOL": "B0ZGW28"
+  },
+  {
+   "Name": "Homeland Nickel Inc.",
+   "Ticker": "SHL CN",
+   "Identifier": "BPJK425",
+   "Weight": "1.46",
+   "Market Value": "464958.26",
+   "Shares Held": "2227925",
+   "SEDOL": "BPJK425"
   },
   {
    "Name": "First Atlantic Nickel & Cobalt Corp.",
    "Ticker": "FAN CN",
    "Identifier": "BVFCDR5",
-   "Weight": "0.89",
-   "Market Value": "279567",
-   "Shares Held": "1074991",
+   "Weight": "1.31",
+   "Market Value": "415426.98",
+   "Shares Held": "1658823",
    "SEDOL": "BVFCDR5"
   },
   {
    "Name": "Ardea Resources Ltd.",
    "Ticker": "ARL AU",
    "Identifier": "BYMC6G9",
-   "Weight": "0.84",
-   "Market Value": "265468.1",
-   "Shares Held": "1398216",
+   "Weight": "1.25",
+   "Market Value": "397253.3",
+   "Shares Held": "1632139",
    "SEDOL": "BYMC6G9"
   },
   {
    "Name": "Pam Mineral Tbk PT",
    "Ticker": "NICL IJ",
    "Identifier": "BP2PSH0",
-   "Weight": "0.73",
-   "Market Value": "228545.36",
-   "Shares Held": "20630700",
+   "Weight": "0.98",
+   "Market Value": "312129.77",
+   "Shares Held": "27864400",
    "SEDOL": "BP2PSH0"
-  },
-  {
-   "Name": "Lunnon Metals Ltd.",
-   "Ticker": "LM8 AU",
-   "Identifier": "BMGD5Q7",
-   "Weight": "0.57",
-   "Market Value": "179831.42",
-   "Shares Held": "980403",
-   "SEDOL": "BMGD5Q7"
-  },
-  {
-   "Name": "NexMetals Mining Corp.",
-   "Ticker": "NEXM CN",
-   "Identifier": "BPSNBQ8",
-   "Weight": "0.13",
-   "Market Value": "42370.37",
-   "Shares Held": "59898",
-   "SEDOL": "BPSNBQ8"
   },
   {
    "Name": "Cash Equivalent",
    "Ticker": "",
    "Identifier": "",
-   "Weight": "0.07",
-   "Market Value": "23975.89",
-   "Shares Held": "23975.89",
+   "Weight": "0.29",
+   "Market Value": "84599.94",
+   "Shares Held": "84599.94",
    "SEDOL": ""
+  },
+  {
+   "Name": "Lunnon Metals Ltd.",
+   "Ticker": "LM8 AU",
+   "Identifier": "BMGD5Q7",
+   "Weight": "0.29",
+   "Market Value": "91708.61",
+   "Shares Held": "513805",
+   "SEDOL": "BMGD5Q7"
   }
  ]
 }

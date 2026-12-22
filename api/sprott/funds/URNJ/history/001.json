@@ -2,7 +2,7 @@
  "ticker": "URNJ",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 971,
+ "totalRows": 976,
  "headers": [
   "Date",
   "Close",
@@ -5834,7 +5834,37 @@
    "Date": "Dec 15 2026",
    "Close": "14.73",
    "Adj Close": "14.73",
-   "Volume": "690924"
+   "Volume": "690900"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "14.71",
+   "Adj Close": "14.71",
+   "Volume": "842000"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "15.38",
+   "Adj Close": "15.38",
+   "Volume": "722200"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "15.55",
+   "Adj Close": "15.55",
+   "Volume": "357800"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "Close": "15",
+   "Adj Close": "15",
+   "Volume": "854800"
+  },
+  {
+   "Date": "Dec 22 2026",
+   "Close": "15.175",
+   "Adj Close": "15.18",
+   "Volume": "473865"
   }
  ]
 }

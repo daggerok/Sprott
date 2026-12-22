@@ -2,7 +2,7 @@
  "ticker": "COPP",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 698,
+ "totalRows": 703,
  "headers": [
   "Date",
   "Close",
@@ -4196,7 +4196,37 @@
    "Date": "Dec 15 2026",
    "Close": "29.01",
    "Adj Close": "29.01",
-   "Volume": "53388"
+   "Volume": "53400"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "29.209999",
+   "Adj Close": "29.21",
+   "Volume": "41700"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "30",
+   "Adj Close": "30",
+   "Volume": "121600"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "29.950001",
+   "Adj Close": "29.95",
+   "Volume": "46900"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "Close": "29.860001",
+   "Adj Close": "29.86",
+   "Volume": "130000"
+  },
+  {
+   "Date": "Dec 22 2026",
+   "Close": "29.67",
+   "Adj Close": "29.67",
+   "Volume": "67706"
   }
  ]
 }

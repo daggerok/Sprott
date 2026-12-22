@@ -33,28 +33,28 @@
   "net": 0.65
  },
  "nav": {
-  "display": "$39.02",
-  "value": 39.02,
-  "asOfDate": "Dec 15 2026"
+  "display": "$35.08",
+  "value": 35.08,
+  "asOfDate": "Dec 17 2026"
  },
  "marketPrice": {
-  "display": "$38.97",
-  "value": 38.97,
-  "asOfDate": "Dec 15 2026"
+  "display": "$34.21",
+  "value": 34.21,
+  "asOfDate": "Dec 22 2026"
  },
  "premiumDiscount": {
-  "display": "-0.13%",
-  "value": -0.13
+  "display": "0.03%",
+  "value": 0.03
  },
  "aum": {
-  "display": "$496.70 Million",
-  "value": 496700000,
-  "asOfDate": "Dec 15 2026",
+  "display": "$446.61 M",
+  "value": 446610000,
+  "asOfDate": "Dec 17 2026",
   "source": "sprottetfs.com fund page (Total Net Asset Value)"
  },
  "yields": {
-  "dividendYield": null,
-  "dividendYieldText": "—",
+  "dividendYield": 13.01,
+  "dividendYieldText": "13.01%",
   "dividendYieldKind": "indicated (latest distribution x payments per year / market price)",
   "secYield": null,
   "secYieldText": "—",
@@ -87,8 +87,8 @@
   "derivedFrom": "official sprottetfs.com month-end/quarter-end average annual total returns (NAV); missing metrics derived from Yahoo adjusted closes at the same reporting date"
  },
  "distributions": {
-  "frequency": "Unknown",
-  "paymentsPerYear": null,
+  "frequency": "Annually",
+  "paymentsPerYear": 1,
   "headers": [
    "Ex-Date",
    "Amount"
@@ -97,6 +97,10 @@
    [
     "12/18/2025",
     "2.05"
+   ],
+   [
+    "12/17/2026",
+    "4.45"
    ]
   ]
  },
@@ -105,9 +109,9 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 77,
-  "asOfDate": "2026-12-15",
-  "asOf": "Dec 15 2026",
+  "totalRows": 73,
+  "asOfDate": "2026-12-21",
+  "asOf": "Dec 21 2026",
   "source": "sprottetfs.com \"Download All Holdings\" CSV",
   "status": "available"
  },
@@ -116,8 +120,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 482,
-  "asOf": "Dec 15 2026",
+  "totalRows": 487,
+  "asOf": "Dec 22 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)"
  }
 }

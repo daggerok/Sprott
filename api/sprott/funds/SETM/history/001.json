@@ -2,7 +2,7 @@
  "ticker": "SETM",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 971,
+ "totalRows": 976,
  "headers": [
   "Date",
   "Close",
@@ -5834,7 +5834,37 @@
    "Date": "Dec 15 2026",
    "Close": "20.73",
    "Adj Close": "20.73",
-   "Volume": "387736"
+   "Volume": "387700"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "20.85",
+   "Adj Close": "20.85",
+   "Volume": "179900"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "21.219999",
+   "Adj Close": "21.22",
+   "Volume": "306900"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "21.32",
+   "Adj Close": "21.32",
+   "Volume": "420500"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "Close": "21.309999",
+   "Adj Close": "21.31",
+   "Volume": "349500"
+  },
+  {
+   "Date": "Dec 22 2026",
+   "Close": "21.360001",
+   "Adj Close": "21.36",
+   "Volume": "152092"
   }
  ]
 }

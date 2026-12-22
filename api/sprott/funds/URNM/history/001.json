@@ -2,7 +2,7 @@
  "ticker": "URNM",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 1767,
+ "totalRows": 1772,
  "headers": [
   "Date",
   "Close",
