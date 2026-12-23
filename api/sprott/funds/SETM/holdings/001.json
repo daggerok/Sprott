@@ -17,8 +17,8 @@
    "Name": "Lynas Rare Earths Ltd.",
    "Ticker": "LYC AU",
    "Identifier": "6121176",
-   "Weight": "5.16",
-   "Market Value": "17317499.14",
+   "Weight": "5.23",
+   "Market Value": "17432462.15",
    "Shares Held": "1735930",
    "SEDOL": "6121176"
   },
@@ -26,8 +26,8 @@
    "Name": "Cameco Corp.",
    "Ticker": "CCJ",
    "Identifier": "2158684",
-   "Weight": "4.88",
-   "Market Value": "16349083.2",
+   "Weight": "4.85",
+   "Market Value": "16181661.6",
    "Shares Held": "242640",
    "SEDOL": "2158684"
   },
@@ -35,8 +35,8 @@
    "Name": "Freeport-McMoRan Inc.",
    "Ticker": "FCX",
    "Identifier": "2352118",
-   "Weight": "4.83",
-   "Market Value": "16185521.47",
+   "Weight": "4.78",
+   "Market Value": "15956229.2",
    "Shares Held": "314099",
    "SEDOL": "2352118"
   },
@@ -44,62 +44,62 @@
    "Name": "NAC Kazatomprom JSC",
    "Ticker": "KAP LI",
    "Identifier": "BGXQL36",
-   "Weight": "4.36",
-   "Market Value": "14609977.2",
+   "Weight": "4.4",
+   "Market Value": "14690251.8",
    "Shares Held": "267582",
    "SEDOL": "BGXQL36"
-  },
-  {
-   "Name": "Hecla Mining Co.",
-   "Ticker": "HL",
-   "Identifier": "2418601",
-   "Weight": "3.92",
-   "Market Value": "13142144.36",
-   "Shares Held": "1138834",
-   "SEDOL": "2418601"
-  },
-  {
-   "Name": "Anglo American PLC",
-   "Ticker": "AAL LN",
-   "Identifier": "BTK05J6",
-   "Weight": "3.83",
-   "Market Value": "12837474.61",
-   "Shares Held": "306896",
-   "SEDOL": "BTK05J6"
   },
   {
    "Name": "MP Materials Corp.",
    "Ticker": "MP",
    "Identifier": "BN15Y35",
-   "Weight": "3.73",
-   "Market Value": "12490266.34",
+   "Weight": "4.27",
+   "Market Value": "14233256.34",
    "Shares Held": "348598",
    "SEDOL": "BN15Y35"
   },
   {
-   "Name": "Albemarle Corp.",
-   "Ticker": "ALB",
-   "Identifier": "2046853",
-   "Weight": "3.7",
-   "Market Value": "12407204.16",
-   "Shares Held": "147284",
-   "SEDOL": "2046853"
+   "Name": "Hecla Mining Co.",
+   "Ticker": "HL",
+   "Identifier": "2418601",
+   "Weight": "3.91",
+   "Market Value": "13028260.96",
+   "Shares Held": "1138834",
+   "SEDOL": "2418601"
   },
   {
    "Name": "Sociedad Quimica y Minera de Chile SA",
    "Ticker": "SQM",
    "Identifier": "2771122",
    "Weight": "3.68",
-   "Market Value": "12351440.64",
+   "Market Value": "12271236.48",
    "Shares Held": "250638",
    "SEDOL": "2771122"
+  },
+  {
+   "Name": "Albemarle Corp.",
+   "Ticker": "ALB",
+   "Identifier": "2046853",
+   "Weight": "3.66",
+   "Market Value": "12211316.44",
+   "Shares Held": "147284",
+   "SEDOL": "2046853"
+  },
+  {
+   "Name": "Anglo American PLC",
+   "Ticker": "AAL LN",
+   "Identifier": "BTK05J6",
+   "Weight": "3.62",
+   "Market Value": "12081561.27",
+   "Shares Held": "306896",
+   "SEDOL": "BTK05J6"
   },
   {
    "Name": "PLS Group Ltd.",
    "Ticker": "PLS AU",
    "Identifier": "B2368L5",
    "Weight": "3.48",
-   "Market Value": "11683811.52",
+   "Market Value": "11622903.27",
    "Shares Held": "6545951",
    "SEDOL": "B2368L5"
   },
@@ -107,35 +107,35 @@
    "Name": "Paladin Energy Ltd.",
    "Ticker": "PDN AU",
    "Identifier": "6668468",
-   "Weight": "3.22",
-   "Market Value": "10799881.61",
+   "Weight": "3.16",
+   "Market Value": "10531367.14",
    "Shares Held": "2236490",
    "SEDOL": "6668468"
-  },
-  {
-   "Name": "Teck Resources Ltd.",
-   "Ticker": "TECK",
-   "Identifier": "2124533",
-   "Weight": "2.96",
-   "Market Value": "9940617.46",
-   "Shares Held": "197902",
-   "SEDOL": "2124533"
   },
   {
    "Name": "NexGen Energy Ltd.",
    "Ticker": "NXE",
    "Identifier": "BCH0BB4",
-   "Weight": "2.91",
-   "Market Value": "9771428.78",
+   "Weight": "2.88",
+   "Market Value": "9614247.62",
    "Shares Held": "1309843",
    "SEDOL": "BCH0BB4"
+  },
+  {
+   "Name": "Teck Resources Ltd.",
+   "Ticker": "TECK",
+   "Identifier": "2124533",
+   "Weight": "2.8",
+   "Market Value": "9348890.48",
+   "Shares Held": "197902",
+   "SEDOL": "2124533"
   },
   {
    "Name": "First Majestic Silver Corp.",
    "Ticker": "AG",
    "Identifier": "B01DH95",
-   "Weight": "2.85",
-   "Market Value": "9562537.5",
+   "Weight": "2.79",
+   "Market Value": "9313080",
    "Shares Held": "831525",
    "SEDOL": "B01DH95"
   },
@@ -143,8 +143,8 @@
    "Name": "Uranium Energy Corp.",
    "Ticker": "UEC",
    "Identifier": "B0VLLY2",
-   "Weight": "2.63",
-   "Market Value": "8812498.25",
+   "Weight": "2.61",
+   "Market Value": "8718581.75",
    "Shares Held": "1565275",
    "SEDOL": "B0VLLY2"
   },
@@ -152,8 +152,8 @@
    "Name": "Aya Gold & Silver Inc.",
    "Ticker": "AYA CN",
    "Identifier": "BK94091",
-   "Weight": "2.53",
-   "Market Value": "8480223.17",
+   "Weight": "2.5",
+   "Market Value": "8335734.66",
    "Shares Held": "378699",
    "SEDOL": "BK94091"
   },
@@ -162,7 +162,7 @@
    "Ticker": "FRES LN",
    "Identifier": "B2QPKJ1",
    "Weight": "2.32",
-   "Market Value": "7782840.38",
+   "Market Value": "7751473.21",
    "Shares Held": "267021",
    "SEDOL": "B2QPKJ1"
   },
@@ -170,8 +170,8 @@
    "Name": "Cia de Minas Buenaventura SAA",
    "Ticker": "BVN",
    "Identifier": "2210476",
-   "Weight": "2.28",
-   "Market Value": "7648567.7",
+   "Weight": "2.27",
+   "Market Value": "7586145.4",
    "Shares Held": "367190",
    "SEDOL": "2210476"
   },
@@ -179,8 +179,8 @@
    "Name": "Denison Mines Corp.",
    "Ticker": "DNN",
    "Identifier": "B0122F3",
-   "Weight": "2.15",
-   "Market Value": "7213900.32",
+   "Weight": "2.2",
+   "Market Value": "7323201.84",
    "Shares Held": "3643384",
    "SEDOL": "B0122F3"
   },
@@ -189,7 +189,7 @@
    "Ticker": "SCCO",
    "Identifier": "2823777",
    "Weight": "1.94",
-   "Market Value": "6508539.92",
+   "Market Value": "6485321.15",
    "Shares Held": "45527",
    "SEDOL": "2823777"
   },
@@ -197,8 +197,8 @@
    "Name": "Antofagasta PLC",
    "Ticker": "ANTO LN",
    "Identifier": "0045614",
-   "Weight": "1.75",
-   "Market Value": "5875315.6",
+   "Weight": "1.73",
+   "Market Value": "5776178.17",
    "Shares Held": "157749",
    "SEDOL": "0045614"
   },
@@ -207,7 +207,7 @@
    "Ticker": "FM CN",
    "Identifier": "2347608",
    "Weight": "1.59",
-   "Market Value": "5324830.61",
+   "Market Value": "5310212.15",
    "Shares Held": "273373",
    "SEDOL": "2347608"
   },
@@ -215,8 +215,8 @@
    "Name": "Lundin Mining Corp.",
    "Ticker": "LUN CN",
    "Identifier": "2866857",
-   "Weight": "1.5",
-   "Market Value": "5044428.7",
+   "Weight": "1.51",
+   "Market Value": "5051943.11",
    "Shares Held": "280843",
    "SEDOL": "2866857"
   },
@@ -224,8 +224,8 @@
    "Name": "Endeavour Silver Corp.",
    "Ticker": "EXK",
    "Identifier": "B018TM7",
-   "Weight": "1.42",
-   "Market Value": "4759286.06",
+   "Weight": "1.36",
+   "Market Value": "4542214.86",
    "Shares Held": "542678",
    "SEDOL": "B018TM7"
   },
@@ -233,8 +233,8 @@
    "Name": "CGN Mining Co. Ltd.",
    "Ticker": "1164 HK",
    "Identifier": "B755514",
-   "Weight": "1.08",
-   "Market Value": "3631853.34",
+   "Weight": "1.06",
+   "Market Value": "3528879",
    "Shares Held": "14435050",
    "SEDOL": "B755514"
   },
@@ -242,8 +242,8 @@
    "Name": "KGHM Polska Miedz SA",
    "Ticker": "KGH PW",
    "Identifier": "5263251",
-   "Weight": "0.92",
-   "Market Value": "3084649.14",
+   "Weight": "0.91",
+   "Market Value": "3032228.58",
    "Shares Held": "53162",
    "SEDOL": "5263251"
   },
@@ -251,35 +251,35 @@
    "Name": "Silvercorp Metals Inc.",
    "Ticker": "SVM",
    "Identifier": "B01DQT8",
-   "Weight": "0.91",
-   "Market Value": "3052211.79",
+   "Weight": "0.9",
+   "Market Value": "3008421.09",
    "Shares Held": "437907",
    "SEDOL": "B01DQT8"
-  },
-  {
-   "Name": "Iluka Resources Ltd.",
-   "Ticker": "ILU AU",
-   "Identifier": "6957575",
-   "Weight": "0.86",
-   "Market Value": "2890860.29",
-   "Shares Held": "719544",
-   "SEDOL": "6957575"
   },
   {
    "Name": "Energy Fuels Inc.",
    "Ticker": "UUUU",
    "Identifier": "BFV4XW8",
-   "Weight": "0.83",
-   "Market Value": "2767404.18",
+   "Weight": "0.87",
+   "Market Value": "2895788.91",
    "Shares Held": "475499",
    "SEDOL": "BFV4XW8"
+  },
+  {
+   "Name": "Iluka Resources Ltd.",
+   "Ticker": "ILU AU",
+   "Identifier": "6957575",
+   "Weight": "0.87",
+   "Market Value": "2901538.06",
+   "Shares Held": "719544",
+   "SEDOL": "6957575"
   },
   {
    "Name": "IGO Ltd.",
    "Ticker": "IGO AU",
    "Identifier": "6439567",
-   "Weight": "0.82",
-   "Market Value": "2746011.8",
+   "Weight": "0.81",
+   "Market Value": "2698381.45",
    "Shares Held": "819924",
    "SEDOL": "6439567"
   },
@@ -287,8 +287,8 @@
    "Name": "Liontown Ltd.",
    "Ticker": "LTR AU",
    "Identifier": "B1J89V5",
-   "Weight": "0.74",
-   "Market Value": "2476274.09",
+   "Weight": "0.75",
+   "Market Value": "2502440.7",
    "Shares Held": "6466475",
    "SEDOL": "B1J89V5"
   },
@@ -297,7 +297,7 @@
    "Ticker": "SSMR",
    "Identifier": "BV3PYS4",
    "Weight": "0.73",
-   "Market Value": "2458681.96",
+   "Market Value": "2421190.02",
    "Shares Held": "197326",
    "SEDOL": "BV3PYS4"
   },
@@ -306,7 +306,7 @@
    "Ticker": "SIND",
    "Identifier": "BXD1L30",
    "Weight": "0.72",
-   "Market Value": "2421765.57",
+   "Market Value": "2404358.45",
    "Shares Held": "217589",
    "SEDOL": "BXD1L30"
   },
@@ -315,7 +315,7 @@
    "Ticker": "HBM",
    "Identifier": "B05BQ98",
    "Weight": "0.7",
-   "Market Value": "2341539.27",
+   "Market Value": "2327758.14",
    "Shares Held": "125283",
    "SEDOL": "B05BQ98"
   },
@@ -324,7 +324,7 @@
    "Ticker": "SFR AU",
    "Identifier": "6739739",
    "Weight": "0.68",
-   "Market Value": "2276006.7",
+   "Market Value": "2273426.66",
    "Shares Held": "187122",
    "SEDOL": "6739739"
   },
@@ -333,7 +333,7 @@
    "Ticker": "CS CN",
    "Identifier": "BMY5XY9",
    "Weight": "0.64",
-   "Market Value": "2160607.3",
+   "Market Value": "2148394.28",
    "Shares Held": "350550",
    "SEDOL": "BMY5XY9"
   },
@@ -341,8 +341,8 @@
    "Name": "Ganfeng Lithium Group Co. Ltd.",
    "Ticker": "1772 HK",
    "Identifier": "BZ9NS11",
-   "Weight": "0.6",
-   "Market Value": "2004891.51",
+   "Weight": "0.59",
+   "Market Value": "1981064.42",
    "Shares Held": "781000",
    "SEDOL": "BZ9NS11"
   },
@@ -350,8 +350,8 @@
    "Name": "Eramet SA",
    "Ticker": "ERA FP",
    "Identifier": "4017017",
-   "Weight": "0.51",
-   "Market Value": "1694144.26",
+   "Weight": "0.53",
+   "Market Value": "1761435.36",
    "Shares Held": "95691",
    "SEDOL": "4017017"
   },
@@ -359,26 +359,17 @@
    "Name": "Sunrise Energy Metals Ltd.",
    "Ticker": "SRL AU",
    "Identifier": "BN4MX14",
-   "Weight": "0.5",
-   "Market Value": "1666547.99",
+   "Weight": "0.49",
+   "Market Value": "1632963.05",
    "Shares Held": "158205",
    "SEDOL": "BN4MX14"
-  },
-  {
-   "Name": "ANTAM Persero Tbk PT",
-   "Ticker": "ANTM IJ",
-   "Identifier": "6053859",
-   "Weight": "0.48",
-   "Market Value": "1598221.86",
-   "Shares Held": "11526000",
-   "SEDOL": "6053859"
   },
   {
    "Name": "Boss Energy Ltd.",
    "Ticker": "BOE AU",
    "Identifier": "B1XLCQ6",
    "Weight": "0.48",
-   "Market Value": "1615528.25",
+   "Market Value": "1613914.21",
    "Shares Held": "1527031",
    "SEDOL": "B1XLCQ6"
   },
@@ -387,18 +378,18 @@
    "Ticker": "1208 HK",
    "Identifier": "6728793",
    "Weight": "0.48",
-   "Market Value": "1610513.14",
+   "Market Value": "1604232.95",
    "Shares Held": "2177920",
    "SEDOL": "6728793"
   },
   {
-   "Name": "Vizsla Silver Corp.",
-   "Ticker": "VZLA",
-   "Identifier": "BSB7Q07",
-   "Weight": "0.45",
-   "Market Value": "1506184.89",
-   "Shares Held": "460607",
-   "SEDOL": "BSB7Q07"
+   "Name": "ANTAM Persero Tbk PT",
+   "Ticker": "ANTM IJ",
+   "Identifier": "6053859",
+   "Weight": "0.47",
+   "Market Value": "1582245.25",
+   "Shares Held": "11526000",
+   "SEDOL": "6053859"
   },
   {
    "Name": "Americas Gold & Silver Corp.",
@@ -410,11 +401,20 @@
    "SEDOL": "BVMDRM4"
   },
   {
+   "Name": "Vizsla Silver Corp.",
+   "Ticker": "VZLA",
+   "Identifier": "BSB7Q07",
+   "Weight": "0.44",
+   "Market Value": "1483154.54",
+   "Shares Held": "460607",
+   "SEDOL": "BSB7Q07"
+  },
+  {
    "Name": "Tianqi Lithium Corp.",
    "Ticker": "9696 HK",
    "Identifier": "BMZ3RS4",
-   "Weight": "0.44",
-   "Market Value": "1464096.48",
+   "Weight": "0.43",
+   "Market Value": "1439558.24",
    "Shares Held": "566950",
    "SEDOL": "BMZ3RS4"
   },
@@ -422,8 +422,8 @@
    "Name": "AbraSilver Resource Corp.",
    "Ticker": "ABRA CN",
    "Identifier": "BR4XSQ5",
-   "Weight": "0.41",
-   "Market Value": "1363248.42",
+   "Weight": "0.4",
+   "Market Value": "1350314.38",
    "Shares Held": "208920",
    "SEDOL": "BR4XSQ5"
   },
@@ -432,7 +432,7 @@
    "Ticker": "ASM",
    "Identifier": "B05P311",
    "Weight": "0.4",
-   "Market Value": "1330663.95",
+   "Market Value": "1320295.14",
    "Shares Held": "345627",
    "SEDOL": "B05P311"
   },
@@ -441,7 +441,7 @@
    "Ticker": "TLO CN",
    "Identifier": "BTZRRJ6",
    "Weight": "0.38",
-   "Market Value": "1280802.78",
+   "Market Value": "1277177.76",
    "Shares Held": "312060",
    "SEDOL": "BTZRRJ6"
   },
@@ -450,16 +450,34 @@
    "Ticker": "CXO AU",
    "Identifier": "B4XFS83",
    "Weight": "0.37",
-   "Market Value": "1248172.46",
+   "Market Value": "1250762.13",
    "Shares Held": "7541458",
    "SEDOL": "B4XFS83"
+  },
+  {
+   "Name": "Vale Indonesia Tbk PT",
+   "Ticker": "INCO IJ",
+   "Identifier": "B0217K9",
+   "Weight": "0.36",
+   "Market Value": "1188195.36",
+   "Shares Held": "6066050",
+   "SEDOL": "B0217K9"
+  },
+  {
+   "Name": "GoGold Resources Inc.",
+   "Ticker": "GGD CN",
+   "Identifier": "B60BNP0",
+   "Weight": "0.35",
+   "Market Value": "1164236.34",
+   "Shares Held": "594237",
+   "SEDOL": "B60BNP0"
   },
   {
    "Name": "Santacruz Silver Mining Ltd",
    "Ticker": "SCZM",
    "Identifier": "BVV8KG5",
-   "Weight": "0.36",
-   "Market Value": "1194329.92",
+   "Weight": "0.35",
+   "Market Value": "1181316.64",
    "Shares Held": "144592",
    "SEDOL": "BVV8KG5"
   },
@@ -467,53 +485,35 @@
    "Name": "Amman Mineral Internasional PT",
    "Ticker": "AMMN IJ",
    "Identifier": "BRK2Z98",
-   "Weight": "0.35",
-   "Market Value": "1184943.99",
+   "Weight": "0.34",
+   "Market Value": "1150242.54",
    "Shares Held": "5921500",
    "SEDOL": "BRK2Z98"
-  },
-  {
-   "Name": "GoGold Resources Inc.",
-   "Ticker": "GGD CN",
-   "Identifier": "B60BNP0",
-   "Weight": "0.35",
-   "Market Value": "1178139.44",
-   "Shares Held": "594237",
-   "SEDOL": "B60BNP0"
-  },
-  {
-   "Name": "Nickel Industries Ltd.",
-   "Ticker": "NIC AU",
-   "Identifier": "BZ7NDP2",
-   "Weight": "0.35",
-   "Market Value": "1166803.92",
-   "Shares Held": "3153871",
-   "SEDOL": "BZ7NDP2"
-  },
-  {
-   "Name": "Vale Indonesia Tbk PT",
-   "Ticker": "INCO IJ",
-   "Identifier": "B0217K9",
-   "Weight": "0.35",
-   "Market Value": "1167689.89",
-   "Shares Held": "6066050",
-   "SEDOL": "B0217K9"
   },
   {
    "Name": "Merdeka Battery Materials Tbk PT",
    "Ticker": "MBMA IJ",
    "Identifier": "BMBR1M2",
    "Weight": "0.34",
-   "Market Value": "1131645.79",
+   "Market Value": "1141075.9",
    "Shares Held": "54765700",
    "SEDOL": "BMBR1M2"
+  },
+  {
+   "Name": "Nickel Industries Ltd.",
+   "Ticker": "NIC AU",
+   "Identifier": "BZ7NDP2",
+   "Weight": "0.34",
+   "Market Value": "1148712.06",
+   "Shares Held": "3153871",
+   "SEDOL": "BZ7NDP2"
   },
   {
    "Name": "Bannerman Energy Ltd.",
    "Ticker": "BMN AU",
    "Identifier": "B07DXJ1",
-   "Weight": "0.33",
-   "Market Value": "1114475.79",
+   "Weight": "0.32",
+   "Market Value": "1080492.46",
    "Shares Held": "429271",
    "SEDOL": "B07DXJ1"
   },
@@ -521,8 +521,8 @@
    "Name": "Elevra Lithium Ltd.",
    "Ticker": "ELV AU",
    "Identifier": "BVBM1M0",
-   "Weight": "0.31",
-   "Market Value": "1031770.9",
+   "Weight": "0.32",
+   "Market Value": "1069675.82",
    "Shares Held": "499893",
    "SEDOL": "BVBM1M0"
   },
@@ -531,7 +531,7 @@
    "Ticker": "TGB",
    "Identifier": "BRSCTS7",
    "Weight": "0.3",
-   "Market Value": "1010363.64",
+   "Market Value": "1002041.04",
    "Shares Held": "166452",
    "SEDOL": "BRSCTS7"
   },
@@ -539,8 +539,8 @@
    "Name": "Hindustan Copper Ltd.",
    "Ticker": "HCP IN",
    "Identifier": "B02GZ11",
-   "Weight": "0.27",
-   "Market Value": "895866.11",
+   "Weight": "0.26",
+   "Market Value": "882460.53",
    "Shares Held": "218222",
    "SEDOL": "B02GZ11"
   },
@@ -549,7 +549,7 @@
    "Ticker": "ERO CN",
    "Identifier": "BF02Z72",
    "Weight": "0.25",
-   "Market Value": "848190.3",
+   "Market Value": "847463.97",
    "Shares Held": "42204",
    "SEDOL": "BF02Z72"
   },
@@ -558,7 +558,7 @@
    "Ticker": "HSLV CN",
    "Identifier": "BRBR2F7",
    "Weight": "0.23",
-   "Market Value": "784619.71",
+   "Market Value": "775282.5",
    "Shares Held": "199274",
    "SEDOL": "BRBR2F7"
   },
@@ -567,7 +567,7 @@
    "Ticker": "IVN CN",
    "Identifier": "BD73C40",
    "Weight": "0.23",
-   "Market Value": "768377.65",
+   "Market Value": "766445.72",
    "Shares Held": "175603",
    "SEDOL": "BD73C40"
   },
@@ -576,34 +576,34 @@
    "Ticker": "LAR",
    "Identifier": "BS2CSN8",
    "Weight": "0.23",
-   "Market Value": "757151.78",
+   "Market Value": "763225.19",
    "Shares Held": "202447",
    "SEDOL": "BS2CSN8"
+  },
+  {
+   "Name": "Arafura Rare Earths Ltd.",
+   "Ticker": "ARU AU",
+   "Identifier": "6711726",
+   "Weight": "0.22",
+   "Market Value": "719831.57",
+   "Shares Held": "7905396",
+   "SEDOL": "6711726"
   },
   {
    "Name": "Deep Yellow Ltd.",
    "Ticker": "DYL AU",
    "Identifier": "6480275",
    "Weight": "0.22",
-   "Market Value": "752863.83",
+   "Market Value": "730089.53",
    "Shares Held": "1496703",
    "SEDOL": "6480275"
-  },
-  {
-   "Name": "Arafura Rare Earths Ltd.",
-   "Ticker": "ARU AU",
-   "Identifier": "6711726",
-   "Weight": "0.21",
-   "Market Value": "718341.18",
-   "Shares Held": "7905396",
-   "SEDOL": "6711726"
   },
   {
    "Name": "ATALAYA MINING COPPER SA",
    "Ticker": "ATYM LN",
    "Identifier": "BYZTVM8",
    "Weight": "0.21",
-   "Market Value": "694937.22",
+   "Market Value": "694698.51",
    "Shares Held": "73130",
    "SEDOL": "BYZTVM8"
   },
@@ -611,9 +611,9 @@
    "Name": "Cash Equivalent",
    "Ticker": "",
    "Identifier": "",
-   "Weight": "0.21",
-   "Market Value": "607214.5",
-   "Shares Held": "607214.5",
+   "Weight": "0.2",
+   "Market Value": "584776.9",
+   "Shares Held": "584776.9",
    "SEDOL": ""
   },
   {
@@ -621,7 +621,7 @@
    "Ticker": "ISO CN",
    "Identifier": "BTTRKM6",
    "Weight": "0.2",
-   "Market Value": "669836.98",
+   "Market Value": "670645.9",
    "Shares Held": "101678",
    "SEDOL": "BTTRKM6"
   },
@@ -630,7 +630,7 @@
    "Ticker": "LAC",
    "Identifier": "BQ2LQL5",
    "Weight": "0.18",
-   "Market Value": "615437.06",
+   "Market Value": "605093.58",
    "Shares Held": "517174",
    "SEDOL": "BQ2LQL5"
   },
@@ -639,16 +639,34 @@
    "Ticker": "MEI AU",
    "Identifier": "B01CRT2",
    "Weight": "0.18",
-   "Market Value": "604150.83",
+   "Market Value": "594193.11",
    "Shares Held": "3447486",
    "SEDOL": "B01CRT2"
+  },
+  {
+   "Name": "NioCorp Developments Ltd.",
+   "Ticker": "NB",
+   "Identifier": "BMYD3L0",
+   "Weight": "0.18",
+   "Market Value": "589523.84",
+   "Shares Held": "232096",
+   "SEDOL": "BMYD3L0"
+  },
+  {
+   "Name": "Critical Metals Corp.",
+   "Ticker": "CRML",
+   "Identifier": "BSNX0D4",
+   "Weight": "0.17",
+   "Market Value": "563464.44",
+   "Shares Held": "223597",
+   "SEDOL": "BSNX0D4"
   },
   {
    "Name": "Jupiter Mines Ltd.",
    "Ticker": "JMS AU",
    "Identifier": "BF4J2C3",
    "Weight": "0.17",
-   "Market Value": "565358.96",
+   "Market Value": "555842.67",
    "Shares Held": "3286997",
    "SEDOL": "BF4J2C3"
   },
@@ -657,97 +675,79 @@
    "Ticker": "NEWP",
    "Identifier": "BMX73Y6",
    "Weight": "0.17",
-   "Market Value": "577030.72",
+   "Market Value": "578431.28",
    "Shares Held": "140056",
    "SEDOL": "BMX73Y6"
-  },
-  {
-   "Name": "Critical Metals Corp.",
-   "Ticker": "CRML",
-   "Identifier": "BSNX0D4",
-   "Weight": "0.16",
-   "Market Value": "527688.92",
-   "Shares Held": "223597",
-   "SEDOL": "BSNX0D4"
   },
   {
    "Name": "Sigma Lithium Corp.",
    "Ticker": "SGML",
    "Identifier": "BNM4ZD8",
-   "Weight": "0.16",
-   "Market Value": "543623.28",
+   "Weight": "0.17",
+   "Market Value": "558279.79",
    "Shares Held": "133241",
    "SEDOL": "BNM4ZD8"
   },
   {
-   "Name": "Jain Resource Recycling Ltd.",
-   "Ticker": "JAINRECI",
-   "Identifier": "BVBHMC2",
-   "Weight": "0.15",
-   "Market Value": "490929.42",
-   "Shares Held": "163727",
-   "SEDOL": "BVBHMC2"
+   "Name": "Ur-Energy Inc.",
+   "Ticker": "URG",
+   "Identifier": "B0WW4L2",
+   "Weight": "0.16",
+   "Market Value": "524603.86",
+   "Shares Held": "1397453",
+   "SEDOL": "B0WW4L2"
   },
   {
    "Name": "NGEx Minerals Ltd.",
    "Ticker": "NGEX CN",
    "Identifier": "BXQ75J9",
    "Weight": "0.15",
-   "Market Value": "492149.13",
+   "Market Value": "484797.46",
    "Shares Held": "39173",
    "SEDOL": "BXQ75J9"
-  },
-  {
-   "Name": "NioCorp Developments Ltd.",
-   "Ticker": "NB",
-   "Identifier": "BMYD3L0",
-   "Weight": "0.15",
-   "Market Value": "503648.32",
-   "Shares Held": "232096",
-   "SEDOL": "BMYD3L0"
-  },
-  {
-   "Name": "Ur-Energy Inc.",
-   "Ticker": "URG",
-   "Identifier": "B0WW4L2",
-   "Weight": "0.15",
-   "Market Value": "508812.64",
-   "Shares Held": "1397453",
-   "SEDOL": "B0WW4L2"
   },
   {
    "Name": "Vulcan Energy Resources Ltd.",
    "Ticker": "VUL AU",
    "Identifier": "BKYBH63",
    "Weight": "0.15",
-   "Market Value": "503098.79",
+   "Market Value": "500515.67",
    "Shares Held": "557647",
    "SEDOL": "BKYBH63"
+  },
+  {
+   "Name": "Jain Resource Recycling Ltd.",
+   "Ticker": "JAINRECI",
+   "Identifier": "BVBHMC2",
+   "Weight": "0.14",
+   "Market Value": "483597.49",
+   "Shares Held": "163727",
+   "SEDOL": "BVBHMC2"
   },
   {
    "Name": "MOIL Ltd.",
    "Ticker": "MOIL IN",
    "Identifier": "B4NRBT1",
    "Weight": "0.14",
-   "Market Value": "477186.07",
+   "Market Value": "478076.71",
    "Shares Held": "189237",
    "SEDOL": "B4NRBT1"
   },
   {
-   "Name": "Brazilian Rare Earths Ltd.",
-   "Ticker": "BRE AU",
-   "Identifier": "BMVMLB6",
+   "Name": "Atha Energy Corp.",
+   "Ticker": "SASK CN",
+   "Identifier": "BNQNDF9",
    "Weight": "0.13",
-   "Market Value": "424356.76",
-   "Shares Held": "304098",
-   "SEDOL": "BMVMLB6"
+   "Market Value": "422151.1",
+   "Shares Held": "766418",
+   "SEDOL": "BNQNDF9"
   },
   {
    "Name": "Lindian Resources Ltd.",
    "Ticker": "LIN AU",
    "Identifier": "6214816",
    "Weight": "0.13",
-   "Market Value": "428991.97",
+   "Market Value": "443529.08",
    "Shares Held": "2098261",
    "SEDOL": "6214816"
   },
@@ -756,25 +756,25 @@
    "Ticker": "NCKL IJ",
    "Identifier": "BP69061",
    "Weight": "0.13",
-   "Market Value": "437880.26",
+   "Market Value": "433644.71",
    "Shares Held": "12109200",
    "SEDOL": "BP69061"
   },
   {
-   "Name": "Atha Energy Corp.",
-   "Ticker": "SASK CN",
-   "Identifier": "BNQNDF9",
+   "Name": "Brazilian Rare Earths Ltd.",
+   "Ticker": "BRE AU",
+   "Identifier": "BMVMLB6",
    "Weight": "0.12",
-   "Market Value": "410533.47",
-   "Shares Held": "766418",
-   "SEDOL": "BNQNDF9"
+   "Market Value": "415347.96",
+   "Shares Held": "304098",
+   "SEDOL": "BMVMLB6"
   },
   {
    "Name": "Silver Tiger Metals Inc.",
    "Ticker": "SLVR CN",
    "Identifier": "BLFLCL9",
    "Weight": "0.12",
-   "Market Value": "402667.07",
+   "Market Value": "409885.45",
    "Shares Held": "904428",
    "SEDOL": "BLFLCL9"
   },
@@ -782,71 +782,80 @@
    "Name": "Viridis Mining and Minerals Ltd.",
    "Ticker": "VMM AU",
    "Identifier": "BKPGF18",
-   "Weight": "0.11",
-   "Market Value": "358151.8",
+   "Weight": "0.12",
+   "Market Value": "409527.36",
    "Shares Held": "228966",
    "SEDOL": "BKPGF18"
+  },
+  {
+   "Name": "Standard Lithium Ltd.",
+   "Ticker": "SLI",
+   "Identifier": "BF0QWN9",
+   "Weight": "0.11",
+   "Market Value": "355182.45",
+   "Shares Held": "338269",
+   "SEDOL": "BF0QWN9"
+  },
+  {
+   "Name": "Amerigo Resources Ltd.",
+   "Ticker": "ARG CN",
+   "Identifier": "2855822",
+   "Weight": "0.1",
+   "Market Value": "325195.75",
+   "Shares Held": "64600",
+   "SEDOL": "2855822"
+  },
+  {
+   "Name": "Q2 Metals Corp.",
+   "Ticker": "QTWO CN",
+   "Identifier": "BPXZ1L4",
+   "Weight": "0.1",
+   "Market Value": "326668.92",
+   "Shares Held": "331113",
+   "SEDOL": "BPXZ1L4"
   },
   {
    "Name": "St George Mining Ltd.",
    "Ticker": "SGQ AU",
    "Identifier": "B53ZW66",
    "Weight": "0.1",
-   "Market Value": "344147",
+   "Market Value": "340200.74",
    "Shares Held": "7165280",
    "SEDOL": "B53ZW66"
-  },
-  {
-   "Name": "Standard Lithium Ltd.",
-   "Ticker": "SLI",
-   "Identifier": "BF0QWN9",
-   "Weight": "0.1",
-   "Market Value": "341651.69",
-   "Shares Held": "338269",
-   "SEDOL": "BF0QWN9"
   },
   {
    "Name": "Xinjiang Xinxin Mining Industry Co. Ltd.",
    "Ticker": "3833 HK",
    "Identifier": "B24FHB4",
    "Weight": "0.1",
-   "Market Value": "334730.97",
+   "Market Value": "330090.38",
    "Shares Held": "1759000",
    "SEDOL": "B24FHB4"
   },
   {
-   "Name": "Amerigo Resources Ltd.",
-   "Ticker": "ARG CN",
-   "Identifier": "2855822",
+   "Name": "American Battery Technology Co.",
+   "Ticker": "ABAT",
+   "Identifier": "BQC80B4",
    "Weight": "0.09",
-   "Market Value": "316371.48",
-   "Shares Held": "64600",
-   "SEDOL": "2855822"
+   "Market Value": "294469.75",
+   "Shares Held": "346435",
+   "SEDOL": "BQC80B4"
   },
   {
    "Name": "Encore Energy Corp.",
    "Ticker": "EU CN",
    "Identifier": "BN48958",
    "Weight": "0.09",
-   "Market Value": "285041.18",
+   "Market Value": "285687.08",
    "Shares Held": "744994",
    "SEDOL": "BN48958"
-  },
-  {
-   "Name": "Q2 Metals Corp.",
-   "Ticker": "QTWO CN",
-   "Identifier": "BPXZ1L4",
-   "Weight": "0.09",
-   "Market Value": "315565.09",
-   "Shares Held": "331113",
-   "SEDOL": "BPXZ1L4"
   },
   {
    "Name": "Silverco Mining Ltd.",
    "Ticker": "SICO CN",
    "Identifier": "BTJXR56",
    "Weight": "0.09",
-   "Market Value": "309747.76",
+   "Market Value": "312801.53",
    "Shares Held": "67464",
    "SEDOL": "BTJXR56"
   },
@@ -855,43 +864,34 @@
    "Ticker": "SMI MC",
    "Identifier": "6007759",
    "Weight": "0.09",
-   "Market Value": "288579.79",
+   "Market Value": "288180.52",
    "Shares Held": "986",
    "SEDOL": "6007759"
   },
   {
-   "Name": "American Battery Technology Co.",
-   "Ticker": "ABAT",
-   "Identifier": "BQC80B4",
+   "Name": "Global Atomic Corp.",
+   "Ticker": "GLO CN",
+   "Identifier": "BF11BK3",
    "Weight": "0.08",
-   "Market Value": "278187.31",
-   "Shares Held": "346435",
-   "SEDOL": "BQC80B4"
+   "Market Value": "250618.23",
+   "Shares Held": "1307088",
+   "SEDOL": "BF11BK3"
   },
   {
    "Name": "Rio2 Ltd.",
    "Ticker": "RIO CN",
    "Identifier": "BGC0ML4",
    "Weight": "0.08",
-   "Market Value": "266398.02",
+   "Market Value": "258980.16",
    "Shares Held": "164355",
    "SEDOL": "BGC0ML4"
-  },
-  {
-   "Name": "Sungeel Hitech Co. Ltd.",
-   "Ticker": "365340KS",
-   "Identifier": "BP2SMJ9",
-   "Weight": "0.08",
-   "Market Value": "260604.65",
-   "Shares Held": "16120",
-   "SEDOL": "BP2SMJ9"
   },
   {
    "Name": "Unico Silver Ltd.",
    "Ticker": "USL AU",
    "Identifier": "BQXR4J6",
    "Weight": "0.08",
-   "Market Value": "280780.9",
+   "Market Value": "269130.26",
    "Shares Held": "940439",
    "SEDOL": "BQXR4J6"
   },
@@ -900,7 +900,7 @@
    "Ticker": "WC8 AU",
    "Identifier": "BMXRJN7",
    "Weight": "0.08",
-   "Market Value": "253453.11",
+   "Market Value": "253978.97",
    "Shares Held": "1904867",
    "SEDOL": "BMXRJN7"
   },
@@ -909,34 +909,34 @@
    "Ticker": "APM CN",
    "Identifier": "BNDS6V4",
    "Weight": "0.07",
-   "Market Value": "248327.58",
+   "Market Value": "247149.8",
    "Shares Held": "83210",
    "SEDOL": "BNDS6V4"
-  },
-  {
-   "Name": "Global Atomic Corp.",
-   "Ticker": "GLO CN",
-   "Identifier": "BF11BK3",
-   "Weight": "0.07",
-   "Market Value": "245505.22",
-   "Shares Held": "1307088",
-   "SEDOL": "BF11BK3"
   },
   {
    "Name": "Lifezone Metals Ltd.",
    "Ticker": "LZM",
    "Identifier": "BLCY1J2",
    "Weight": "0.07",
-   "Market Value": "241654.4",
+   "Market Value": "237735.68",
    "Shares Held": "65312",
    "SEDOL": "BLCY1J2"
+  },
+  {
+   "Name": "Sungeel Hitech Co. Ltd.",
+   "Ticker": "365340KS",
+   "Identifier": "BP2SMJ9",
+   "Weight": "0.07",
+   "Market Value": "225489.89",
+   "Shares Held": "16120",
+   "SEDOL": "BP2SMJ9"
   },
   {
    "Name": "AIC Mines Ltd.",
    "Ticker": "A1M AU",
    "Identifier": "BK9PVF7",
    "Weight": "0.06",
-   "Market Value": "208429.46",
+   "Market Value": "204510.62",
    "Shares Held": "446013",
    "SEDOL": "BK9PVF7"
   },
@@ -945,7 +945,7 @@
    "Ticker": "FFM AU",
    "Identifier": "BPDXXB2",
    "Weight": "0.06",
-   "Market Value": "213495.04",
+   "Market Value": "208773.98",
    "Shares Held": "226851",
    "SEDOL": "BPDXXB2"
   },
@@ -954,16 +954,25 @@
    "Ticker": "IE",
    "Identifier": "BPF0KH6",
    "Weight": "0.06",
-   "Market Value": "188713.8",
+   "Market Value": "192557.97",
    "Shares Held": "34947",
    "SEDOL": "BPF0KH6"
+  },
+  {
+   "Name": "Mkango Magnetic Materials Ltd.",
+   "Ticker": "MKA LN",
+   "Identifier": "BTSK7N6",
+   "Weight": "0.06",
+   "Market Value": "186115.95",
+   "Shares Held": "533842",
+   "SEDOL": "BTSK7N6"
   },
   {
    "Name": "Silver Storm Mining Ltd.",
    "Ticker": "SVRS CN",
    "Identifier": "BSBJWM7",
    "Weight": "0.06",
-   "Market Value": "206525.11",
+   "Market Value": "206993.09",
    "Shares Held": "873176",
    "SEDOL": "BSBJWM7"
   },
@@ -972,7 +981,7 @@
    "Ticker": "BRC CN",
    "Identifier": "BNGHFP5",
    "Weight": "0.05",
-   "Market Value": "168212.38",
+   "Market Value": "171658.89",
    "Shares Held": "439646",
    "SEDOL": "BNGHFP5"
   },
@@ -981,7 +990,7 @@
    "Ticker": "CNC CN",
    "Identifier": "BLHTRV6",
    "Weight": "0.05",
-   "Market Value": "177460.65",
+   "Market Value": "180114.21",
    "Shares Held": "322911",
    "SEDOL": "BLHTRV6"
   },
@@ -990,7 +999,7 @@
    "Ticker": "GLN AU",
    "Identifier": "BG5PWD8",
    "Weight": "0.05",
-   "Market Value": "169059.87",
+   "Market Value": "169410.64",
    "Shares Held": "1447068",
    "SEDOL": "BG5PWD8"
   },
@@ -999,7 +1008,7 @@
    "Ticker": "GSVR CN",
    "Identifier": "BMDM727",
    "Weight": "0.05",
-   "Market Value": "178339.77",
+   "Market Value": "174587.05",
    "Shares Held": "1192388",
    "SEDOL": "BMDM727"
   },
@@ -1008,25 +1017,16 @@
    "Ticker": "INR AU",
    "Identifier": "BGYBHZ4",
    "Weight": "0.05",
-   "Market Value": "172500.81",
+   "Market Value": "165754.93",
    "Shares Held": "3640736",
    "SEDOL": "BGYBHZ4"
-  },
-  {
-   "Name": "Mkango Magnetic Materials Ltd.",
-   "Ticker": "MKA LN",
-   "Identifier": "BTSK7N6",
-   "Weight": "0.05",
-   "Market Value": "177281.39",
-   "Shares Held": "533842",
-   "SEDOL": "BTSK7N6"
   },
   {
    "Name": "Nouveau Monde Graphite Inc.",
    "Ticker": "NMG",
    "Identifier": "BMTR4P8",
    "Weight": "0.05",
-   "Market Value": "164501.48",
+   "Market Value": "158864.72",
    "Shares Held": "230072",
    "SEDOL": "BMTR4P8"
   },
@@ -1035,7 +1035,7 @@
    "Ticker": "PRE LN",
    "Identifier": "BKV4DS9",
    "Weight": "0.05",
-   "Market Value": "170867.31",
+   "Market Value": "181519.32",
    "Shares Held": "376837",
    "SEDOL": "BKV4DS9"
   },
@@ -1044,7 +1044,7 @@
    "Ticker": "AT PM",
    "Identifier": "BD0R0N4",
    "Weight": "0.04",
-   "Market Value": "123616.06",
+   "Market Value": "127717.61",
    "Shares Held": "624300",
    "SEDOL": "BD0R0N4"
   },
@@ -1053,7 +1053,7 @@
    "Ticker": "CAML LN",
    "Identifier": "B67KBV2",
    "Weight": "0.04",
-   "Market Value": "120259.65",
+   "Market Value": "120886.11",
    "Shares Held": "83029",
    "SEDOL": "B67KBV2"
   },
@@ -1062,7 +1062,7 @@
    "Ticker": "2362 HK",
    "Identifier": "6373988",
    "Weight": "0.04",
-   "Market Value": "122070.78",
+   "Market Value": "127771.72",
    "Shares Held": "1803400",
    "SEDOL": "6373988"
   },
@@ -1071,7 +1071,7 @@
    "Ticker": "OM CN",
    "Identifier": "BYW9WY0",
    "Weight": "0.04",
-   "Market Value": "141023.28",
+   "Market Value": "139983.77",
    "Shares Held": "194924",
    "SEDOL": "BYW9WY0"
   },
@@ -1080,7 +1080,7 @@
    "Ticker": "PX PM",
    "Identifier": "B1FHVG5",
    "Weight": "0.04",
-   "Market Value": "120532.38",
+   "Market Value": "121228.4",
    "Shares Held": "870000",
    "SEDOL": "B1FHVG5"
   },
@@ -1089,7 +1089,7 @@
    "Ticker": "PMT AU",
    "Identifier": "BP2VWP4",
    "Weight": "0.04",
-   "Market Value": "150528.44",
+   "Market Value": "147762.37",
    "Shares Held": "946615",
    "SEDOL": "BP2VWP4"
   },
@@ -1098,7 +1098,7 @@
    "Ticker": "PNPN CN",
    "Identifier": "BTJWZX7",
    "Weight": "0.04",
-   "Market Value": "131296",
+   "Market Value": "133986.13",
    "Shares Held": "343160",
    "SEDOL": "BTJWZX7"
   },
@@ -1107,7 +1107,7 @@
    "Ticker": "SLS CN",
    "Identifier": "BMQ5701",
    "Weight": "0.04",
-   "Market Value": "141242.88",
+   "Market Value": "139319.14",
    "Shares Held": "29256",
    "SEDOL": "BMQ5701"
   },
@@ -1116,7 +1116,7 @@
    "Ticker": "SOSI1 FH",
    "Identifier": "B89P443",
    "Weight": "0.04",
-   "Market Value": "123530.65",
+   "Market Value": "116828.97",
    "Shares Held": "467516",
    "SEDOL": "B89P443"
   },
@@ -1125,7 +1125,7 @@
    "Ticker": "AIS AU",
    "Identifier": "BZ8W0K2",
    "Weight": "0.03",
-   "Market Value": "100339.4",
+   "Market Value": "97590.3",
    "Shares Held": "454688",
    "SEDOL": "BZ8W0K2"
   },
@@ -1134,7 +1134,7 @@
    "Ticker": "ATX CN",
    "Identifier": "BJLHNG9",
    "Weight": "0.03",
-   "Market Value": "85486.47",
+   "Market Value": "87490.33",
    "Shares Held": "86540",
    "SEDOL": "BJLHNG9"
   },
@@ -1143,7 +1143,7 @@
    "Ticker": "FDY CN",
    "Identifier": "BLNNJN8",
    "Weight": "0.03",
-   "Market Value": "85759.3",
+   "Market Value": "85165.07",
    "Shares Held": "37700",
    "SEDOL": "BLNNJN8"
   },
@@ -1152,7 +1152,7 @@
    "Ticker": "VISC SS",
    "Identifier": "BNDXB92",
    "Weight": "0.03",
-   "Market Value": "100470.72",
+   "Market Value": "102139.19",
    "Shares Held": "70468",
    "SEDOL": "BNDXB92"
   },
@@ -1161,7 +1161,7 @@
    "Ticker": "IVR AU",
    "Identifier": "B1V35Y3",
    "Weight": "0.03",
-   "Market Value": "102659.12",
+   "Market Value": "100534.12",
    "Shares Held": "3594726",
    "SEDOL": "B1V35Y3"
   },
@@ -1170,7 +1170,7 @@
    "Ticker": "LOT AU",
    "Identifier": "BK6XLC1",
    "Weight": "0.03",
-   "Market Value": "115607.61",
+   "Market Value": "115847.47",
    "Shares Held": "1017816",
    "SEDOL": "BK6XLC1"
   },
@@ -1179,16 +1179,25 @@
    "Ticker": "MARI CN",
    "Identifier": "BKSCZX5",
    "Weight": "0.03",
-   "Market Value": "93392.71",
+   "Market Value": "92049.45",
    "Shares Held": "22301",
    "SEDOL": "BKSCZX5"
+  },
+  {
+   "Name": "Silver Mines Ltd.",
+   "Ticker": "SVL AU",
+   "Identifier": "B1HMJH5",
+   "Weight": "0.03",
+   "Market Value": "97827.23",
+   "Shares Held": "3497938",
+   "SEDOL": "B1HMJH5"
   },
   {
    "Name": "Silver X Mining Corp.",
    "Ticker": "AGX CN",
    "Identifier": "BMBYK71",
    "Weight": "0.03",
-   "Market Value": "110877.26",
+   "Market Value": "112535.19",
    "Shares Held": "403509",
    "SEDOL": "BMBYK71"
   },
@@ -1197,7 +1206,7 @@
    "Ticker": "SS1 AU",
    "Identifier": "BNQQTG1",
    "Weight": "0.03",
-   "Market Value": "102186.81",
+   "Market Value": "98843.31",
    "Shares Held": "218667",
    "SEDOL": "BNQQTG1"
   },
@@ -1206,7 +1215,7 @@
    "Ticker": "29M AU",
    "Identifier": "BNNVRL0",
    "Weight": "0.02",
-   "Market Value": "73637.07",
+   "Market Value": "71200.73",
    "Shares Held": "398082",
    "SEDOL": "BNNVRL0"
   },
@@ -1215,7 +1224,7 @@
    "Ticker": "AAZ LN",
    "Identifier": "B0C1817",
    "Weight": "0.02",
-   "Market Value": "72943.56",
+   "Market Value": "74955.45",
    "Shares Held": "19693",
    "SEDOL": "B0C1817"
   },
@@ -1224,7 +1233,7 @@
    "Ticker": "MOON CN",
    "Identifier": "BPCQCN7",
    "Weight": "0.02",
-   "Market Value": "51357.31",
+   "Market Value": "54883.61",
    "Shares Held": "23289",
    "SEDOL": "BPCQCN7"
   },
@@ -1233,7 +1242,7 @@
    "Ticker": "BIG CN",
    "Identifier": "BR2NNV7",
    "Weight": "0.02",
-   "Market Value": "59018.42",
+   "Market Value": "58370.41",
    "Shares Held": "74748",
    "SEDOL": "BR2NNV7"
   },
@@ -1242,27 +1251,27 @@
    "Ticker": "III CN",
    "Identifier": "2878937",
    "Weight": "0.02",
-   "Market Value": "66654.27",
+   "Market Value": "63811.68",
    "Shares Held": "22598",
    "SEDOL": "2878937"
+  },
+  {
+   "Name": "Kantra Copper Ltd.",
+   "Ticker": "KAN AU",
+   "Identifier": "BQZCG48",
+   "Weight": "0.02",
+   "Market Value": "51941.96",
+   "Shares Held": "94511",
+   "SEDOL": "BQZCG48"
   },
   {
    "Name": "Lumina Metals Corp",
    "Ticker": "LMCU CN",
    "Identifier": "BVFC9T9",
    "Weight": "0.02",
-   "Market Value": "71472.42",
+   "Market Value": "71634.37",
    "Shares Held": "18512",
    "SEDOL": "BVFC9T9"
-  },
-  {
-   "Name": "Silver Mines Ltd.",
-   "Ticker": "SVL AU",
-   "Identifier": "B1HMJH5",
-   "Weight": "0.02",
-   "Market Value": "81732.3",
-   "Shares Held": "3497938",
-   "SEDOL": "B1HMJH5"
   },
   {
    "Name": "Trilogy Metals Inc.",
@@ -1278,7 +1287,7 @@
    "Ticker": "CBE AU",
    "Identifier": "BKX8Q80",
    "Weight": "0.01",
-   "Market Value": "39533.27",
+   "Market Value": "38734.95",
    "Shares Held": "270708",
    "SEDOL": "BKX8Q80"
   },
@@ -1287,7 +1296,7 @@
    "Ticker": "CGNT CN",
    "Identifier": "BPJJX70",
    "Weight": "0.01",
-   "Market Value": "25199.37",
+   "Market Value": "27552.52",
    "Shares Held": "54885",
    "SEDOL": "BPJJX70"
   },
@@ -1296,25 +1305,16 @@
    "Ticker": "HCH AU",
    "Identifier": "BNRNW06",
    "Weight": "0.01",
-   "Market Value": "35211.95",
+   "Market Value": "35789.08",
    "Shares Held": "51668",
    "SEDOL": "BNRNW06"
-  },
-  {
-   "Name": "Kantra Copper Ltd.",
-   "Ticker": "KAN AU",
-   "Identifier": "BQZCG48",
-   "Weight": "0.01",
-   "Market Value": "49687.42",
-   "Shares Held": "94511",
-   "SEDOL": "BQZCG48"
   },
   {
    "Name": "Pam Mineral Tbk PT",
    "Ticker": "NICL IJ",
    "Identifier": "BP2PSH0",
    "Weight": "0.01",
-   "Market Value": "17014.32",
+   "Market Value": "16812.57",
    "Shares Held": "1518900",
    "SEDOL": "BP2PSH0"
   },
@@ -1323,16 +1323,25 @@
    "Ticker": "PML CN",
    "Identifier": "2001551",
    "Weight": "0.01",
-   "Market Value": "42449.25",
+   "Market Value": "42013.62",
    "Shares Held": "76276",
    "SEDOL": "2001551"
+  },
+  {
+   "Name": "Selkirk Copper Mines Inc.",
+   "Ticker": "SCMI CN",
+   "Identifier": "BQ3RBY0",
+   "Weight": "0.01",
+   "Market Value": "17711.21",
+   "Shares Held": "32990",
+   "SEDOL": "BQ3RBY0"
   },
   {
    "Name": "Solstice Minerals Ltd",
    "Ticker": "SLS AU",
    "Identifier": "BLF99V2",
    "Weight": "0.01",
-   "Market Value": "44205.7",
+   "Market Value": "43835.98",
    "Shares Held": "35473",
    "SEDOL": "BLF99V2"
   },
@@ -1346,20 +1355,11 @@
    "SEDOL": "BX9B1R8"
   },
   {
-   "Name": "Selkirk Copper Mines Inc.",
-   "Ticker": "SCMI CN",
-   "Identifier": "BQ3RBY0",
-   "Weight": "0",
-   "Market Value": "16523.69",
-   "Shares Held": "32990",
-   "SEDOL": "BQ3RBY0"
-  },
-  {
    "Name": "VERDERA ENERGYï¿½",
    "Ticker": "92339J9",
    "Identifier": "",
    "Weight": "0",
-   "Market Value": "5903.04",
+   "Market Value": "5688.86",
    "Shares Held": "32637",
    "SEDOL": ""
   }
