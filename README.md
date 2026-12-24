@@ -82,7 +82,7 @@ Each fund carries a derived `metrics` object that powers the catalog columns sha
 - `cagr3y` / `cagr5y` / `cagr10y` - published or coverage-checked derived annualized 3Y/5Y/10Y figures -> *CAGR 3Y/5Y/10Y*
 - `tr3y` / `tr5y` / `tr10y` - cumulative 3Y/5Y/10Y figures `(1 + CAGR)^n - 1` -> *TR 3Y/5Y/10Y*
 - `siAnn` - since-inception annualized when date/age/coverage support it (not young cumulative SI) -> *SI Ann.*
-- `dividendYield` - indicated rate: latest positive distribution × payments per year ÷ market price
+- `dividendYield` - indicated rate: regular distributions of a year / last close
 - `dividendYieldBasis` - code for the definition behind `dividendYield`, `null` exactly when `dividendYield` is `null` (table below)
 - `secYield` - a dash placeholder: Sprott publishes none
 - Swing metrics (shared `swing` block, the formulas of the Stocks feed) from the split-adjusted, not dividend-adjusted daily `Close` column of the published history, with the last close as the price; `null` (never `0`) when the history is too short:
@@ -117,7 +117,7 @@ Both fields are the last two keys of each `metrics` object.
 
 | `dividendYieldBasis` | Meaning for Sprott |
 | --- | --- |
-| `indicated` | Updater estimate: latest positive distribution x inferred payments per year / market price; the only code Sprott produces, because the fund pages publish no yield |
+| `indicated` | Updater estimate: regular distributions of a year / last close; the only code Sprott produces, because the fund pages publish no yield |
 | `null` | `dividendYield` is `null` (no distribution or unknown frequency) |
 
 The other codes of the shared standard (`official-trailing-12m`, `official-distribution-rate`, `official-other`, `computed-trailing-12m`) are not used by this feed.
