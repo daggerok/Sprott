@@ -17,8 +17,8 @@
    "Name": "IGO Ltd.",
    "Ticker": "IGO AU",
    "Identifier": "6439567",
-   "Weight": "10.15",
-   "Market Value": "2327467.7",
+   "Weight": "10.34",
+   "Market Value": "2410827.47",
    "Shares Held": "707219",
    "SEDOL": "6439567"
   },
@@ -26,8 +26,8 @@
    "Name": "PLS Group Ltd.",
    "Ticker": "PLS AU",
    "Identifier": "B2368L5",
-   "Weight": "9.98",
-   "Market Value": "2288528.79",
+   "Weight": "10.14",
+   "Market Value": "2364528.43",
    "Shares Held": "1288886",
    "SEDOL": "B2368L5"
   },
@@ -35,8 +35,8 @@
    "Name": "Sociedad Quimica y Minera de Chile SA",
    "Ticker": "SQM",
    "Identifier": "2771122",
-   "Weight": "9.8",
-   "Market Value": "2247019.2",
+   "Weight": "9.71",
+   "Market Value": "2264459.3",
    "Shares Held": "45895",
    "SEDOL": "2771122"
   },
@@ -44,8 +44,8 @@
    "Name": "Albemarle Corp.",
    "Ticker": "ALB",
    "Identifier": "2046853",
-   "Weight": "9.63",
-   "Market Value": "2207810.39",
+   "Weight": "9.42",
+   "Market Value": "2197957.66",
    "Shares Held": "26629",
    "SEDOL": "2046853"
   },
@@ -53,8 +53,8 @@
    "Name": "Ganfeng Lithium Group Co. Ltd.",
    "Ticker": "1772 HK",
    "Identifier": "BZ9NS11",
-   "Weight": "9.24",
-   "Market Value": "2118800.39",
+   "Weight": "9.13",
+   "Market Value": "2129001.67",
    "Shares Held": "835300",
    "SEDOL": "BZ9NS11"
   },
@@ -62,8 +62,8 @@
    "Name": "Lithium Argentina AG",
    "Ticker": "LAR",
    "Identifier": "BS2CSN8",
-   "Weight": "5.14",
-   "Market Value": "1178158.93",
+   "Weight": "5.08",
+   "Market Value": "1184409.11",
    "Shares Held": "312509",
    "SEDOL": "BS2CSN8"
   },
@@ -72,7 +72,7 @@
    "Ticker": "LTR AU",
    "Identifier": "B1J89V5",
    "Weight": "5.06",
-   "Market Value": "1159685",
+   "Market Value": "1179451.66",
    "Shares Held": "2996704",
    "SEDOL": "B1J89V5"
   },
@@ -80,8 +80,8 @@
    "Name": "Core Lithium Ltd.",
    "Ticker": "CXO AU",
    "Identifier": "B4XFS83",
-   "Weight": "4.94",
-   "Market Value": "1133391.34",
+   "Weight": "4.86",
+   "Market Value": "1133656.78",
    "Shares Held": "6833772",
    "SEDOL": "B4XFS83"
   },
@@ -89,8 +89,8 @@
    "Name": "Tianqi Lithium Corp.",
    "Ticker": "9696 HK",
    "Identifier": "BMZ3RS4",
-   "Weight": "4.43",
-   "Market Value": "1015397.02",
+   "Weight": "4.41",
+   "Market Value": "1028957.38",
    "Shares Held": "399900",
    "SEDOL": "BMZ3RS4"
   },
@@ -98,8 +98,8 @@
    "Name": "Elevra Lithium Ltd.",
    "Ticker": "ELV AU",
    "Identifier": "BVBM1M0",
-   "Weight": "4.24",
-   "Market Value": "972783.11",
+   "Weight": "4.2",
+   "Market Value": "978925.89",
    "Shares Held": "454612",
    "SEDOL": "BVBM1M0"
   },
@@ -107,8 +107,8 @@
    "Name": "Vulcan Energy Resources Ltd.",
    "Ticker": "VUL AU",
    "Identifier": "BKYBH63",
-   "Weight": "3.97",
-   "Market Value": "910331.3",
+   "Weight": "4.2",
+   "Market Value": "979825.06",
    "Shares Held": "1014241",
    "SEDOL": "BKYBH63"
   },
@@ -117,7 +117,7 @@
    "Ticker": "LAC",
    "Identifier": "BQ2LQL5",
    "Weight": "3.87",
-   "Market Value": "886797.99",
+   "Market Value": "901956.93",
    "Shares Held": "757947",
    "SEDOL": "BQ2LQL5"
   },
@@ -125,8 +125,8 @@
    "Name": "PMET Resources Inc.",
    "Ticker": "PMET CN",
    "Identifier": "BRJJYV5",
-   "Weight": "3.14",
-   "Market Value": "720777.05",
+   "Weight": "3.11",
+   "Market Value": "726051.79",
    "Shares Held": "463576",
    "SEDOL": "BRJJYV5"
   },
@@ -134,8 +134,8 @@
    "Name": "Standard Lithium Ltd.",
    "Ticker": "SLI",
    "Identifier": "BF0QWN9",
-   "Weight": "2.82",
-   "Market Value": "645951.6",
+   "Weight": "2.87",
+   "Market Value": "670559.28",
    "Shares Held": "615192",
    "SEDOL": "BF0QWN9"
   },
@@ -143,8 +143,8 @@
    "Name": "Q2 Metals Corp.",
    "Ticker": "QTWO CN",
    "Identifier": "BPXZ1L4",
-   "Weight": "2.59",
-   "Market Value": "594242.78",
+   "Weight": "2.57",
+   "Market Value": "599559.8",
    "Shares Held": "602327",
    "SEDOL": "BPXZ1L4"
   },
@@ -152,8 +152,8 @@
    "Name": "Sigma Lithium Corp.",
    "Ticker": "SGML",
    "Identifier": "BNM4ZD8",
-   "Weight": "2.39",
-   "Market Value": "547105.06",
+   "Weight": "2.36",
+   "Market Value": "551022.28",
    "Shares Held": "130574",
    "SEDOL": "BNM4ZD8"
   },
@@ -161,8 +161,8 @@
    "Name": "Wildcat Resources Ltd.",
    "Ticker": "WC8 AU",
    "Identifier": "BMXRJN7",
-   "Weight": "2.01",
-   "Market Value": "461992.79",
+   "Weight": "2.03",
+   "Market Value": "473371.74",
    "Shares Held": "3464991",
    "SEDOL": "BMXRJN7"
   },
@@ -170,8 +170,8 @@
    "Name": "Galan Lithium Ltd.",
    "Ticker": "GLN AU",
    "Identifier": "BG5PWD8",
-   "Weight": "1.34",
-   "Market Value": "308151.78",
+   "Weight": "1.32",
+   "Market Value": "308223.95",
    "Shares Held": "2632164",
    "SEDOL": "BG5PWD8"
   },
@@ -180,7 +180,7 @@
    "Ticker": "INR AU",
    "Identifier": "BGYBHZ4",
    "Weight": "1.31",
-   "Market Value": "301500.94",
+   "Market Value": "305879.72",
    "Shares Held": "6622339",
    "SEDOL": "BGYBHZ4"
   },
@@ -188,8 +188,8 @@
    "Name": "Lithium X2 Mining Inc.",
    "Ticker": "LIXX CN",
    "Identifier": "BS2KLT9",
-   "Weight": "0.92",
-   "Market Value": "211610.33",
+   "Weight": "1",
+   "Market Value": "234103.55",
    "Shares Held": "820276",
    "SEDOL": "BS2KLT9"
   },
@@ -197,8 +197,8 @@
    "Name": "Whiterock Lithium Corp",
    "Ticker": "WLC AU",
    "Identifier": "BXM2VC3",
-   "Weight": "0.91",
-   "Market Value": "209239.55",
+   "Weight": "0.88",
+   "Market Value": "205339.72",
    "Shares Held": "121400",
    "SEDOL": "BXM2VC3"
   },
@@ -207,51 +207,51 @@
    "Ticker": "KOD LN",
    "Identifier": "BH3X7Y7",
    "Weight": "0.29",
-   "Market Value": "66707.84",
+   "Market Value": "66486.67",
    "Shares Held": "21725074",
    "SEDOL": "BH3X7Y7"
   },
   {
-   "Name": "Lake Resources NL",
-   "Ticker": "LKE AU",
-   "Identifier": "6397267",
+   "Name": "Lithium Ionic Corp.",
+   "Ticker": "LTH CN",
+   "Identifier": "BMD8PV0",
    "Weight": "0.28",
-   "Market Value": "63900.89",
-   "Shares Held": "4465859",
-   "SEDOL": "6397267"
+   "Market Value": "64469.5",
+   "Shares Held": "284975",
+   "SEDOL": "BMD8PV0"
+  },
+  {
+   "Name": "Savannah Resources PLC",
+   "Ticker": "SAV LN",
+   "Identifier": "B647W79",
+   "Weight": "0.28",
+   "Market Value": "64688.54",
+   "Shares Held": "1409168",
+   "SEDOL": "B647W79"
   },
   {
    "Name": "E3 Lithium Ltd.",
    "Ticker": "ETL CN",
    "Identifier": "BMC1587",
    "Weight": "0.27",
-   "Market Value": "62270.87",
+   "Market Value": "62169.01",
    "Shares Held": "178624",
    "SEDOL": "BMC1587"
   },
   {
-   "Name": "Savannah Resources PLC",
-   "Ticker": "SAV LN",
-   "Identifier": "B647W79",
+   "Name": "Lake Resources NL",
+   "Ticker": "LKE AU",
+   "Identifier": "6397267",
    "Weight": "0.27",
-   "Market Value": "62199.41",
-   "Shares Held": "1409168",
-   "SEDOL": "B647W79"
-  },
-  {
-   "Name": "Lithium Ionic Corp.",
-   "Ticker": "LTH CN",
-   "Identifier": "BMD8PV0",
-   "Weight": "0.26",
-   "Market Value": "60601.28",
-   "Shares Held": "284975",
-   "SEDOL": "BMD8PV0"
+   "Market Value": "63915.86",
+   "Shares Held": "4465859",
+   "SEDOL": "6397267"
   },
   {
    "Name": "Atlas Lithium Corp.",
    "Ticker": "ATLX",
    "Identifier": "BMD4B09",
-   "Weight": "0.23",
+   "Weight": "0.22",
    "Market Value": "51941.82",
    "Shares Held": "45563",
    "SEDOL": "BMD4B09"
@@ -261,7 +261,7 @@
    "Ticker": "LIFT CN",
    "Identifier": "BP7MPW0",
    "Weight": "0.22",
-   "Market Value": "50849.49",
+   "Market Value": "50766.31",
    "Shares Held": "82876",
    "SEDOL": "BP7MPW0"
   },
@@ -269,8 +269,8 @@
    "Name": "LibertyStream Infrastructure Partners Inc.",
    "Ticker": "LIB CN",
    "Identifier": "BX9B1C3",
-   "Weight": "0.21",
-   "Market Value": "49151.75",
+   "Weight": "0.22",
+   "Market Value": "50868.33",
    "Shares Held": "9929",
    "SEDOL": "BX9B1C3"
   },
@@ -278,9 +278,9 @@
    "Name": "Cash Equivalent",
    "Ticker": "",
    "Identifier": "",
-   "Weight": "0.09",
-   "Market Value": "22699.87",
-   "Shares Held": "22699.87",
+   "Weight": "0.08",
+   "Market Value": "22654.9",
+   "Shares Held": "22654.9",
    "SEDOL": ""
   }
  ]

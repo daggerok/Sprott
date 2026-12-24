@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-24T01:47:15Z",
- "catalogReadAt": "2026-12-24T01:47:15Z",
+ "generatedAt": "2026-12-24T06:17:03Z",
+ "catalogReadAt": "2026-12-24T06:17:03Z",
  "source": {
   "provider": "Sprott ETFs",
   "site": "https://sprottetfs.com",
@@ -1014,7 +1014,7 @@
     "beta1ySpy": 1.98,
     "corr1ySpy": 0.65,
     "upCapture3ySpy": 153.31,
-    "downCapture3ySpy": 315.85,
+    "downCapture3ySpy": 315.84,
     "relStrength3mSpy": -26.26,
     "stressReturnSpy": -30.34,
     "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
