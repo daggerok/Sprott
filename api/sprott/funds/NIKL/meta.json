@@ -55,7 +55,7 @@
  "yields": {
   "dividendYield": 1.64,
   "dividendYieldText": "1.64%",
-  "dividendYieldKind": "indicated (latest distribution x payments per year / market price)",
+  "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "secYield": null,
   "secYieldText": "—",
   "secYieldKind": "not published",
