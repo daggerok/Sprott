@@ -38,9 +38,9 @@
   "asOfDate": "Dec 17 2026"
  },
  "marketPrice": {
-  "display": "$15.34",
-  "value": 15.34,
-  "asOfDate": "Dec 23 2026"
+  "display": "$15.56",
+  "value": 15.56,
+  "asOfDate": "Dec 24 2026"
  },
  "premiumDiscount": {
   "display": "2.40%",
@@ -128,8 +128,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 977,
-  "asOf": "Dec 23 2026",
+  "totalRows": 978,
+  "asOf": "Dec 24 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)"
  }
 }

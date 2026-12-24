@@ -38,9 +38,9 @@
   "asOfDate": "Dec 17 2026"
  },
  "marketPrice": {
-  "display": "$73.51",
-  "value": 73.51,
-  "asOfDate": "Dec 23 2026"
+  "display": "$74.26",
+  "value": 74.26,
+  "asOfDate": "Dec 24 2026"
  },
  "premiumDiscount": {
   "display": "1.08%",
@@ -53,8 +53,8 @@
   "source": "sprottetfs.com fund page (Total Net Asset Value)"
  },
  "yields": {
-  "dividendYield": 2.08,
-  "dividendYieldText": "2.08%",
+  "dividendYield": 2.06,
+  "dividendYieldText": "2.06%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "secYield": null,
   "secYieldText": "—",
@@ -162,8 +162,8 @@
    "history/003.json"
   ],
   "pageSize": 1000,
-  "totalRows": 2952,
-  "asOf": "Dec 23 2026",
+  "totalRows": 2953,
+  "asOf": "Dec 24 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)"
  }
 }
