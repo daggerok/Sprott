@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-25T06:16:53Z",
- "catalogReadAt": "2026-12-25T06:16:53Z",
+ "generatedAt": "2026-12-25T12:07:16Z",
+ "catalogReadAt": "2026-12-25T12:07:16Z",
  "source": {
   "provider": "Sprott ETFs",
   "site": "https://sprottetfs.com",
@@ -31,6 +31,7 @@
    "exchange": "Nasdaq",
    "closePrice": "$27.65",
    "closePriceValue": 27.65,
+   "closePriceAsOfDate": "Dec 24 2026",
    "premiumDiscount": "0.51%",
    "premiumDiscountValue": 0.51,
    "distributions": {
@@ -159,6 +160,7 @@
    "exchange": "Nasdaq",
    "closePrice": "$29.86",
    "closePriceValue": 29.86,
+   "closePriceAsOfDate": "Dec 24 2026",
    "premiumDiscount": "0.13%",
    "premiumDiscountValue": 0.13,
    "distributions": {
@@ -287,6 +289,7 @@
    "exchange": "Nasdaq",
    "closePrice": "$40.04",
    "closePriceValue": 40.04,
+   "closePriceAsOfDate": "Dec 24 2026",
    "premiumDiscount": "0.07%",
    "premiumDiscountValue": 0.07,
    "distributions": {
@@ -415,6 +418,7 @@
    "exchange": "Nasdaq",
    "closePrice": "$5.54",
    "closePriceValue": 5.54,
+   "closePriceAsOfDate": "Dec 24 2026",
    "premiumDiscount": "1.09%",
    "premiumDiscountValue": 1.09,
    "distributions": {
@@ -543,6 +547,7 @@
    "exchange": "Nasdaq",
    "closePrice": "$19.82",
    "closePriceValue": 19.82,
+   "closePriceAsOfDate": "Dec 24 2026",
    "premiumDiscount": "0.15%",
    "premiumDiscountValue": 0.15,
    "distributions": {
@@ -671,6 +676,7 @@
    "exchange": "Nasdaq",
    "closePrice": "$9.59",
    "closePriceValue": 9.59,
+   "closePriceAsOfDate": "Dec 24 2026",
    "premiumDiscount": "-0.72%",
    "premiumDiscountValue": -0.72,
    "distributions": {
@@ -799,6 +805,7 @@
    "exchange": "Nasdaq",
    "closePrice": "$12.98",
    "closePriceValue": 12.98,
+   "closePriceAsOfDate": "Dec 24 2026",
    "premiumDiscount": "0.31%",
    "premiumDiscountValue": 0.31,
    "distributions": {
@@ -927,6 +934,7 @@
    "exchange": "Nasdaq",
    "closePrice": "$21.74",
    "closePriceValue": 21.74,
+   "closePriceAsOfDate": "Dec 24 2026",
    "premiumDiscount": "0.18%",
    "premiumDiscountValue": 0.18,
    "distributions": {
@@ -1055,6 +1063,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$74.17",
    "closePriceValue": 74.17,
+   "closePriceAsOfDate": "Dec 24 2026",
    "premiumDiscount": "0.20%",
    "premiumDiscountValue": 0.2,
    "distributions": {
@@ -1183,6 +1192,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$66.31",
    "closePriceValue": 66.31,
+   "closePriceAsOfDate": "Dec 24 2026",
    "premiumDiscount": "0.26%",
    "premiumDiscountValue": 0.26,
    "distributions": {
@@ -1311,6 +1321,7 @@
    "exchange": "Nasdaq",
    "closePrice": "$34.95",
    "closePriceValue": 34.95,
+   "closePriceAsOfDate": "Dec 24 2026",
    "premiumDiscount": "0.11%",
    "premiumDiscountValue": 0.11,
    "distributions": {
@@ -1439,6 +1450,7 @@
    "exchange": "Nasdaq",
    "closePrice": "$15.54",
    "closePriceValue": 15.54,
+   "closePriceAsOfDate": "Dec 24 2026",
    "premiumDiscount": "-0.19%",
    "premiumDiscountValue": -0.19,
    "distributions": {
@@ -1567,6 +1579,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$38.14",
    "closePriceValue": 38.14,
+   "closePriceAsOfDate": "Dec 24 2026",
    "premiumDiscount": "-0.08%",
    "premiumDiscountValue": -0.08,
    "distributions": {

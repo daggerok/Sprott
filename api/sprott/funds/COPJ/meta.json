@@ -42,6 +42,7 @@
   "value": 27.65,
   "asOfDate": "Dec 24 2026"
  },
+ "closePriceAsOfDate": "Dec 24 2026",
  "premiumDiscount": {
   "display": "0.51%",
   "value": 0.51
