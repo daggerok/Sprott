@@ -33,9 +33,9 @@
   "net": 0.75
  },
  "nav": {
-  "display": "$37.97",
-  "value": 37.97,
-  "asOfDate": "Dec 17 2026"
+  "display": "$37.88",
+  "value": 37.88,
+  "asOfDate": "Dec 23 2026"
  },
  "marketPrice": {
   "display": "$38.15",
@@ -43,13 +43,13 @@
   "asOfDate": "Dec 24 2026"
  },
  "premiumDiscount": {
-  "display": "1.05%",
-  "value": 1.05
+  "display": "0.32%",
+  "value": 0.32
  },
  "aum": {
-  "display": "$1,530.00 M",
-  "value": 1530000000,
-  "asOfDate": "Dec 17 2026",
+  "display": "$1,523.28 M",
+  "value": 1523278750,
+  "asOfDate": "Dec 23 2026",
   "source": "sprottetfs.com fund page (Total Net Asset Value)"
  },
  "yields": {
