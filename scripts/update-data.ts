@@ -1189,7 +1189,9 @@ export function parseFundName(html: unknown): string | null {
     const name = cleanText(item.name);
     if (name) return name;
   }
-  return null;
+  // since 2026-12-18 the page has no InvestmentFund JSON-LD: `<h1 class="fund-title">Sprott Lithium Miners ETF | <strong>LITP</strong></h1>`
+  const title = /<h1[^>]*class="[^"]*fund-title[^"]*"[^>]*>([\s\S]*?)<\/h1>/i.exec(String(html ?? ''));
+  return title ? cleanText(stripHtml(title[1]).replace(/\s*\|\s*[A-Z]{2,6}\s*$/, '')) || null : null;
 }
 
 async function loadCatalog(config: UpdaterConfig): Promise<CatalogFund[]> {
@@ -1233,6 +1235,27 @@ export function parseLabelValues(html: unknown): Record<string, string> {
     if (text && values[label] === undefined) values[label] = text;
   }
   return values;
+}
+
+/**
+ * The headline cards on top of a fund page since 2026-12-18 (`<div class="metric-card"><h3>NAV</h3><div class="value">$5.48</div>
+ * <div class="asof">as of 12/24/2026</div>`), by upper-case label. They replaced the gold NAV, Market Price and Total Net Asset
+ * Value headings and the page-wide `#asOfDate`; each card has its own date.
+ */
+export function parseMetricCards(html: unknown): Record<string, { value: string; asOf: string | null }> {
+  const cards: Record<string, { value: string; asOf: string | null }> = {};
+  for (const part of String(html ?? '').split(/<div[^>]*class="[^"]*\bmetric-card\b[^"]*"[^>]*>/i).slice(1)) {
+    const heading = /<h3[^>]*>([\s\S]*?)<\/h3>/i.exec(part);
+    const value = /<div[^>]*class="value"[^>]*>([\s\S]*?)<\/div>/i.exec(part);
+    if (!heading || !value) continue;
+    // the label is the text before the arrow and info icons, which are spans
+    const label = stripHtml(heading[1].split(/<span/i)[0]).toUpperCase();
+    const text = stripHtml(value[1]);
+    const asOf = /<div[^>]*class="asof"[^>]*>([\s\S]*?)<\/div>/i.exec(part);
+    const day = asOf ? /\d{1,2}\/\d{1,2}\/\d{4}/.exec(stripHtml(asOf[1])) : null;
+    if (label && text && !cards[label]) cards[label] = { value: text, asOf: day ? isoDate(day[0]) : null };
+  }
+  return cards;
 }
 
 /** "Fees & Expenses" table: Management Fee / Other Expenses / Total Annual ... */
@@ -1415,6 +1438,9 @@ export function normalizeCusip(raw: unknown): string | null {
 export function parseFundPage(html: unknown, ticker: string): JsonRecord {
   const source = String(html ?? '');
   const labels = parseLabelValues(source);
+  const cards = parseMetricCards(source);
+  const navText = labels.NAV ?? cards.NAV?.value ?? null;
+  const aumText = labels['Total Net Asset Value'] ?? cards['TOTAL NET ASSETS']?.value.replace(/(\d)([KMBT])$/i, '$1 $2') ?? null;
   const fees = parseFeesTable(source);
   const asOf = /id="asOfDate"[^>]*>([\s\S]*?)<\/h2>/i.exec(source);
   const gross = fees['Total Annual Fund Operating Expenses'] ?? null;
@@ -1423,13 +1449,14 @@ export function parseFundPage(html: unknown, ticker: string): JsonRecord {
     ticker: cleanText(labels.Ticker) || ticker,
     name: parseFundName(source),
     category: parseCategory(source),
-    asOfDate: asOf ? parseLongDate(stripHtml(asOf[1])) : null,
-    nav: parseMoneyText(labels.NAV),
-    navDisplay: labels.NAV ?? null,
-    marketPrice: parseMoneyText(labels['Market Price']),
+    asOfDate: asOf ? parseLongDate(stripHtml(asOf[1])) : cards.NAV?.asOf ?? null,
+    nav: parseMoneyText(navText),
+    navDisplay: navText,
+    marketPrice: parseMoneyText(labels['Market Price'] ?? cards['MARKET PRICE']?.value),
+    marketPriceDate: labels['Market Price'] ? null : cards['MARKET PRICE']?.asOf ?? null,
     premiumDiscount: parsePercentText(labels['Premium/Discount']),
-    aumValue: parseMoneyText(labels['Total Net Asset Value']),
-    aumDisplay: labels['Total Net Asset Value'] ?? null,
+    aumValue: parseMoneyText(aumText),
+    aumDisplay: aumText,
     navDailyChange: parseMoneyText(labels['NAV Daily Change']),
     expenseRatio: { gross, net, value: net ?? gross },
     identifiers: {
@@ -1661,6 +1688,8 @@ async function processFund(fund: CatalogFund, config: UpdaterConfig, previousInd
       const raw = await fetchText(fund.fundPage, `[ product   ] ${ticker}`, yahooHeaders(), config);
       const parsed = parseFundPage(raw, ticker);
       if (parsed.ticker !== ticker) throw new Error(`page reports ticker ${parsed.ticker}`);
+      // A page without its NAV or the NAV date is a changed layout, not an answer: the fund fails instead of keeping an old NAV in silence (2026-12-18)
+      if (parsed.nav === null || !parsed.asOfDate) throw new Error('the page shows no NAV with a date (site layout changed?)');
       await storeRaw(ticker, 'fund-page', { ...parsed, holdings: { ...parsed.holdings, rows: [] } }, config);
       return parsed;
     });
@@ -1715,7 +1744,7 @@ async function processFund(fund: CatalogFund, config: UpdaterConfig, previousInd
   const nav = page?.nav ?? old.nav?.value ?? fund.nav ?? null;
   const navDate = page?.asOfDate ?? null;
   const price = page?.marketPrice ?? chart?.regularMarketPrice ?? old.marketPrice?.value ?? null;
-  const priceDate = page?.asOfDate ?? (chart?.regularMarketTime ? epochToIsoDate(chart.regularMarketTime) : null);
+  const priceDate = page?.marketPriceDate ?? page?.asOfDate ?? (chart?.regularMarketTime ? epochToIsoDate(chart.regularMarketTime) : null);
   // Do not compute a premium from prices belonging to different days.
   const premium = page?.premiumDiscount ?? (nav !== null && nav > 0 && price !== null && navDate && priceDate && navDate === priceDate
     ? round((price / nav - 1) * 100, 2)
@@ -1983,6 +2012,7 @@ export async function main(env:Record<string,string|undefined>=process.env):Prom
     onError:(ticker,error)=>outputNote(`[ bench     ] ${ticker}: ${errorMessage(error)}; published benchmark metrics kept`),
   });
   const counts={funds:funds.length,holdings:funds.reduce((s,f)=>s+f.holdings,0),history:funds.reduce((s,f)=>s+f.history,0)};
+  await reportStaleNav(funds); // stale-nav block: a brand whose newest NAV date stands still is a warning in the run
   // Q28: a fund is announced on its first successful publish (a catalog-only row is not published), new catalog-only rows as pending
   const newFunds=newFundsLines(newFundsReport(previousRows,funds));
   for (const line of newFunds) console.log(line);
@@ -5314,3 +5344,60 @@ export function guardSecContact(fetchImpl: typeof fetch, log: (line: string) => 
   return guarded as unknown as typeof fetch;
 }
 // </sec-contact>
+
+// <stale-nav> shared block of .claude/tools/etfs/etf-std/stale-nav.block.ts, applied by apply-block.ts: never edit it in one repo
+/** An index row as far as this block reads it: the date of its NAV. */
+export type StaleNavRow = { asOfDate?: unknown };
+
+/** The weekdays after `from` and before `today` (both ISO, `today` itself is not over yet). An exchange holiday counts as a weekday. */
+export function weekdaysBetween(from: string, today: string): number {
+  let count = 0;
+  for (let at = Date.parse(`${from}T00:00:00Z`) + 86400000; at < Date.parse(`${today}T00:00:00Z`); at += 86400000) {
+    const day = new Date(at).getUTCDay();
+    if (day !== 0 && day !== 6) count += 1;
+  }
+  return count;
+}
+
+/**
+ * The newest NAV date of the whole brand and whether the brand stands still: more than 3 weekdays without a newer NAV of any
+ * fund (review B-22: Global-X stood still from 2026-12-15 and Sprott from 2026-12-17 while every run was green). One newest
+ * date for all funds on purpose: closed and thinly updated funds are old in a healthy feed. An issuer that is one day late
+ * around an exchange holiday stays under the limit. A date more than 7 days ahead is a typo of the site and is not read
+ * (Themes dates its files a day or two ahead).
+ */
+export function staleNav(rows: ReadonlyArray<StaleNavRow>, now: Date): { newest: string | null; weekdays: number; stale: boolean } {
+  const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).format(now);
+  const limit = new Date(Date.parse(`${today}T00:00:00Z`) + 7 * 86400000).toISOString().slice(0, 10);
+  let newest: string | null = null;
+  for (let i = 0; i < rows.length; i++) {
+    const day = calendarIso(rows[i].asOfDate);
+    if (day && day <= limit && (!newest || day > newest)) newest = day;
+  }
+  const weekdays = newest ? weekdaysBetween(newest, today) : 0;
+  return { newest, weekdays, stale: rows.length > 0 && (!newest || weekdays > 3) };
+}
+
+/**
+ * Prints the newest NAV date of the run; when the brand stands still, a warning in the log, in the step summary and as an
+ * annotation of the GitHub run. The run stays green: the published data is old, not wrong. Under bun test only with an
+ * explicit `now`, since the mocked feeds carry fixed old dates.
+ */
+export async function reportStaleNav(rows: ReadonlyArray<StaleNavRow>, now?: Date, env: Record<string, string | undefined> = process.env): Promise<void> {
+  if (!now && process.env.NODE_ENV === 'test') return;
+  const found = staleNav(rows, now ?? new Date());
+  if (!found.stale) {
+    if (found.newest) console.log(`[ source    ] newest NAV date ${found.newest}`);
+    return;
+  }
+  const text = found.newest
+    ? `STALE NAV: the newest NAV date of all ${rows.length} funds is ${found.newest}, ${found.weekdays} weekdays without a newer one: the source is blocked, stopped or changed its layout`
+    : `STALE NAV: none of the ${rows.length} funds has a readable NAV date: the source changed its layout`;
+  console.warn(`[ stale     ] WARNING ${text}`);
+  if (env.GITHUB_ACTIONS === 'true') console.log(`::warning title=Stale NAV::${text}`);
+  if (env.GITHUB_STEP_SUMMARY) {
+    const fs = await import('node:fs/promises');
+    await fs.appendFile(env.GITHUB_STEP_SUMMARY, `### STALE NAV\n\n${text}\n\n`, 'utf8').catch(() => undefined);
+  }
+}
+// </stale-nav>

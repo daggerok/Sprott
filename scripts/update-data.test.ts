@@ -7,7 +7,7 @@ import { join } from 'node:path';
 import {
   CONTROL_NAMES, HOLDINGS_HEADERS, USAGE, catalogOnlyRow, closedFund, configureRequestPacing, createRequestGate, fetchWithRetry, annualizedToTotal, batchSelection, buildMetrics, dividendYieldBasis, withYieldBasis,
   chartDaysFromRows, holdingsGuard, holdingsWeightCount, indicatedYield, inferDistributionFrequency, installSystemCa, isCertError, isoDate, mergeHistory, ADJ_CLOSE_NOISE, monthAnchor, normalizeCusip,
-  nportHoldingsSheet, nportIsFresh, nportTickers, parseCatalogNav, parseFeesTable, parseFundPage, parseHoldingsSection, parseLongDate, parseMoneyText, parseNportFiling, parsePercentText,
+  nportHoldingsSheet, nportIsFresh, nportTickers, parseCatalogNav, parseFeesTable, parseFundPage, parseHoldingsSection, parseLongDate, parseMetricCards, parseMoneyText, parseNportFiling, parsePercentText,
   parseDistributionsSection, parseReturnTable, parseSecCompanyNames, parseSecFundTickers, parseSitemapFundPages, parseSprottPerformance, performanceAsOfDate,
   priceReturns, readConfig, resolveControls, retainReturns, runPool, runtimeControls, samePublishedContent, storedDateIso,
   tickerFromSlug, toIsoDate, totalToAnnualized, withoutStamps, FETCH_TIMEOUT_MS,
@@ -86,6 +86,17 @@ ${holdingsTable}</div>
 <table id="DistributionsData"><tr><td>Ex-Date</td><td>Total Distributions</td></tr>
 <tr><td>12/18/2025</td><td>$1.74</td></tr><tr><td>12/15/2022</td><td>-</td></tr><tr><td>12/14/2023</td><td>$1.75</td></tr></table>
 </body></html>`;
+/** The same page as the site renders it since 2026-12-18: no JSON-LD fund, no page-wide date, headline cards instead of the gold pricing headings. */
+const cardsPageHtml = (ticker = 'URNM'): string => pageHtml({ ticker })
+  .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, '')
+  .replace(/<h2 id="asOfDate">[\s\S]*?<h3 class="color-gold">Ticker/, `<h1 class="fund-title cell large-8">Sprott Uranium &amp; Metals ETF | <strong>${ticker}</strong></h1>
+<div class="metrics-grid grid-x"><div class="metric-card cell"><h3> NAV <span class="tri-up">&#9650;</span><span class="info"><a href="#" title="">i</a></span></h3>
+<div class="value">$38.17</div><div class="asof">as of 12/24/2026</div></div>
+<div class="metric-card cell large-6"><h3>MARKET PRICE <span class="info"><a href="#">i</a></span></h3><div class="value">$38.14</div><div class="asof">as of 12/23/2026</div></div>
+<div class="metric-card cell large-8 medium-6"><h3>TOTAL NET ASSETS <span class="info"><a href="#">i</a></span></h3><div class="value">$1.55B</div><div class="asof">as of 12/24/2026</div></div>
+<div class="metric-card cell large-8"><h3>INCEPTION DATE <span class="info"></span></h3><div class="value">12/03/2019</div></div></div>
+<section><h3 class="color-gold">Ticker`)
+  .replace(/<h3 class="color-gold">Total Net Asset Value<\/h3><h4>[^<]*<\/h4>/, '');
 
 // ===========================================================================
 describe('controls', () => {
@@ -237,6 +248,15 @@ describe('parsing', () => {
     expect(parseFundPage(pageHtml({ breadcrumb: 'https://sprottetfs.com/' }), 'METL').category).toBeNull();
     expect(parseFundPage(pageHtml().replace('CUSIP: 85208P303', 'CUSIP: 85208P 303'), 'URNM').identifiers.cusip).toBe('85208P303');
     expect(normalizeCusip('')).toBeNull();
+  });
+
+  test('fund page since 2026-12-18: the headline cards give NAV, price and net assets, each with its own date', () => {
+    const page = parseFundPage(cardsPageHtml(), 'URNM');
+    expect([page.ticker, page.name, page.asOfDate, page.nav, page.navDisplay]).toEqual(['URNM', 'Sprott Uranium & Metals ETF', '2026-12-24', 38.17, '$38.17']);
+    expect([page.marketPrice, page.marketPriceDate, page.aumValue, page.aumDisplay]).toEqual([38.14, '2026-12-23', 1550000000, '$1.55 B']);
+    expect([page.identifiers.cusip, page.inception, page.expenseRatio.value]).toEqual(['85208P303', '2019-12-03', 0.75]);
+    expect(parseMetricCards(cardsPageHtml())['INCEPTION DATE']).toEqual({ value: '12/03/2019', asOf: null });
+    expect(parseMetricCards(pageHtml())).toEqual({});
   });
 
   test('holdings come from the page CSV, the rendered table is an equivalent fallback', () => {
@@ -687,6 +707,24 @@ describe('pipeline 2', () => {
     await box.run({ TICKERS: 'URNM' });
     expect(snapshot()).toEqual(before);
     expect(process.exitCode).toBe(1);
+  });
+
+  test('a page without a NAV and its date (a new site layout) keeps the published fund and reports it failed, never an old NAV in silence', async () => {
+    const box = sandbox();
+    await box.run();
+    const row = () => JSON.parse(box.read('index.json')).funds.find((fund: any) => fund.ticker === 'URNM');
+    const good = globalThis.fetch, before = box.read('index.json');
+    const serve = (html: string): void => {
+      globalThis.fetch = (async (input: unknown) => (String(input).endsWith('/urnm-sprott-etf/') ? new Response(html) : good(String(input)))) as unknown as typeof fetch;
+    };
+    serve(cardsPageHtml().replaceAll('metric-card', 'headline'));
+    await box.run({ TICKERS: 'URNM' });
+    expect([process.exitCode, box.read('index.json')]).toEqual([1, before]);
+    // the layout of 2026-12-18 is read
+    process.exitCode = 0;
+    serve(cardsPageHtml());
+    await box.run({ TICKERS: 'URNM' });
+    expect([process.exitCode, row().navValue, row().asOfDate, row().aum]).toEqual([0, 38.17, 'Dec 24 2026', '$1.55 B']);
   });
 
   test('fresh holdings that fail the guard keep the fund exactly as published and report it failed', async () => {
