@@ -5,7 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
 import {
-  CONTROL_NAMES, HOLDINGS_HEADERS, USAGE, catalogOnlyRow, closedFund, configureRequestPacing, createRequestGate, fetchWithRetry, annualizedToTotal, batchSelection, buildMetrics, dividendYieldBasis, withYieldBasis,
+  CONTROL_NAMES, HOLDINGS_HEADERS, USAGE, catalogOnlyRow, closedFund, closePriceDate, configureRequestPacing, createRequestGate, fetchWithRetry, annualizedToTotal, batchSelection, buildMetrics, dividendYieldBasis, withYieldBasis,
   chartDaysFromRows, holdingsGuard, holdingsWeightCount, indicatedYield, inferDistributionFrequency, installSystemCa, isCertError, isoDate, mergeHistory, ADJ_CLOSE_NOISE, monthAnchor, normalizeCusip,
   nportHoldingsSheet, nportIsFresh, nportTickers, parseCatalogNav, parseFeesTable, parseFundPage, parseHoldingsSection, parseLongDate, parseMetricCards, parseMoneyText, parseNportFiling, parsePercentText,
   parseDistributionsSection, parseReturnTable, parseSecCompanyNames, parseSecFundTickers, parseSitemapFundPages, parseSprottPerformance, performanceAsOfDate,
@@ -403,6 +403,14 @@ describe('parsing 3', () => {
 });
 
 describe('metrics', () => {
+  test('the closing price carries the date of its own source, never the NAV date (review B-28)', () => {
+    const chart = { regularMarketPrice: 38.15, regularMarketTime: Date.UTC(2026, 11, 24, 21) / 1000 };
+    expect(closePriceDate({ price: 38.14, date: '2026-12-23' }, chart, null)).toBe('2026-12-23');
+    expect(closePriceDate({ price: 38.14, date: null }, chart, 'Dec 20 2026')).toBeNull();
+    expect(closePriceDate({ price: null, date: null }, chart, null)).toBe('2026-12-24');
+    expect([closePriceDate(null, null, 'Dec 20 2026'), closePriceDate(null, null, undefined)]).toEqual(['2026-12-20', null]);
+  });
+
   const days = [
     { date: '2025-12-31', close: 10, adjClose: 10, volume: 1 },
     { date: '2026-09-29', close: 11, adjClose: 11, volume: 1 },
