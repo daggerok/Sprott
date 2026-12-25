@@ -1453,7 +1453,8 @@ export function parseFundPage(html: unknown, ticker: string): JsonRecord {
     nav: parseMoneyText(navText),
     navDisplay: navText,
     marketPrice: parseMoneyText(labels['Market Price'] ?? cards['MARKET PRICE']?.value),
-    marketPriceDate: labels['Market Price'] ? null : cards['MARKET PRICE']?.asOf ?? null,
+    // the old layout has one date for the whole price table, a card of the new one has its own
+    marketPriceDate: labels['Market Price'] ? (asOf ? parseLongDate(stripHtml(asOf[1])) : null) : cards['MARKET PRICE']?.asOf ?? null,
     premiumDiscount: parsePercentText(labels['Premium/Discount']),
     aumValue: parseMoneyText(aumText),
     aumDisplay: aumText,
@@ -1744,7 +1745,8 @@ async function processFund(fund: CatalogFund, config: UpdaterConfig, previousInd
   const nav = page?.nav ?? old.nav?.value ?? fund.nav ?? null;
   const navDate = page?.asOfDate ?? null;
   const price = page?.marketPrice ?? chart?.regularMarketPrice ?? old.marketPrice?.value ?? null;
-  const priceDate = page?.marketPriceDate ?? page?.asOfDate ?? (chart?.regularMarketTime ? epochToIsoDate(chart.regularMarketTime) : null);
+  const priceDate = price === null ? null : closePriceDate(page ? { price: page.marketPrice, date: page.marketPriceDate } : null, chart, old.closePriceAsOfDate);
+  const closePriceAsOfDate = priceDate ? formatEdgarDate(priceDate) : null;
   // Do not compute a premium from prices belonging to different days.
   const premium = page?.premiumDiscount ?? (nav !== null && nav > 0 && price !== null && navDate && priceDate && navDate === priceDate
     ? round((price / nav - 1) * 100, 2)
@@ -1804,7 +1806,8 @@ async function processFund(fund: CatalogFund, config: UpdaterConfig, previousInd
     inception: { fundInceptionDate: page?.inception ?? old.inception?.fundInceptionDate ?? null, shareClassInceptionDate: old.inception?.shareClassInceptionDate ?? null, exchange },
     expenseRatio: { display: percent(ter), value: ter, gross: page?.expenseRatio?.gross ?? old.expenseRatio?.gross ?? null, net: page?.expenseRatio?.net ?? old.expenseRatio?.net ?? null },
     nav: { display: money(nav), value: nav, asOfDate: navDate ? formatEdgarDate(navDate) : old.nav?.asOfDate ?? '—' },
-    marketPrice: { display: money(price), value: price, asOfDate: priceDate ? formatEdgarDate(priceDate) : old.marketPrice?.asOfDate ?? '—' },
+    marketPrice: { display: money(price), value: price, asOfDate: closePriceAsOfDate ?? '—' },
+    closePriceAsOfDate,
     premiumDiscount: { display: percent(premium), value: premium },
     aum: { display: aum === null ? '—' : page?.aumDisplay ?? formatAumDisplay(aum), value: aum, asOfDate: navDate ? formatEdgarDate(navDate) : old.aum?.asOfDate ?? '—', source: page?.aumDisplay ? 'sprottetfs.com fund page (Total Net Asset Value)' : old.aum?.source ?? 'unavailable' },
     yields: { dividendYield: metrics.dividendYield, dividendYieldText: metrics.dividendYieldText, dividendYieldKind: 'indicated (latest distribution x payments per year / market price)',
@@ -1821,16 +1824,22 @@ async function processFund(fund: CatalogFund, config: UpdaterConfig, previousInd
   return { ticker, name, category, fundPage: fund.fundPage, dataFile: `./funds/${ticker}/meta.json`,
     cusip: meta.identifiers.cusip, isin: meta.identifiers.isin, ter: meta.expenseRatio.display, terValue: ter, nav: meta.nav.display, navValue: nav, aum: meta.aum.display, aumValue: aum,
     asOfDate: meta.nav.asOfDate, inceptionDate: meta.inception.fundInceptionDate ? formatEdgarDate(meta.inception.fundInceptionDate) : '—',
-    exchange, closePrice: meta.marketPrice.display, closePriceValue: price, premiumDiscount: meta.premiumDiscount.display, premiumDiscountValue: premium,
+    exchange, closePrice: meta.marketPrice.display, closePriceValue: price, closePriceAsOfDate, premiumDiscount: meta.premiumDiscount.display, premiumDiscountValue: premium,
     distributions: { frequency: frequency.frequency, exDate: latest ? formatUsDate(latest.epoch) : '—', dividend: latest ? String(round(latest.amount, 6)) : '—' },
     returns: meta.returns, metrics, holdings: holdings.rows.length, history: history.length };
+}
+/** The ISO day of the published closing price, from the source the price came from; null when that source gives none (review B-28). */
+export function closePriceDate(official: { price: number | null; date: string | null } | null, chart: { regularMarketPrice?: number | null; regularMarketTime?: number | null } | null, published: unknown): string | null {
+  if (official && official.price !== null) return calendarIso(official.date);
+  if (chart && typeof chart.regularMarketPrice === 'number') return chart.regularMarketTime ? epochToIsoDate(chart.regularMarketTime) : null;
+  return calendarIso(published);
 }
 /** Index row of a catalog fund with no published meta.json (new, or its first refresh failed or the guard rejected it): catalog headlines only, dataFile null, every metric unknown (null). */
 export function catalogOnlyRow(fund: CatalogFund): JsonRecord {
   const metrics = buildMetrics(null, { ...EMPTY_PRICE_RETURNS }, null, null, 'no returns published for this fund yet', null);
   return { ticker: fund.ticker, name: fund.name || fund.ticker, category: fund.assetClass || 'ETF', fundPage: fund.fundPage, dataFile: null,
     cusip: null, isin: fund.isin || null, ter: '—', terValue: null, nav: money(fund.nav), navValue: fund.nav, aum: '—', aumValue: null,
-    asOfDate: fund.navDate ? formatEdgarDate(fund.navDate) : '—', inceptionDate: '—', exchange: '', closePrice: '—', closePriceValue: null,
+    asOfDate: fund.navDate ? formatEdgarDate(fund.navDate) : '—', inceptionDate: '—', exchange: '', closePrice: '—', closePriceValue: null, closePriceAsOfDate: null,
     premiumDiscount: '—', premiumDiscountValue: null, distributions: { frequency: '—', exDate: '—', dividend: '—' },
     returns: { monthEnd: null, quarterEnd: null, derivedFrom: null }, metrics, holdings: 0, history: 0 };
 }
