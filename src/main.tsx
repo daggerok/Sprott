@@ -36,6 +36,7 @@ type IndexFund = {
   inceptionDate: string;
   exchange: string;
   closePrice: string;
+  closePriceAsOfDate?: string | null; // the day of closePrice, may differ from the NAV day in asOfDate
   premiumDiscount: string;
   cusip?: string | null;
   isin?: string | null;
@@ -74,6 +75,7 @@ type FundRow = TableRow & {
   inceptionDate: string;
   exchange: string;
   closePrice: string;
+  closePriceAsOfDate?: string | null; // the day of closePrice, may differ from the NAV day in asOfDate
   premiumDiscount: string;
   ytd: number;
   yr1: number;
@@ -3912,6 +3914,7 @@ function renderOverviewTable(fund: FundRow): void {
     { section: 'Cost', metric: 'TER (Gross Expense Ratio)', value: fund.ter },
     { section: 'Price', metric: 'NAV', value: fund.nav },
     { section: 'Price', metric: 'Close Price', value: fund.closePrice },
+    { section: 'Price', metric: 'Close Price As Of', value: fund.closePriceAsOfDate },
     { section: 'Price', metric: 'Premium / Discount', value: fund.premiumDiscount },
     { section: 'Price', metric: 'As Of', value: fund.asOfDate },
     { section: 'Assets', metric: 'Net Assets', value: formatMoney(fund.aumValue) },
