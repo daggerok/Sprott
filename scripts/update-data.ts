@@ -1,9 +1,10 @@
 #!/usr/bin/env bun
 /// <reference types="bun" />
+/// <reference lib="esnext" />
 import { readFile as outputReadFile, readdir as outputReadDir } from 'node:fs/promises';
 import { createHash as outputCreateHash } from 'node:crypto';
 import { join as outputJoin } from 'node:path';
-import { fileURLToPath as outputFileURLToPath } from 'node:url';
+import { fileURLToPath as outputFileURLToPath, pathToFileURL } from 'node:url';
 
 // Console presentation; no changes to provider requests or persisted data.
 /** Presentation only: no requests, writes, filtering, or changes to updater state. */
@@ -95,11 +96,11 @@ function outputConfigEntries(config: Record<string, any>): [string, string][] {
     } else if (['AUM', 'TER', 'DIVIDEND_YIELD', 'SEC_YIELD'].includes(name)) {
       values.set(name, range(value));
     } else {
-      values.set(name, value instanceof Set ? [...value].join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
+      values.set(name, value instanceof Set ? Array.from(value).join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
     }
   }
   const first = ['MAX_FETCHES', 'REQUEST_SLEEP', 'CONCURRENCY'];
-  return [...values].sort(([a], [b]) => {
+  return Array.from(values).sort(([a], [b]) => {
     const ai = first.indexOf(a), bi = first.indexOf(b);
     return (ai < 0 ? first.length : ai) - (bi < 0 ? first.length : bi) || a.localeCompare(b);
   });
@@ -282,7 +283,7 @@ function outputCreateReporter(root: URL | string, total: number) {
     /** First [ done ] line: the statuses of every fund line this reporter printed. */
     summary(startedAt: number): string {
       const order = ['updated', 'unchanged', 'kept', 'skipped', 'failed'];
-      const statuses = [...order, ...[...tally.keys()].filter(status => !order.includes(status))];
+      const statuses = [...order, ...Array.from(tally.keys()).filter(status => !order.includes(status))];
       return `[ done      ] ${completed} fund${completed === 1 ? '' : 's'}: ${statuses.map(status => `${tally.get(status) ?? 0} ${status}`).join(', ')} in ${((Date.now() - startedAt) / 1000).toFixed(1)}s`;
     },
   };
@@ -307,7 +308,7 @@ const SEC_UA_DEFAULT = '';
 // SPROTT FUNDS TRUST (confirmed 2026-09-28: CIK 0001728683). Used only when
 // the SEC ticker table does not resolve this ETF's registrant by itself.
 const SPROTT_TRUST_CIK = '0001728683';
-const API_ROOT = new URL('../api/sprott/', import.meta.url);
+const API_ROOT = new URL('../api/sprott/', pathToFileURL(__filename).href);
 const INDEX_FILE = new URL('index.json', API_ROOT);
 const STATE_FILE = new URL('update-state.json', API_ROOT);
 // Workflow timeout is 30 min: stop starting funds after 25 min, then still write the index.
@@ -1067,20 +1068,20 @@ function tagAttribute(tag: string, name: string): string | null {
 }
 
 export function tablesIn(html: unknown): string[] {
-  return [...String(html ?? '').matchAll(/<table\b[^>]*>[\s\S]*?<\/table>/gi)].map((match) => match[0]);
+  return Array.from(String(html ?? '').matchAll(/<table\b[^>]*>[\s\S]*?<\/table>/gi)).map((match) => match[0]);
 }
 
 export function rowsIn(table: string): string[] {
-  return [...String(table ?? '').matchAll(/<tr\b[^>]*>[\s\S]*?<\/tr>/gi)].map((match) => match[0]);
+  return Array.from(String(table ?? '').matchAll(/<tr\b[^>]*>[\s\S]*?<\/tr>/gi)).map((match) => match[0]);
 }
 
 export function cellsIn(row: string): string[] {
-  return [...String(row ?? '').matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/gi)].map((match) => stripHtml(match[1]));
+  return Array.from(String(row ?? '').matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/gi)).map((match) => stripHtml(match[1]));
 }
 
 function jsonLdGraphs(html: unknown): JsonRecord[] {
   const items: JsonRecord[] = [];
-  for (const match of String(html ?? '').matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)) {
+  for (const match of Array.from(String(html ?? '').matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi))) {
     try {
       const data = JSON.parse(match[1]);
       const list = Array.isArray(data) ? data : Array.isArray(data?.['@graph']) ? data['@graph'] : [data];
@@ -1136,11 +1137,11 @@ export type CatalogFund = {
 };
 
 export function parseSitemapFundPages(xml: unknown): string[] {
-  const urls = [...String(xml ?? '').matchAll(/<loc>([^<]+)<\/loc>/gi)].map((match) => decodeEntities(match[1]).trim());
+  const urls = Array.from(String(xml ?? '').matchAll(/<loc>([^<]+)<\/loc>/gi)).map((match) => decodeEntities(match[1]).trim());
   const pages = urls
     .filter((url) => /^https:\/\/sprottetfs\.com\/[a-z0-9-]+-etf\/?$/i.test(url))
     .map((url) => (url.endsWith('/') ? url : `${url}/`));
-  return [...new Set(pages)].sort();
+  return Array.from(new Set(pages)).sort();
 }
 
 export function tickerFromSlug(url: string): string {
@@ -1151,7 +1152,7 @@ export function tickerFromSlug(url: string): string {
 /** The site-wide fund list rendered on every fund page (`a.phv-btn` entries). */
 export function parseCatalogNav(html: unknown): CatalogFund[] {
   const funds = new Map<string, CatalogFund>();
-  for (const match of String(html ?? '').matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/gi)) {
+  for (const match of Array.from(String(html ?? '').matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/gi))) {
     const tag = match[0].slice(0, match[0].indexOf('>') + 1);
     if (!/phv-btn/i.test(tag)) continue;
     const href = tagAttribute(tag, 'href');
@@ -1163,7 +1164,7 @@ export function parseCatalogNav(html: unknown): CatalogFund[] {
     if (funds.has(ticker)) continue;
     funds.set(ticker, { ticker, name: cleanText(title), fundPage, assetClass: '', isin: '', nav: null, navDate: null });
   }
-  return [...funds.values()].sort((a, b) => a.ticker.localeCompare(b.ticker));
+  return Array.from(funds.values()).sort((a, b) => a.ticker.localeCompare(b.ticker));
 }
 
 const CATEGORY_NAMES: Record<string, string> = {
@@ -1227,7 +1228,7 @@ async function loadCatalog(config: UpdaterConfig): Promise<CatalogFund[]> {
 export function parseLabelValues(html: unknown): Record<string, string> {
   const values: Record<string, string> = {};
   const pattern = /<h3[^>]*class="[^"]*color-gold[^"]*"[^>]*>([\s\S]*?)<\/h3>([\s\S]*?)(?=<h3[^>]*class="[^"]*color-gold|<\/section>|$)/gi;
-  for (const match of String(html ?? '').matchAll(pattern)) {
+  for (const match of Array.from(String(html ?? '').matchAll(pattern))) {
     const label = stripHtml(match[1]).replace(/\s+\d+$/, '').trim();
     const value = /<h4[^>]*>([\s\S]*?)<\/h4>/i.exec(match[2]);
     if (!label || !value) continue;
@@ -1597,7 +1598,7 @@ export function mergeHistory(previous:JsonRecord[], fresh:ChartDay[]):JsonRecord
     if (publishedAdj!==null && row['Adj Close']!==published!['Adj Close'] && Math.abs(raw-publishedAdj)<=0.005+ADJ_CLOSE_NOISE) row['Adj Close']=published!['Adj Close'];
     byDate.set(day.date,row);
   }
-  return [...byDate].sort(([a],[b])=>a.localeCompare(b)).map(([,row])=>row);
+  return Array.from(byDate).sort(([a],[b])=>a.localeCompare(b)).map(([,row])=>row);
 }
 export function chartDaysFromRows(rows:JsonRecord[]):ChartDay[] {
   return rows.flatMap(row=>{
@@ -1614,7 +1615,7 @@ function previousDividends(meta:JsonRecord):Array<{epoch:number;amount:number}> 
 function mergeDividends(old:JsonRecord,chart:ParsedChart|null):Array<{epoch:number;amount:number}> {
   const byDate=new Map(previousDividends(old).map(d=>[epochToIsoDate(d.epoch),d]));
   for (const d of chart?.dividends??[]) byDate.set(epochToIsoDate(d.epoch),d);
-  return [...byDate.values()].sort((a,b)=>a.epoch-b.epoch);
+  return Array.from(byDate.values()).sort((a,b)=>a.epoch-b.epoch);
 }
 /** ISO date from a stored "Sep 30 2026" / "Sep 30, 2026" / ISO / US date text, or null. */
 export function storedDateIso(text: unknown): string | null {
@@ -1672,7 +1673,7 @@ function mergeSprottDividends(old: JsonRecord, page: JsonRecord | null, chart: P
   for (const dividend of (page?.distributions?.payments ?? []) as Array<{ epoch: number; amount: number }>) {
     if (Number.isFinite(dividend.epoch) && Number.isFinite(dividend.amount)) byDate.set(epochToIsoDate(dividend.epoch), dividend);
   }
-  return [...byDate.values()].sort((a, b) => a.epoch - b.epoch);
+  return Array.from(byDate.values()).sort((a, b) => a.epoch - b.epoch);
 }
 
 /** Why a published fund is kept whole: one of its required sources did not answer. */
@@ -1946,7 +1947,7 @@ export async function runPool<T>(items:readonly T[],size:number,run:(item:T,inde
 }
 export async function runtimeControls(env:Record<string,string|undefined>=process.env):Promise<Record<string,string>> {
   let file:unknown={};
-  try {file=JSON.parse(await readFile(new URL('./update-data.config.json',import.meta.url),'utf8'));}
+  try {file=JSON.parse(await readFile(new URL('./update-data.config.json',pathToFileURL(__filename).href),'utf8'));}
   catch(e) {if((e as NodeJS.ErrnoException).code!=='ENOENT')throw e;}
   return resolveControls(file,{}, {},env);
 }
@@ -1968,7 +1969,7 @@ export async function main(env:Record<string,string|undefined>=process.env):Prom
   if (!catalog) {
     console.warn('[ catalog   ] official source unavailable/skipped — using published provider identities');
     catalog=[];
-    for (const [ticker,row] of oldFunds) {
+    for (const [ticker,row] of Array.from(oldFunds)) {
       const meta=await readJson(new URL(`funds/${ticker}/meta.json`,API_ROOT));
       catalog.push({ticker,name:cleanText(meta?.name)||cleanText(row.name)||ticker,
         fundPage:cleanText(meta?.source?.fundPage)||cleanText(row.fundPage)||`${SPROTT_SITE}/`,
@@ -2012,7 +2013,7 @@ export async function main(env:Record<string,string|undefined>=process.env):Prom
   const candleRows=candlesTap(chartFetch);
   const rangeRows=priceRangesTap(candleRows.fetchChart);
   const benchRows=benchmarkTap(rangeRows.fetchChart,benchmarks);
-  const funds=await withBenchmark(API_ROOT,await withDividends(API_ROOT,await withSwing(API_ROOT,await withRange52w(API_ROOT,markClosedFunds([...result.values()].map(withYieldBasis).sort((a,b)=>a.ticker.localeCompare(b.ticker)),CLOSED_FUNDS))),{
+  const funds=await withBenchmark(API_ROOT,await withDividends(API_ROOT,await withSwing(API_ROOT,await withRange52w(API_ROOT,markClosedFunds(Array.from(result.values()).map(withYieldBasis).sort((a,b)=>a.ticker.localeCompare(b.ticker)),CLOSED_FUNDS))),{
     fetchChart:benchRows.fetchChart,
     tickers:config.skipYahoo?[]:refreshed,previous:previousRows,concurrency:config.concurrency,
     onError:(ticker,error)=>outputNote(`[ dividend  ] ${ticker}: ${errorMessage(error)}; published dividend metrics kept`),
@@ -2078,11 +2079,17 @@ Examples:
   MAX_FETCHES=3 bun ./scripts/update-data.ts
   AUM="100M:" TER=":0.7" bun ./scripts/update-data.ts
 `;
-if(import.meta.main){
+async function runCli(): Promise<void> {
   if(process.argv.some(a=>a==='--help'||a==='-h')){
     console.log(USAGE);
     outputPrintConfig('Sprott effective configuration',readConfig(await runtimeControls(process.env)));
   }else await main().catch(e=>{console.error(`[ done      ] ${errorMessage(e)}`);process.exitCode=1;});
+}
+if (require.main === module) {
+  runCli().catch((error: unknown) => {
+    console.error(error);
+    process.exitCode = 1;
+  });
 }
 
 // <holdings-guard> shared block of .claude/tools/etfs/etf-std/holdings-guard.block.ts, applied by apply-holdings-guard.ts: never edit it in one repo

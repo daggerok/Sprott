@@ -1,4 +1,6 @@
 /// <reference types="bun" />
+/// <reference lib="esnext" />
+import { pathToFileURL } from 'node:url';
 import { afterEach, beforeEach, describe, expect, test } from 'bun:test';
 import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, utimesSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -18,7 +20,7 @@ import type { CatalogFund } from './update-data';
 // ---------------------------------------------------------------------------
 // Shared setup: clean environment, pinned TZ, restored fetch / exit code / console
 // ---------------------------------------------------------------------------
-const scriptsDir = new URL('.', import.meta.url).pathname;
+const scriptsDir = new URL('.', pathToFileURL(__filename).href).pathname;
 const file = JSON.parse(readFileSync(join(scriptsDir, 'update-data.config.json'), 'utf8')) as Record<string, string>;
 const realFetch = globalThis.fetch;
 const realExitCode = process.exitCode;
@@ -567,7 +569,7 @@ function sandbox(router: Router = () => undefined) {
   globalThis.fetch = (async (input: unknown) => {
     const url = String(input);
     urls.push(url);
-    if ([...down].some((part) => url.includes(part))) return new Response('gone', { status: 404 });
+    if (Array.from(down).some((part) => url.includes(part))) return new Response('gone', { status: 404 });
     if (url.endsWith('/sitemap.xml')) return new Response(sitemapXml);
     const slug = /sprottetfs\.com\/([a-z]+)-sprott-etf\/?$/.exec(url);
     if (slug) return new Response(url.endsWith('/') ? pageHtml({ ticker: slug[1].toUpperCase() }) : navHtml);
