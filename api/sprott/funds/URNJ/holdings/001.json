@@ -17,62 +17,62 @@
    "Name": "Energy Fuels Inc.",
    "Ticker": "UUUU",
    "Identifier": "BFV4XW8",
-   "Weight": "13.79",
-   "Market Value": "41817901.86",
+   "Weight": "13.61",
+   "Market Value": "38889477.36",
    "Shares Held": "5856849",
    "SEDOL": "BFV4XW8"
-  },
-  {
-   "Name": "Denison Mines Corp.",
-   "Ticker": "DNN",
-   "Identifier": "B0122F3",
-   "Weight": "11.93",
-   "Market Value": "36175160.32",
-   "Shares Held": "17391904",
-   "SEDOL": "B0122F3"
-  },
-  {
-   "Name": "Paladin Energy Ltd.",
-   "Ticker": "PDN AU",
-   "Identifier": "6668468",
-   "Weight": "11.82",
-   "Market Value": "35863248.06",
-   "Shares Held": "7597963",
-   "SEDOL": "6668468"
   },
   {
    "Name": "NexGen Energy Ltd.",
    "Ticker": "NXG AU",
    "Identifier": "BLR8K36",
-   "Weight": "11.62",
-   "Market Value": "35249988.78",
+   "Weight": "11.97",
+   "Market Value": "34203817.73",
    "Shares Held": "4732804",
    "SEDOL": "BLR8K36"
   },
   {
-   "Name": "Bannerman Energy Ltd.",
-   "Ticker": "BMN AU",
-   "Identifier": "B07DXJ1",
-   "Weight": "5.18",
-   "Market Value": "15717660.72",
-   "Shares Held": "6020452",
-   "SEDOL": "B07DXJ1"
+   "Name": "Paladin Energy Ltd.",
+   "Ticker": "PDN AU",
+   "Identifier": "6668468",
+   "Weight": "11.87",
+   "Market Value": "33919477.68",
+   "Shares Held": "7597963",
+   "SEDOL": "6668468"
+  },
+  {
+   "Name": "Denison Mines Corp.",
+   "Ticker": "DNN",
+   "Identifier": "B0122F3",
+   "Weight": "11.63",
+   "Market Value": "33218536.64",
+   "Shares Held": "17391904",
+   "SEDOL": "B0122F3"
   },
   {
    "Name": "Boss Energy Ltd.",
    "Ticker": "BOE AU",
    "Identifier": "B1XLCQ6",
-   "Weight": "5.18",
-   "Market Value": "15726318.49",
+   "Weight": "5.25",
+   "Market Value": "15005216.16",
    "Shares Held": "14819209",
    "SEDOL": "B1XLCQ6"
+  },
+  {
+   "Name": "Bannerman Energy Ltd.",
+   "Ticker": "BMN AU",
+   "Identifier": "B07DXJ1",
+   "Weight": "5.22",
+   "Market Value": "14918692.52",
+   "Shares Held": "6020452",
+   "SEDOL": "B07DXJ1"
   },
   {
    "Name": "Deep Yellow Ltd.",
    "Ticker": "DYL AU",
    "Identifier": "6480275",
    "Weight": "5.08",
-   "Market Value": "15407909.65",
+   "Market Value": "14516579.93",
    "Shares Held": "30735378",
    "SEDOL": "6480275"
   },
@@ -80,8 +80,8 @@
    "Name": "CGN Mining Co. Ltd.",
    "Ticker": "1164 HK",
    "Identifier": "B755514",
-   "Weight": "4.79",
-   "Market Value": "14528243.97",
+   "Weight": "5.06",
+   "Market Value": "14446322",
    "Shares Held": "59157500",
    "SEDOL": "B755514"
   },
@@ -89,8 +89,8 @@
    "Name": "IsoEnergy Ltd.",
    "Ticker": "ISO CN",
    "Identifier": "BTTRKM6",
-   "Weight": "4.51",
-   "Market Value": "13681919.89",
+   "Weight": "4.48",
+   "Market Value": "12809991.82",
    "Shares Held": "2076658",
    "SEDOL": "BTTRKM6"
   },
@@ -98,8 +98,8 @@
    "Name": "Berkeley Energia Ltd.",
    "Ticker": "BKY AU",
    "Identifier": "6589473",
-   "Weight": "3.15",
-   "Market Value": "9554179.9",
+   "Weight": "3.2",
+   "Market Value": "9140873.29",
    "Shares Held": "18229850",
    "SEDOL": "6589473"
   },
@@ -107,8 +107,8 @@
    "Name": "Atha Energy Corp.",
    "Ticker": "SASK CN",
    "Identifier": "BNQNDF9",
-   "Weight": "3.05",
-   "Market Value": "9253322",
+   "Weight": "2.9",
+   "Market Value": "8287873.69",
    "Shares Held": "16607978",
    "SEDOL": "BNQNDF9"
   },
@@ -116,8 +116,8 @@
    "Name": "Ur-Energy Inc.",
    "Ticker": "URG",
    "Identifier": "B0WW4L2",
-   "Weight": "1.92",
-   "Market Value": "5836044.63",
+   "Weight": "1.79",
+   "Market Value": "5108783.68",
    "Shares Held": "14964217",
    "SEDOL": "B0WW4L2"
   },
@@ -126,7 +126,7 @@
    "Ticker": "GLO CN",
    "Identifier": "BF11BK3",
    "Weight": "1.78",
-   "Market Value": "5412200.15",
+   "Market Value": "5092340.57",
    "Shares Held": "28258573",
    "SEDOL": "BF11BK3"
   },
@@ -134,8 +134,8 @@
    "Name": "Mega Uranium Ltd.",
    "Ticker": "MGA CN",
    "Identifier": "2817833",
-   "Weight": "1.73",
-   "Market Value": "5241790.04",
+   "Weight": "1.76",
+   "Market Value": "5027990.57",
    "Shares Held": "18135962",
    "SEDOL": "2817833"
   },
@@ -143,8 +143,8 @@
    "Name": "Atomic Eagle Ltd.",
    "Ticker": "AEU AU",
    "Identifier": "BSQM0M7",
-   "Weight": "1.59",
-   "Market Value": "4830669.61",
+   "Weight": "1.61",
+   "Market Value": "4606639.19",
    "Shares Held": "14989519",
    "SEDOL": "BSQM0M7"
   },
@@ -152,8 +152,8 @@
    "Name": "Alligator Energy Ltd.",
    "Ticker": "AGE AU",
    "Identifier": "B55ZH25",
-   "Weight": "1.52",
-   "Market Value": "4602520.03",
+   "Weight": "1.56",
+   "Market Value": "4443191.3",
    "Shares Held": "201982249",
    "SEDOL": "B55ZH25"
   },
@@ -161,35 +161,35 @@
    "Name": "Elevate Uranium Ltd.",
    "Ticker": "EL8 AU",
    "Identifier": "BM8ZH21",
-   "Weight": "1.17",
-   "Market Value": "3542935.34",
+   "Weight": "1.23",
+   "Market Value": "3520883.68",
    "Shares Held": "20535388",
    "SEDOL": "BM8ZH21"
-  },
-  {
-   "Name": "Encore Energy Corp.",
-   "Ticker": "EU CN",
-   "Identifier": "BN48958",
-   "Weight": "1.11",
-   "Market Value": "3378240.9",
-   "Shares Held": "8084412",
-   "SEDOL": "BN48958"
   },
   {
    "Name": "DevEx Resources Ltd.",
    "Ticker": "DEV AU",
    "Identifier": "BYV3KD8",
-   "Weight": "0.99",
-   "Market Value": "3009420.16",
+   "Weight": "1.01",
+   "Market Value": "2900062.22",
    "Shares Held": "28014601",
    "SEDOL": "BYV3KD8"
+  },
+  {
+   "Name": "Encore Energy Corp.",
+   "Ticker": "EU CN",
+   "Identifier": "BN48958",
+   "Weight": "0.98",
+   "Market Value": "2801639.87",
+   "Shares Held": "8084412",
+   "SEDOL": "BN48958"
   },
   {
    "Name": "Laramide Resources Ltd.",
    "Ticker": "LAM CN",
    "Identifier": "2507952",
-   "Weight": "0.89",
-   "Market Value": "2691889.99",
+   "Weight": "0.91",
+   "Market Value": "2608425.12",
    "Shares Held": "10171448",
    "SEDOL": "2507952"
   },
@@ -197,8 +197,8 @@
    "Name": "Lotus Resources Ltd.",
    "Ticker": "LOT AU",
    "Identifier": "BK6XLC1",
-   "Weight": "0.83",
-   "Market Value": "2516623.35",
+   "Weight": "0.85",
+   "Market Value": "2429503.59",
    "Shares Held": "22088475",
    "SEDOL": "BK6XLC1"
   },
@@ -207,25 +207,16 @@
    "Ticker": "ARN CN",
    "Identifier": "BV87YW9",
    "Weight": "0.71",
-   "Market Value": "2143824.04",
+   "Market Value": "2042061.6",
    "Shares Held": "8794885",
    "SEDOL": "BV87YW9"
-  },
-  {
-   "Name": "Peninsula Energy Ltd.",
-   "Ticker": "PEN AU",
-   "Identifier": "6486381",
-   "Weight": "0.7",
-   "Market Value": "2109653.73",
-   "Shares Held": "18516491",
-   "SEDOL": "6486381"
   },
   {
    "Name": "Skyharbour Resources Ltd.",
    "Ticker": "SYH CN",
    "Identifier": "BDFGHL3",
-   "Weight": "0.7",
-   "Market Value": "2134686.24",
+   "Weight": "0.71",
+   "Market Value": "2016382.89",
    "Shares Held": "10390133",
    "SEDOL": "BDFGHL3"
   },
@@ -234,43 +225,34 @@
    "Ticker": "CXU AU",
    "Identifier": "B04D4W4",
    "Weight": "0.69",
-   "Market Value": "2088992.87",
+   "Market Value": "1962754.87",
    "Shares Held": "58339114",
    "SEDOL": "B04D4W4"
   },
   {
-   "Name": "Eagle Nuclear Energy Corp.",
-   "Ticker": "NUCL",
-   "Identifier": "BSRFLX3",
-   "Weight": "0.63",
-   "Market Value": "1916633.27",
-   "Shares Held": "738587",
-   "SEDOL": "BSRFLX3"
+   "Name": "Peninsula Energy Ltd.",
+   "Ticker": "PEN AU",
+   "Identifier": "6486381",
+   "Weight": "0.69",
+   "Market Value": "1976721.67",
+   "Shares Held": "18516491",
+   "SEDOL": "6486381"
   },
   {
    "Name": "Aura Energy Ltd.",
    "Ticker": "AEE AU",
    "Identifier": "B14Z2S9",
-   "Weight": "0.6",
-   "Market Value": "1804958.22",
+   "Weight": "0.59",
+   "Market Value": "1696765.9",
    "Shares Held": "37464591",
    "SEDOL": "B14Z2S9"
-  },
-  {
-   "Name": "Myriad Uranium Corp.",
-   "Ticker": "M CN",
-   "Identifier": "BQWNP70",
-   "Weight": "0.54",
-   "Market Value": "1648705.47",
-   "Shares Held": "6861721",
-   "SEDOL": "BQWNP70"
   },
   {
    "Name": "CanAlaska Uranium Ltd.",
    "Ticker": "CVV CN",
    "Identifier": "BR1YTV3",
-   "Weight": "0.51",
-   "Market Value": "1547171.03",
+   "Weight": "0.56",
+   "Market Value": "1605238.2",
    "Shares Held": "9453215",
    "SEDOL": "BR1YTV3"
   },
@@ -278,26 +260,44 @@
    "Name": "F3 Uranium Corp.",
    "Ticker": "FUU CN",
    "Identifier": "BMW5VG9",
-   "Weight": "0.5",
-   "Market Value": "1518528.13",
+   "Weight": "0.53",
+   "Market Value": "1511213.35",
    "Shares Held": "31148266",
    "SEDOL": "BMW5VG9"
+  },
+  {
+   "Name": "Eagle Nuclear Energy Corp.",
+   "Ticker": "NUCL",
+   "Identifier": "BSRFLX3",
+   "Weight": "0.51",
+   "Market Value": "1462402.26",
+   "Shares Held": "738587",
+   "SEDOL": "BSRFLX3"
   },
   {
    "Name": "Anfield Energy Inc.",
    "Ticker": "AEC CN",
    "Identifier": "BRT7VZ2",
-   "Weight": "0.46",
-   "Market Value": "1408160.35",
+   "Weight": "0.47",
+   "Market Value": "1332230.31",
    "Shares Held": "665101",
    "SEDOL": "BRT7VZ2"
+  },
+  {
+   "Name": "Myriad Uranium Corp.",
+   "Ticker": "M CN",
+   "Identifier": "BQWNP70",
+   "Weight": "0.47",
+   "Market Value": "1355413.43",
+   "Shares Held": "6861721",
+   "SEDOL": "BQWNP70"
   },
   {
    "Name": "Cosa Resources Corp.",
    "Ticker": "COSA CN",
    "Identifier": "BN4QDM7",
-   "Weight": "0.33",
-   "Market Value": "990747.71",
+   "Weight": "0.31",
+   "Market Value": "896341.14",
    "Shares Held": "5172964",
    "SEDOL": "BN4QDM7"
   },
@@ -306,7 +306,7 @@
    "Ticker": "92339J9",
    "Identifier": "",
    "Weight": "0.01",
-   "Market Value": "38622.59",
+   "Market Value": "36083.28",
    "Shares Held": "226352",
    "SEDOL": ""
   },
@@ -314,9 +314,9 @@
    "Name": "Cash Equivalent",
    "Ticker": "",
    "Identifier": "",
-   "Weight": "-0.01",
-   "Market Value": "-68633.87",
-   "Shares Held": "-68633.87",
+   "Weight": "0",
+   "Market Value": "-69221.19",
+   "Shares Held": "-69221.19",
    "SEDOL": ""
   }
  ]
