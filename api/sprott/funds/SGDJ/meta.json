@@ -54,8 +54,8 @@
   "source": "sprottetfs.com fund page (Total Net Asset Value)"
  },
  "yields": {
-  "dividendYield": 2.19,
-  "dividendYieldText": "2.19%",
+  "dividendYield": 2.14,
+  "dividendYieldText": "2.14%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "secYield": null,
   "secYieldText": "—",
@@ -163,8 +163,8 @@
    "history/003.json"
   ],
   "pageSize": 1000,
-  "totalRows": 2956,
-  "asOf": "Dec 30 2026",
+  "totalRows": 2957,
+  "asOf": "Dec 31 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)"
  }
 }

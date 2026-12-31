@@ -2,7 +2,7 @@
  "ticker": "REXC",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 180,
+ "totalRows": 181,
  "headers": [
   "Date",
   "Close",
@@ -1089,6 +1089,12 @@
    "Close": "13.63",
    "Adj Close": "13.63",
    "Volume": "402700"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "Close": "13.895",
+   "Adj Close": "13.9",
+   "Volume": "569743"
   }
  ]
 }
