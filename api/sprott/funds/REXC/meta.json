@@ -33,24 +33,24 @@
   "net": 0.65
  },
  "nav": {
-  "display": "$12.94",
-  "value": 12.94,
-  "asOfDate": "Dec 24 2026"
+  "display": "$13.66",
+  "value": 13.66,
+  "asOfDate": "Dec 29 2026"
  },
  "marketPrice": {
-  "display": "$12.98",
-  "value": 12.98,
-  "asOfDate": "Dec 24 2026"
+  "display": "$13.86",
+  "value": 13.86,
+  "asOfDate": "Dec 29 2026"
  },
- "closePriceAsOfDate": "Dec 24 2026",
+ "closePriceAsOfDate": "Dec 29 2026",
  "premiumDiscount": {
-  "display": "0.31%",
-  "value": 0.31
+  "display": "1.46%",
+  "value": 1.46
  },
  "aum": {
-  "display": "$66.39 M",
-  "value": 66390000,
-  "asOfDate": "Dec 24 2026",
+  "display": "$74.06 M",
+  "value": 74060000,
+  "asOfDate": "Dec 29 2026",
   "source": "sprottetfs.com fund page (Total Net Asset Value)"
  },
  "yields": {
@@ -107,8 +107,8 @@
   ],
   "pageSize": 250,
   "totalRows": 41,
-  "asOfDate": "2026-12-24",
-  "asOf": "Dec 24 2026",
+  "asOfDate": "2026-12-29",
+  "asOf": "Dec 29 2026",
   "source": "sprottetfs.com \"Download All Holdings\" CSV",
   "status": "available"
  },
@@ -117,8 +117,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 177,
-  "asOf": "Dec 24 2026",
+  "totalRows": 180,
+  "asOf": "Dec 30 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)"
  }
 }

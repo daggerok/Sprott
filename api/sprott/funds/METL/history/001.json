@@ -2,7 +2,7 @@
  "ticker": "METL",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 326,
+ "totalRows": 329,
  "headers": [
   "Date",
   "Close",
@@ -1965,6 +1965,24 @@
    "Close": "19.809999",
    "Adj Close": "19.81",
    "Volume": "5600"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "19.545",
+   "Adj Close": "19.55",
+   "Volume": "31300"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "19.429001",
+   "Adj Close": "19.43",
+   "Volume": "24100"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "19.0466",
+   "Adj Close": "19.05",
+   "Volume": "14785"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "SGDM",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3132,
+ "totalRows": 3135,
  "headers": [
   "Date",
   "Close",
@@ -801,6 +801,24 @@
    "Close": "66.470001",
    "Adj Close": "66.47",
    "Volume": "26800"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "65.419998",
+   "Adj Close": "65.42",
+   "Volume": "118400"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "64.269997",
+   "Adj Close": "64.27",
+   "Volume": "77700"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "63",
+   "Adj Close": "63",
+   "Volume": "62888"
   }
  ]
 }
