@@ -54,8 +54,8 @@
   "source": "sprottetfs.com fund page (Total Net Asset Value)"
  },
  "yields": {
-  "dividendYield": 10.95,
-  "dividendYieldText": "10.95%",
+  "dividendYield": 10.94,
+  "dividendYieldText": "10.94%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "secYield": null,
   "secYieldText": "—",
